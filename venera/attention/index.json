@@ -45,6 +45,15 @@
     "minAppVersion": "1.4.0"
   },
   {
+    "name": "《崩坏3》IP站",
+    "key": "bh3",
+    "version": "1.0.2",
+    "fileName": "bh3.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/bh3.js",
+    "description": "国内平台 / 中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "嗶哩漫畫",
     "key": "bilimanga",
     "version": "1.2.7",
@@ -114,6 +123,15 @@
     "fileName": "cosplaytele.js",
     "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/cosplaytele.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "次元漫画",
+    "key": "cycomic",
+    "version": "1.0.3",
+    "fileName": "cycomic.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/cycomic.js",
+    "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   },
   {

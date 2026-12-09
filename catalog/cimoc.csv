@@ -1,5 +1,5 @@
 ﻿key,role,home_url,languages,region,categories,homepage_status,content_rating,classification_evidence,has_selectors,reading_status,upstream
-GUILUOLIMANHUA,source-or-parser-config,http://m.ymgjmh.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
+GUILUOLIMANHUA,source-or-parser-config,http://m.ymgjmh.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 BILIMANHUA,source-or-parser-config,https://www.bilimanga.net/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 MYCOMIC,source-or-parser-config,https://mycomic.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 DUMANWU,source-or-parser-config,http://dumanwu1.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
@@ -105,7 +105,7 @@ MIGU,url-or-server-or-alias,http://www.migudm.cn/,"[""zh""]",china,"[""all"", ""
 OHMANHUA,global-or-non-url-config,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 OHMANHUARATELIMIT,global-or-non-url-config,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 PUFEI,url-or-server-or-alias,http://m.pufei.cc/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
-PUFEISERVER,url-or-server-or-alias,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
+PUFEISERVER,url-or-server-or-alias,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 QIMANWU,url-or-server-or-alias,https://cn.zhuzhumh.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 QIMIAOMH,url-or-server-or-alias,https://www.qimiaomh.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 SIXMH,url-or-server-or-alias,http://www.jsj66.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json

@@ -27,15 +27,6 @@
     "minAppVersion": "1.0.0"
   },
   {
-    "name": "《崩坏3》IP站",
-    "key": "bh3",
-    "version": "1.0.2",
-    "fileName": "bh3.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/bh3.js",
-    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "CCC追漫台",
     "key": "ccc",
     "version": "1.0.1",
@@ -97,15 +88,6 @@
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/cxc.js",
     "description": "中文 / 国际／其他语言 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
-  },
-  {
-    "name": "次元漫画",
-    "key": "cycomic",
-    "version": "1.0.3",
-    "fileName": "cycomic.js",
-    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/cycomic.js",
-    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 Junkrat9527/venera-sources；阅读未验收",
-    "minAppVersion": "1.6.0"
   },
   {
     "name": "动漫啦",

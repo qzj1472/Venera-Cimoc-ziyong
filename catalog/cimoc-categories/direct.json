@@ -1,5 +1,23 @@
 [
   {
+    "key": "GUILUOLIMANHUA",
+    "role": "source-or-parser-config",
+    "home_url": "http://m.ymgjmh.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "BILIMANHUA",
     "role": "source-or-parser-config",
     "home_url": "https://www.bilimanga.net/",
@@ -749,6 +767,24 @@
     "key": "PUFEI",
     "role": "url-or-server-or-alias",
     "home_url": "http://m.pufei.cc/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "PUFEISERVER",
+    "role": "url-or-server-or-alias",
+    "home_url": "http://res.img.shengda0769.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],

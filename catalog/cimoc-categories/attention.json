@@ -1,23 +1,5 @@
 [
   {
-    "key": "GUILUOLIMANHUA",
-    "role": "source-or-parser-config",
-    "home_url": "http://m.ymgjmh.com/",
-    "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "DUMANWUORG",
     "role": "source-or-parser-config",
     "home_url": "https://www.dumanwu.org/",
@@ -1145,24 +1127,6 @@
     "role": "global-or-non-url-config",
     "home_url": "",
     "homepage_status": "unverified",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "PUFEISERVER",
-    "role": "url-or-server-or-alias",
-    "home_url": "http://res.img.shengda0769.com/",
-    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
