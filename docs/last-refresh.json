@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T05:11:42.512637+00:00",
+  "checked_at": "2026-12-09T05:13:54.396375+00:00",
   "feeds": [
     {
       "repository": "Junkrat9527/venera-sources",
@@ -38,8 +38,8 @@
     {
       "feed": "cimoc-miuscapp",
       "url": "https://miuscapp.com/cimoc/sourceBaseUrl.json",
-      "status": "failed-retain-previous",
-      "error": "<urlopen error timed out>"
+      "status": "fetched",
+      "sha256": "66827e23034095a2f5af1dbbe80fe6369348c8dc36f0c8ae06ff48bb1b6b3bed"
     },
     {
       "feed": "cimoc-top",

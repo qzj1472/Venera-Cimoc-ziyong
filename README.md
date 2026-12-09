@@ -72,4 +72,6 @@ GitHub Actions 每日获取配置内上游索引和脚本，验证语法与格�
 
 镜像索引的安装链接同步改写为镜像路径；上游脚本内部的自更新地址仍可能使用 GitHub，需要可访问的网络。
 
-每日任务还检查已发布 Venera/Cimoc 的已知主页，记录在 [最新主页检查](docs/last-health.json)。本地可运行 python tools/health.py 后重新 build。Cimoc 的分类 JSON 位于 catalog/cimoc-categories，仅供查看，导入始终使用完整配置。
+每日北京时间 10:17 触发任务，还检查已发布 Venera/Cimoc 的已知主页，记录在 [最新主页检查](docs/last-health.json)。分类反映最近检查主机的结果；Actions 没有代理时，代理分类可能为空。本地可运行 python tools/health.py 后重新 build。Cimoc 的分类 JSON 位于 catalog/cimoc-categories，仅供查看，导入始终使用完整配置。
+
+可直接打开 [修复记录](docs/REPAIRS.md)、[仓库 Actions](https://github.com/qzj1472/Venera-Cimoc-ziyong/actions) 和 [公共分发检查](docs/distribution-check.json)。

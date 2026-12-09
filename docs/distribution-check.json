@@ -1,0 +1,272 @@
+{
+  "scope": "public subscription documents and three runtime-tested scripts; direct and configured system proxy, geography unverified",
+  "checked_at": "2026-12-09T05:10:30.975635+00:00",
+  "passed": 18,
+  "total": 24,
+  "results": [
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/index.json",
+      "path": "venera/index.json",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:10.158570+00:00",
+      "status": "failed",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/index.json",
+      "path": "venera/index.json",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:10.159568+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/index.json",
+      "sha256": "576b69c1dcaf66b3fca1ef38b86324bd38ab49c5d9850cc94b529a3566afc71e",
+      "bytes": 46183,
+      "matches_local": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/mirror.json",
+      "path": "venera/mirror.json",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:10.159568+00:00",
+      "status": "failed",
+      "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/mirror.json",
+      "path": "venera/mirror.json",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:10.222789+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/mirror.json",
+      "sha256": "bb06d0a433b087a1696aa289ee9a2d3bbcba946fd81df613dcb12d6f29f3008c",
+      "bytes": 45988,
+      "matches_local": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/cimoc/sourceBaseUrl.json",
+      "path": "cimoc/sourceBaseUrl.json",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:10.224827+00:00",
+      "status": "failed",
+      "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/cimoc/sourceBaseUrl.json",
+      "path": "cimoc/sourceBaseUrl.json",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:10.265721+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/cimoc/sourceBaseUrl.json",
+      "sha256": "a94602df24a33f6c4e3aa5f747d435c9e61a855ac63c666544b472f12a45a9e9",
+      "bytes": 33005,
+      "matches_local": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/xkcd.js",
+      "path": "venera/scripts/xkcd.js",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:10.266266+00:00",
+      "status": "failed",
+      "error": "The read operation timed out"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/xkcd.js",
+      "path": "venera/scripts/xkcd.js",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:10.310915+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/xkcd.js",
+      "sha256": "bc1f331c94bfb81109f406375bf7492c76f6c8096eee5aeba38b002992eea3f0",
+      "bytes": 4086,
+      "matches_local": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/terrahistoricus.js",
+      "path": "venera/scripts/terrahistoricus.js",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:10.405760+00:00",
+      "status": "failed",
+      "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/terrahistoricus.js",
+      "path": "venera/scripts/terrahistoricus.js",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:10.426770+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/terrahistoricus.js",
+      "sha256": "5905d6dfef065b8c016c2eb2b7b66119d274bc8f36f2985027652d04514c33a8",
+      "bytes": 8670,
+      "matches_local": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/naver_webtoon_ko.js",
+      "path": "venera/scripts/naver_webtoon_ko.js",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:10.815068+00:00",
+      "status": "failed",
+      "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/naver_webtoon_ko.js",
+      "path": "venera/scripts/naver_webtoon_ko.js",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:10.837653+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/naver_webtoon_ko.js",
+      "sha256": "3fb1d8759f3f40d36a1ca81d0c59a20d700e4268be6b19188c7d09c60bd2c0a7",
+      "bytes": 5251,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/index.json",
+      "path": "venera/index.json",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:10.848770+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/index.json",
+      "sha256": "576b69c1dcaf66b3fca1ef38b86324bd38ab49c5d9850cc94b529a3566afc71e",
+      "bytes": 46183,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/index.json",
+      "path": "venera/index.json",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:10.880499+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/index.json",
+      "sha256": "576b69c1dcaf66b3fca1ef38b86324bd38ab49c5d9850cc94b529a3566afc71e",
+      "bytes": 46183,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/mirror.json",
+      "path": "venera/mirror.json",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:10.919309+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/mirror.json",
+      "sha256": "bb06d0a433b087a1696aa289ee9a2d3bbcba946fd81df613dcb12d6f29f3008c",
+      "bytes": 45988,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/mirror.json",
+      "path": "venera/mirror.json",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:11.276804+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/mirror.json",
+      "sha256": "bb06d0a433b087a1696aa289ee9a2d3bbcba946fd81df613dcb12d6f29f3008c",
+      "bytes": 45988,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/cimoc/sourceBaseUrl.json",
+      "path": "cimoc/sourceBaseUrl.json",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:11.627253+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/cimoc/sourceBaseUrl.json",
+      "sha256": "a94602df24a33f6c4e3aa5f747d435c9e61a855ac63c666544b472f12a45a9e9",
+      "bytes": 33005,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/cimoc/sourceBaseUrl.json",
+      "path": "cimoc/sourceBaseUrl.json",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:11.821837+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/cimoc/sourceBaseUrl.json",
+      "sha256": "a94602df24a33f6c4e3aa5f747d435c9e61a855ac63c666544b472f12a45a9e9",
+      "bytes": 33005,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/xkcd.js",
+      "path": "venera/scripts/xkcd.js",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:12.337186+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/xkcd.js",
+      "sha256": "bc1f331c94bfb81109f406375bf7492c76f6c8096eee5aeba38b002992eea3f0",
+      "bytes": 4086,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/xkcd.js",
+      "path": "venera/scripts/xkcd.js",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:12.560110+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/xkcd.js",
+      "sha256": "bc1f331c94bfb81109f406375bf7492c76f6c8096eee5aeba38b002992eea3f0",
+      "bytes": 4086,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/terrahistoricus.js",
+      "path": "venera/scripts/terrahistoricus.js",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:13.265657+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/terrahistoricus.js",
+      "sha256": "5905d6dfef065b8c016c2eb2b7b66119d274bc8f36f2985027652d04514c33a8",
+      "bytes": 8670,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/terrahistoricus.js",
+      "path": "venera/scripts/terrahistoricus.js",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:13.483991+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/terrahistoricus.js",
+      "sha256": "5905d6dfef065b8c016c2eb2b7b66119d274bc8f36f2985027652d04514c33a8",
+      "bytes": 8670,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/naver_webtoon_ko.js",
+      "path": "venera/scripts/naver_webtoon_ko.js",
+      "route": "direct",
+      "checked_at": "2026-12-09T05:10:13.571074+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/naver_webtoon_ko.js",
+      "sha256": "3fb1d8759f3f40d36a1ca81d0c59a20d700e4268be6b19188c7d09c60bd2c0a7",
+      "bytes": 5251,
+      "matches_local": true
+    },
+    {
+      "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/naver_webtoon_ko.js",
+      "path": "venera/scripts/naver_webtoon_ko.js",
+      "route": "system-proxy",
+      "checked_at": "2026-12-09T05:10:13.930191+00:00",
+      "status": "passed",
+      "http_status": 200,
+      "final_url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/naver_webtoon_ko.js",
+      "sha256": "3fb1d8759f3f40d36a1ca81d0c59a20d700e4268be6b19188c7d09c60bd2c0a7",
+      "bytes": 5251,
+      "matches_local": true
+    }
+  ]
+}

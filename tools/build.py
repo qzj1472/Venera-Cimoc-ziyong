@@ -21,7 +21,7 @@ def read(path):
 def write(path, value):
     target = ROOT / path
     target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    target.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
 
 
 def csv_file(path, rows, fields):
@@ -146,7 +146,7 @@ def main():
             path = ROOT / 'venera/scripts' / (metadata['key'] + '.js')
             path.parent.mkdir(parents=True, exist_ok=True)
             text = (ROOT / item['native_file']).read_text(encoding='utf-8')
-            path.write_text(text, encoding='utf-8')
+            path.write_text(text, encoding='utf-8', newline='\n')
             url = base + '/venera/scripts/' + metadata['key'] + '.js'
             distribution = 'native-project-implementation'
             published_hash = hashlib.sha256(text.encode()).hexdigest()
@@ -166,7 +166,7 @@ def main():
             text = text[:parsed['metadata']['classEnd']] + insertion + text[parsed['metadata']['classEnd']:]
             path = ROOT / 'venera/scripts' / (metadata['key'] + '.js')
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(text, encoding='utf-8')
+            path.write_text(text, encoding='utf-8', newline='\n')
             url = new_url
             distribution = 'local-apache-adaptation; update-url-only'
             published_hash = hashlib.sha256(text.encode()).hexdigest()
@@ -251,7 +251,7 @@ def create_docs(policy, categories, stats, catalog):
     lines.extend(['', '分类可交叉：中文语言不代表中国大陆站点；日文／韩文标签仅为原文候选，不按站名断定生肉。没有确认分级的保留未知，不能当全年龄。空分类表示尚无可发布的目标客户端实现，其他生态参考项仍保留在完整目录。', '', 'Cimoc 使用完整配置；[Cimoc 分类表](catalog/cimoc.csv)用于查看 key、角色、分级和访问状态，不将服务器、兼容别名、开关误算成独立图源。', '', '## 当前覆盖与状态', '', f'- Venera：{stats["venera_sources"]} 个去重后的实现；{stats["venera_vendored_apache"]} 个 Apache-2.0 转换源随仓库提供，{stats["venera_upstream_links"]} 个通过上游脚本 URL 导入。', f'- Cimoc：{stats["cimoc_configuration_items"]} 项兼容配置。基线为 miuscapp 公开配置；保留原站点地址，仅将两个更新回退字段指回本仓库。', f'- 跨生态参考目录：{stats["catalog_records"]} 条记录；格式不兼容的条目标记 reference-only，不混入客户端索引。', '- 访问成功只证明当时取得响应；搜索、详情、章节、图片和实际宿主阅读分别验收。当前 read-verified 数量为 0。', '- 失败源保留原因及镜像/HTTPS修复线索，不根据一次失败直接删除，也不把未经解析验证的替代域名写进 Cimoc。', '', '## 列表、分类与修复', '', '- [Venera 分类目录](catalog/venera.csv)、[完整 JSON](catalog/venera.json)', '- [同站/同 key 备选及选择记录](catalog/venera-alternatives.json)', '- [所有生态候选分类](catalog/all-sources.csv)、[完整 JSON](catalog/all-sources.json)', '- [精确 URL 分组](catalog/endpoint-groups.json)', '- [Cimoc 配置分类](catalog/cimoc.csv)、[上游原配置](cimoc/upstream-original.json)', '- [失败项与修复证据](data/repair-evidence.json)', '- [参考仓库与许可说明](REFERENCES.md)', '- [转换与验收边界](docs/COMPATIBILITY.md)', '', '## 自动更新', '', 'GitHub Actions 每日获取配置内上游索引和脚本，验证语法与格式，重新去重分类并生成导入文件；生成或验证失败则不提交，现有发布文件保留。手动运行 workflow_dispatch 可立即刷新。首次推送后的 Actions 状态应在仓库 Actions 页面查看。', '', '本地使用 Python 3.11+ 与 Node 20+：npm ci，然后 python tools/refresh.py，再 npm run build、npm run validate、npm test。站点访问抽测独立于脚本分发测试；data/site-status.json 每条带时间与路由。新源无访问证据时标未验证。', '', '## 归属', '', '感谢参考仓库的作者和贡献者。自有工具遵循根 LICENSE；upstream/venera 与 venera/scripts 的 20 个转换源遵循 Apache-2.0，保留 SPDX 与上游 URL，见 licenses/Apache-2.0.txt、THIRD_PARTY_NOTICES.md。未检测到明确再分发许可的脚本只引用上游地址。漫画内容权利与图源代码许可分别处理。', ''])
     lines = [line.replace(f'{stats["venera_vendored_apache"]} 个 Apache-2.0 转换源随仓库提供，', f'{stats["venera_native"]} 个本项目新增源、{stats["venera_vendored_apache"]} 个 Apache-2.0 转换源随仓库提供，').replace('当前 read-verified 数量为 0。', '当前实际 APK read-verified 数量为 0；适配环境的搜索到图片抽测见 [运行记录](docs/runtime-smoke.json)。') for line in lines]
     lines = [re.sub(re.escape(mirror) + r'/venera/([^\s\])]*?)index\.json', lambda match: mirror + '/venera/' + match[1] + 'mirror.json', line) for line in lines]
-    lines.extend(['', '镜像索引的安装链接同步改写为镜像路径；上游脚本内部的自更新地址仍可能使用 GitHub，需要可访问的网络。', '', '每日任务还检查已发布 Venera/Cimoc 的已知主页，记录在 [最新主页检查](docs/last-health.json)。本地可运行 python tools/health.py 后重新 build。Cimoc 的分类 JSON 位于 catalog/cimoc-categories，仅供查看，导入始终使用完整配置。', ''])
+    lines.extend(['', '镜像索引的安装链接同步改写为镜像路径；上游脚本内部的自更新地址仍可能使用 GitHub，需要可访问的网络。', '', '每日北京时间 10:17 触发任务，还检查已发布 Venera/Cimoc 的已知主页，记录在 [最新主页检查](docs/last-health.json)。分类反映最近检查主机的结果；Actions 没有代理时，代理分类可能为空。本地可运行 python tools/health.py 后重新 build。Cimoc 的分类 JSON 位于 catalog/cimoc-categories，仅供查看，导入始终使用完整配置。', '', '可直接打开 [修复记录](docs/REPAIRS.md)、[仓库 Actions](https://github.com/' + repo + '/actions) 和 [公共分发检查](docs/distribution-check.json)。', ''])
     (ROOT / 'README.md').write_text('\n'.join(lines), encoding='utf-8')
     refs = ['# 参考仓库', '', '以下保留来源，不将跨生态源码当成已转换可用源。星数和更新时间为 2026-12-09 调研快照；最新运行状态另看 Actions。', '', '| 仓库 | 生态 | 星数快照 | 用途 |', '| --- | --- | ---: | --- |']
     for item in read('data/repositories.json'):

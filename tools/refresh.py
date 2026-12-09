@@ -19,7 +19,7 @@ def load(path):
 def save(path, value):
     file = ROOT / path
     file.parent.mkdir(parents=True, exist_ok=True)
-    file.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    file.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
 
 
 def download(url):
@@ -85,7 +85,7 @@ def main():
                 body, download_url = future.result()
                 text = body.decode('utf-8-sig')
                 path = folder / (hashlib.sha256(item['url'].encode()).hexdigest() + '.js')
-                path.write_text(text, encoding='utf-8')
+                path.write_bytes(body)
                 inspected_jobs.append({**item, 'download_url': download_url, 'path': str(path), 'sha256': hashlib.sha256(body).hexdigest()})
             except Exception as error:
                 failed.append({**item, 'error': str(error)})
@@ -103,7 +103,7 @@ def main():
         row = {'repository': item['repository'], 'url': item['url'], 'download_url': item.get('download_url', item['url']), 'sha256': item['sha256'], 'metadata': {key: metadata.get(key) for key in ('className', 'name', 'key', 'version', 'minAppVersion', 'url', 'homes')}, 'redistributable': redistributable}
         if redistributable:
             row['local_file'] = 'upstream/venera/' + filename
-            (ROOT / row['local_file']).write_text(text, encoding='utf-8')
+            (ROOT / row['local_file']).write_bytes(Path(item['path']).read_bytes())
         new.append(row)
     if not new:
         raise RuntimeError('No valid refreshed scripts; previous snapshot retained')

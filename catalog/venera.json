@@ -1590,7 +1590,7 @@
     "repository": "venera-app/venera-configs",
     "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/happy.js",
     "upstream_sha256": "656f038a7b134135bca51e1eaca1c3e1ba761d2daa8d89e26d085b1bd8950180",
-    "published_url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/happy.js",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/happy.js",
     "published_sha256": "656f038a7b134135bca51e1eaca1c3e1ba761d2daa8d89e26d085b1bd8950180",
     "distribution": "upstream-link; no-third-party-code-republication",
     "classification_evidence": "upstream metadata; unknown fields retained"
@@ -2512,7 +2512,7 @@
     "repository": "handahao666-boop/venera_comic_source",
     "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mangabz.js",
     "upstream_sha256": "4beecb5beefc38a78944c31ddca95161d235455912b80d3af3bb69f2e59bc418",
-    "published_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mangabz.js",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mangabz.js",
     "published_sha256": "4beecb5beefc38a78944c31ddca95161d235455912b80d3af3bb69f2e59bc418",
     "distribution": "upstream-link; no-third-party-code-republication",
     "classification_evidence": "upstream metadata; unknown fields retained"
@@ -4386,7 +4386,7 @@
     "repository": "handahao666-boop/venera_comic_source",
     "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/wmanhua.js",
     "upstream_sha256": "113b94d281f16f53877f75c18df909c2e0b3e3233746cb99ac7b3976e6cc0398",
-    "published_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/wmanhua.js",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/wmanhua.js",
     "published_sha256": "113b94d281f16f53877f75c18df909c2e0b3e3233746cb99ac7b3976e6cc0398",
     "distribution": "upstream-link; no-third-party-code-republication",
     "classification_evidence": "upstream metadata; unknown fields retained"
@@ -4690,7 +4690,7 @@
     "repository": "handahao666-boop/venera_comic_source",
     "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zaimanhua.js",
     "upstream_sha256": "96b89df7bcdaa2f3c1a02d15ce19575c5fdffceb768083dff552c8afc5969f1b",
-    "published_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/zaimanhua.js",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zaimanhua.js",
     "published_sha256": "96b89df7bcdaa2f3c1a02d15ce19575c5fdffceb768083dff552c8afc5969f1b",
     "distribution": "upstream-link; no-third-party-code-republication",
     "classification_evidence": "upstream metadata; unknown fields retained"

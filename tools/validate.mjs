@@ -3,6 +3,7 @@ import { readFileSync, existsSync, readdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { inspect } from './inspect.mjs';
 import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
 
 export const root = resolve(fileURLToPath(new URL('..', import.meta.url)));
 export const read = path => JSON.parse(readFileSync(resolve(root, path), 'utf8'));
@@ -29,6 +30,7 @@ export function validate() {
             assert.equal(metadata.key, entry.key);
             assert.equal(metadata.version, entry.version);
             assert.equal(metadata.url, entry.url);
+            assert.equal(createHash('sha256').update(readFileSync(resolve(root, path))).digest('hex'), row.published_sha256);
         }
     }
     for (const [category, count] of Object.entries(summary.venera_categories)) {
@@ -52,6 +54,9 @@ export function validate() {
     assert(!existsSync(resolve(root, 'xcimoc')));
     assert(!read('catalog/all-sources.json').some(row => row.ecosystem === 'XCimoc'));
     const scripts = readdirSync(resolve(root, 'venera/scripts')).filter(path => path.endsWith('.js'));
+    for (const candidate of read('data/venera-candidates.json').filter(row => row.local_file)) {
+        assert.equal(createHash('sha256').update(readFileSync(resolve(root, candidate.local_file))).digest('hex'), candidate.sha256);
+    }
     assert.equal(scripts.length, summary.venera_vendored_apache + summary.venera_native);
     return { indexEntries: index.length, localScripts: scripts.length, cimocKeys: Object.keys(cimoc).length, categories: Object.keys(summary.venera_categories).length };
 }
