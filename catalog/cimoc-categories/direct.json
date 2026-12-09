@@ -1,8 +1,26 @@
 [
   {
-    "key": "GUILUOLIMANHUA",
+    "key": "BILIMANHUA",
     "role": "source-or-parser-config",
-    "home_url": "http://m.ymgjmh.com/",
+    "home_url": "https://www.bilimanga.net/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "MYCOMIC",
+    "role": "source-or-parser-config",
+    "home_url": "https://mycomic.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -21,6 +39,24 @@
     "key": "DUMANWU",
     "role": "source-or-parser-config",
     "home_url": "http://dumanwu1.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "YYMANHUA",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.yymanhua.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -72,9 +108,48 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "KOMIIC",
+    "role": "source-or-parser-config",
+    "home_url": "https://komiic.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh-Hant"
+    ],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "Komiic繁体中文站",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "DASHUMANHUA",
     "role": "source-or-parser-config",
     "home_url": "https://www.dashumanhua.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "YOUMANHUAWU",
+    "role": "source-or-parser-config",
+    "home_url": "https://umh5.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -187,24 +262,6 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "BODONGMH",
-    "role": "source-or-parser-config",
-    "home_url": "https://ikmmh.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": true,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "MH160CC",
     "role": "source-or-parser-config",
     "home_url": "https://www.mh160mh.com/",
@@ -281,9 +338,9 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "VOMIC2",
+    "key": "XMANHUA",
     "role": "source-or-parser-config",
-    "home_url": "http://www.vomicmh.com/",
+    "home_url": "https://xmanhua.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -299,9 +356,9 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "TUHAOMHV2",
+    "key": "VOMIC2",
     "role": "source-or-parser-config",
-    "home_url": "https://www.tuho123.com/",
+    "home_url": "http://www.vomicmh.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -371,24 +428,6 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "YOUDM",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.udm123.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "SHOUJIMH",
     "role": "source-or-parser-config",
     "home_url": "http://www.gmanhua.com/",
@@ -403,24 +442,6 @@
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "YEMANMH",
-    "role": "source-or-parser-config",
-    "home_url": "https://m.mhkami.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": true,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
@@ -479,9 +500,9 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "BUKA",
+    "key": "CARTOONMAD",
     "role": "url-or-server-or-alias",
-    "home_url": "https://www.bukamh.org/",
+    "home_url": "https://www.cartoonmad.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -492,6 +513,27 @@
       "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "COPYMH",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://www.copy20.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "拷贝漫画中文阅读",
     "has_selectors": false,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
@@ -521,6 +563,84 @@
     "key": "DMZJFIX",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.wmh1234.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "IKANMAN",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://www.manhuagui.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "漫画柜中文阅读",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "IKANMANTW",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://tw.manhuagui.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh-Hant"
+    ],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "漫画柜繁体分区，不据域名前缀推定运营地区",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "IKANMANSERVER",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://i.hamreus.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "MANGABZ",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://www.mangabz.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -590,9 +710,9 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "MH50",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.maofly.com/",
+    "key": "MH57SERVER",
+    "role": "url-or-server-or-alias",
+    "home_url": "http://imagesold.502215.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -603,7 +723,7 @@
       "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": true,
+    "has_selectors": false,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
@@ -629,24 +749,6 @@
     "key": "PUFEI",
     "role": "url-or-server-or-alias",
     "home_url": "http://m.pufei.cc/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "QIMIAOMH",
-    "role": "url-or-server-or-alias",
-    "home_url": "https://www.qimiaomh.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -719,24 +821,6 @@
       "direct"
     ],
     "classification_evidence": "腾讯动漫移动站",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "TUHAO",
-    "role": "url-or-server-or-alias",
-    "home_url": "https://www.kawazhuyy.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
@@ -843,27 +927,9 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "FEIXUEMH",
+    "key": "BOLEFU",
     "role": "source-or-parser-config",
-    "home_url": "https://www.feixuemh.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": true,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "ZERO",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.zerobywdlss.com/",
+    "home_url": "http://www.mxqf.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -882,6 +948,24 @@
     "key": "CoCoManHua",
     "role": "source-or-parser-config",
     "home_url": "https://www.colamanga.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "MangaBZManHua",
+    "role": "source-or-parser-config",
+    "home_url": "http://www.mangabz.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -918,24 +1002,6 @@
     "key": "ShouJiManHua",
     "role": "source-or-parser-config",
     "home_url": "http://www.gmanhua.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "ManHuaCat",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.maofly.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -1062,9 +1128,48 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "CopyManHua",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.2026copy.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "拷贝漫画中文阅读别名解析器",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "backup_update",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.cimoc.top/cimoc/sourc/master/raw/sourceBaseUrl.json",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "update_backup_my",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],

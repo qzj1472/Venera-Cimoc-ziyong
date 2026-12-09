@@ -5,7 +5,7 @@
     "version": "1.0.8",
     "fileName": "Komiic.js",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/komiic_dual.js",
-    "description": "中文 / 国际／其他语言 / 分级未确认 / 检查主机代理有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 国际／其他语言 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
   {
@@ -23,7 +23,7 @@
     "version": "1.0.1",
     "fileName": "ccc.js",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ccc.js",
-    "description": "中文 / 国际／其他语言 / 分级未确认 / 检查主机代理有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 国际／其他语言 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
   {
@@ -68,7 +68,7 @@
     "version": "1.2.0",
     "fileName": "ehentai.js",
     "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/ehentai.js",
-    "description": "国际／其他语言 / 成人 / 检查主机代理有响应；来源 laincat/vensrc；阅读未验收",
+    "description": "国际／其他语言 / 成人 / 检查主机直连有响应；来源 laincat/vensrc；阅读未验收",
     "minAppVersion": "1.5.3"
   },
   {
@@ -77,7 +77,7 @@
     "version": "1.0.0",
     "fileName": "globalcomix.js",
     "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/globalcomix.js",
-    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机代理有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
@@ -95,7 +95,7 @@
     "version": "1.1.2",
     "fileName": "hitomi.js",
     "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hitomi.js",
-    "description": "国际／其他语言 / 成人 / 检查主机代理有响应；来源 venera-app/venera-configs；阅读未验收",
+    "description": "国际／其他语言 / 成人 / 检查主机直连有响应；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.4.6"
   },
   {
@@ -158,7 +158,7 @@
     "version": "1.1.2",
     "fileName": "nhentai.js",
     "url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
-    "description": "国际／其他语言 / 成人 / 检查主机代理有响应；来源 laincat/vensrc；阅读未验收",
+    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
     "minAppVersion": "1.0.0"
   },
   {
@@ -167,7 +167,7 @@
     "version": "1.9.0",
     "fileName": "pixiv.js",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/pixiv.js",
-    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机代理有响应；来源 Junkrat9527/venera-sources；阅读未验收",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机直连有响应；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   },
   {
@@ -203,7 +203,7 @@
     "version": "1.0.0",
     "fileName": "toomics.js",
     "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/toomics.js",
-    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机代理有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
@@ -230,7 +230,7 @@
     "version": "4.9.3",
     "fileName": "yandere.js",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
-    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机代理有响应；来源 Junkrat9527/venera-sources；阅读未验收",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   }
 ]

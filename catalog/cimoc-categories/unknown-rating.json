@@ -3,6 +3,24 @@
     "key": "GUILUOLIMANHUA",
     "role": "source-or-parser-config",
     "home_url": "http://m.ymgjmh.com/",
+    "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "BILIMANHUA",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.bilimanga.net/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -18,35 +36,17 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "BILIMANHUA",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.bilimanga.net/",
-    "homepage_status": "http-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "MYCOMIC",
     "role": "source-or-parser-config",
     "home_url": "https://mycomic.com/",
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -93,14 +93,14 @@
     "key": "QIMANHUA",
     "role": "source-or-parser-config",
     "home_url": "https://www.qimanwu.org/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -129,14 +129,14 @@
     "key": "YYMANHUA",
     "role": "source-or-parser-config",
     "home_url": "https://www.yymanhua.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -219,7 +219,7 @@
     "key": "KOMIIC",
     "role": "source-or-parser-config",
     "home_url": "https://komiic.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh-Hant"
@@ -229,7 +229,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "Komiic繁体中文站",
     "has_selectors": false,
@@ -258,14 +258,14 @@
     "key": "YOUMANHUAWU",
     "role": "source-or-parser-config",
     "home_url": "https://umh5.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -427,14 +427,14 @@
     "key": "GoDaMH",
     "role": "source-or-parser-config",
     "home_url": "https://cn.godamanga.art/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -445,14 +445,14 @@
     "key": "BODONGMH",
     "role": "source-or-parser-config",
     "home_url": "https://ikmmh.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -539,14 +539,14 @@
     "key": "XMANHUA",
     "role": "source-or-parser-config",
     "home_url": "https://xmanhua.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -593,14 +593,14 @@
     "key": "TUHAOMHV2",
     "role": "source-or-parser-config",
     "home_url": "https://www.tuho123.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -665,14 +665,14 @@
     "key": "YOUDM",
     "role": "source-or-parser-config",
     "home_url": "https://www.udm123.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -701,14 +701,14 @@
     "key": "YEMANMH",
     "role": "source-or-parser-config",
     "home_url": "https://m.mhkami.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -845,14 +845,14 @@
     "key": "BAINIANMH",
     "role": "source-or-parser-config",
     "home_url": "https://m.bnman.net/",
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -917,7 +917,7 @@
     "key": "ANIMX2",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.2animx.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -935,14 +935,14 @@
     "key": "BAINIAN",
     "role": "url-or-server-or-alias",
     "home_url": "https://m.bnman.net/",
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -953,6 +953,24 @@
     "key": "BUKA",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.bukamh.org/",
+    "homepage_status": "http-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "CARTOONMAD",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://www.cartoonmad.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -968,28 +986,10 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "CARTOONMAD",
-    "role": "url-or-server-or-alias",
-    "home_url": "https://www.cartoonmad.com/",
-    "homepage_status": "proxy-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "proxy"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "CCMH",
     "role": "url-or-server-or-alias",
     "home_url": "http://m.ccmh16.com/",
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1007,7 +1007,7 @@
     "key": "CCTUKU",
     "role": "url-or-server-or-alias",
     "home_url": "http://m.tuku.cc/",
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1079,7 +1079,7 @@
     "key": "COPYMH",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.copy20.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -1089,7 +1089,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "拷贝漫画中文阅读",
     "has_selectors": false,
@@ -1139,7 +1139,7 @@
     "key": "DMZJ",
     "role": "url-or-server-or-alias",
     "home_url": "http://m.dmzj.com/",
-    "homepage_status": "http-error",
+    "homepage_status": "not-found",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -1178,7 +1178,7 @@
     "key": "DMZJPICTURE",
     "role": "url-or-server-or-alias",
     "home_url": "http://images.dmzj.com/",
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1469,7 +1469,7 @@
     "key": "IKANMAN",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.manhuagui.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -1479,7 +1479,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "漫画柜中文阅读",
     "has_selectors": false,
@@ -1490,7 +1490,7 @@
     "key": "IKANMANTW",
     "role": "url-or-server-or-alias",
     "home_url": "https://tw.manhuagui.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh-Hant"
@@ -1500,7 +1500,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "漫画柜繁体分区，不据域名前缀推定运营地区",
     "has_selectors": false,
@@ -1511,14 +1511,14 @@
     "key": "IKANMANSERVER",
     "role": "url-or-server-or-alias",
     "home_url": "https://i.hamreus.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -1529,14 +1529,14 @@
     "key": "MANGABZ",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.mangabz.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -1643,14 +1643,14 @@
     "key": "MH50",
     "role": "source-or-parser-config",
     "home_url": "https://www.maofly.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -1679,14 +1679,14 @@
     "key": "MH57SERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://imagesold.502215.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -1769,7 +1769,7 @@
     "key": "MH517",
     "role": "url-or-server-or-alias",
     "home_url": "http://m.517mh.net/",
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1805,7 +1805,7 @@
     "key": "MIGU",
     "role": "url-or-server-or-alias",
     "home_url": "http://www.migudm.cn/",
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -1881,7 +1881,7 @@
     "key": "PUFEISERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://res.img.shengda0769.com/",
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1917,14 +1917,14 @@
     "key": "QIMIAOMH",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.qimiaomh.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -1997,14 +1997,14 @@
     "key": "TUHAO",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.kawazhuyy.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2037,7 +2037,7 @@
     "key": "U17_SO",
     "role": "url-or-server-or-alias",
     "home_url": "http://so.u17.com/",
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -2249,14 +2249,14 @@
     "key": "FEIXUEMH",
     "role": "source-or-parser-config",
     "home_url": "https://www.feixuemh.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -2289,14 +2289,14 @@
     "key": "BOLEFU",
     "role": "source-or-parser-config",
     "home_url": "http://www.mxqf.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -2307,14 +2307,14 @@
     "key": "ZERO",
     "role": "source-or-parser-config",
     "home_url": "https://www.zerobywdlss.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -2382,14 +2382,14 @@
     "key": "MangaBZManHua",
     "role": "source-or-parser-config",
     "home_url": "http://www.mangabz.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2472,14 +2472,14 @@
     "key": "ManHuaCat",
     "role": "source-or-parser-config",
     "home_url": "https://www.maofly.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2583,14 +2583,14 @@
     "key": "GuFengManHua",
     "role": "source-or-parser-config",
     "home_url": "https://m.gufengmh.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2676,7 +2676,7 @@
     "key": "CopyManHua",
     "role": "source-or-parser-config",
     "home_url": "https://www.2026copy.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -2686,7 +2686,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "拷贝漫画中文阅读别名解析器",
     "has_selectors": false,
@@ -2715,14 +2715,14 @@
     "key": "update_backup_my",
     "role": "url-or-server-or-alias",
     "home_url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,

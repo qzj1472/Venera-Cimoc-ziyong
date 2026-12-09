@@ -47,7 +47,7 @@
     "key": "MIGU",
     "role": "url-or-server-or-alias",
     "home_url": "http://www.migudm.cn/",
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh"

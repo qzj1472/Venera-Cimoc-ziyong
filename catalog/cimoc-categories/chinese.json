@@ -3,7 +3,7 @@
     "key": "KOMIIC",
     "role": "source-or-parser-config",
     "home_url": "https://komiic.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh-Hant"
@@ -13,7 +13,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "Komiic繁体中文站",
     "has_selectors": false,
@@ -89,7 +89,7 @@
     "key": "COPYMH",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.copy20.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -99,7 +99,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "拷贝漫画中文阅读",
     "has_selectors": false,
@@ -131,7 +131,7 @@
     "key": "DMZJ",
     "role": "url-or-server-or-alias",
     "home_url": "http://m.dmzj.com/",
-    "homepage_status": "http-error",
+    "homepage_status": "not-found",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -173,7 +173,7 @@
     "key": "IKANMAN",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.manhuagui.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -183,7 +183,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "漫画柜中文阅读",
     "has_selectors": false,
@@ -194,7 +194,7 @@
     "key": "IKANMANTW",
     "role": "url-or-server-or-alias",
     "home_url": "https://tw.manhuagui.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh-Hant"
@@ -204,7 +204,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "漫画柜繁体分区，不据域名前缀推定运营地区",
     "has_selectors": false,
@@ -257,7 +257,7 @@
     "key": "MIGU",
     "role": "url-or-server-or-alias",
     "home_url": "http://www.migudm.cn/",
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -516,7 +516,7 @@
     "key": "CopyManHua",
     "role": "source-or-parser-config",
     "home_url": "https://www.2026copy.com/",
-    "homepage_status": "proxy-http-reachable",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -526,7 +526,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "proxy"
+      "direct"
     ],
     "classification_evidence": "拷贝漫画中文阅读别名解析器",
     "has_selectors": false,

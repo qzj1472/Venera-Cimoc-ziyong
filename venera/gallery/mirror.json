@@ -140,7 +140,7 @@
     "version": "1.9.0",
     "fileName": "pixiv.js",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/pixiv.js",
-    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机代理有响应；来源 Junkrat9527/venera-sources；阅读未验收",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机直连有响应；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   },
   {
@@ -176,7 +176,7 @@
     "version": "4.9.3",
     "fileName": "yandere.js",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
-    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机代理有响应；来源 Junkrat9527/venera-sources；阅读未验收",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   }
 ]
