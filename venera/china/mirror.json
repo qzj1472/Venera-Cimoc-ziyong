@@ -1,0 +1,83 @@
+[
+  {
+    "name": "《崩坏3》IP站",
+    "key": "bh3",
+    "version": "1.0.2",
+    "fileName": "bh3.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/bh3.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "咚漫",
+    "key": "dongmanmanhua",
+    "version": "1.0.6",
+    "fileName": "dongmanmanhua.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dongmanmanhua.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "快看漫画",
+    "key": "kuaikanmanhua",
+    "version": "1.0.0",
+    "fileName": "kuaikanmanhua.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/kuaikanmanhua.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "LOFTER 同人图文",
+    "key": "lofter",
+    "version": "1.0.1",
+    "fileName": "lofter.js",
+    "url": "https://cdn.jsdmirror.com/gh/hgnbh/sw@4f1cff24024ab591d245d9a8f01a9cb1c60f6803/lofter.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 画廊／写真／插画 / 检查主机直连有响应；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "4399漫画网",
+    "key": "mh4399",
+    "version": "1.0.3",
+    "fileName": "mh4399.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh4399.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "漫客栈",
+    "key": "mkzhan",
+    "version": "1.0.0",
+    "fileName": "mkzhan.js",
+    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 diandianmi77/cimoc-sources；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "腾讯动漫（正版）",
+    "key": "qq_comic_official_v1",
+    "version": "1.0.3",
+    "fileName": "qq_comic_official_v1.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tencent_comic_official.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "SF漫画",
+    "key": "sfacg_manhua",
+    "version": "1.0.0",
+    "fileName": "sfacg_manhua.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sfacg_manhua.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "泰拉记事社",
+    "key": "terrahistoricus",
+    "version": "1.0.1",
+    "fileName": "terrahistoricus.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/terrahistoricus.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  }
+]

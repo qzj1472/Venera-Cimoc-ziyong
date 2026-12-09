@@ -1,0 +1,158 @@
+[
+  {
+    "key": "EHENTAI",
+    "role": "global-or-non-url-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "adult",
+    "languages": [
+      "multi"
+    ],
+    "region": "international",
+    "categories": [
+      "all",
+      "international",
+      "adult",
+      "attention"
+    ],
+    "classification_evidence": "E-Hentai成人画廊；基线地址为空",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "JMTT",
+    "role": "global-or-non-url-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "adult",
+    "languages": [
+      "zh"
+    ],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "attention"
+    ],
+    "classification_evidence": "禁漫成人目录；基线地址为空",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "BASEURLHLV2",
+    "role": "source-or-parser-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "adult",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "adult",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "BASEURLJMV2",
+    "role": "source-or-parser-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "adult",
+    "languages": [
+      "zh"
+    ],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "attention"
+    ],
+    "classification_evidence": "禁漫第二版加密地址配置，不修改编码值",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "HHAAZZ",
+    "role": "global-or-non-url-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "adult",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "adult",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "HHAAZZ_SW",
+    "role": "global-or-non-url-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "adult",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "adult",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "JOYHENTAI",
+    "role": "global-or-non-url-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "adult",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "adult",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "WNACG",
+    "role": "source-or-parser-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "adult",
+    "languages": [
+      "zh"
+    ],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "attention"
+    ],
+    "classification_evidence": "绅士漫画中文成人目录；通过updateUrl发现地址",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  }
+]

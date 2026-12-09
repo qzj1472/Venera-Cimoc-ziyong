@@ -1,0 +1,47 @@
+[
+  {
+    "name": "カドコミ",
+    "key": "comic_walker",
+    "version": "1.0.1",
+    "fileName": "comic_walker.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comic_walker.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "MangaRaw",
+    "key": "mangaraw",
+    "version": "1.0.0",
+    "fileName": "mangaraw.js",
+    "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b/mangaraw.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 混合分级；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Rawkuma",
+    "key": "rawkuma",
+    "version": "1.1.0",
+    "fileName": "rawkuma.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rawkuma.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "少年ジャンプ＋",
+    "key": "shonen_jump_plus",
+    "version": "1.2.0",
+    "fileName": "shonen_jump_plus.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/shonen_jump_plus.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "サンデーうぇぶり",
+    "key": "sunday_webry",
+    "version": "1.0.0",
+    "fileName": "sunday_webry.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sunday_webry.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  }
+]

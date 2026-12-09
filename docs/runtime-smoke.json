@@ -1,0 +1,279 @@
+{
+  "environment": "Node compatibility adapter with Python HTTPS requests using local system routing; not Android APK",
+  "scope": "search, details, chapters, image listing and one image body per source",
+  "results": [
+    {
+      "key": "xkcd",
+      "checkedAt": "2026-12-09T05:09:15.862Z",
+      "steps": [
+        {
+          "operation": "search",
+          "count": 1,
+          "sampleId": "3314",
+          "sampleTitle": "漏洞"
+        },
+        {
+          "operation": "details-and-chapters",
+          "count": 1,
+          "first": "strip",
+          "last": "strip"
+        },
+        {
+          "operation": "chapter-images",
+          "count": 1,
+          "chapter": "strip"
+        },
+        {
+          "operation": "image-bytes",
+          "status": 200,
+          "url": "https://xkcd.tw/strip/3314.png",
+          "contentType": "image/png",
+          "bytes": 32444,
+          "sha256": "65a9ba814138515183ebabb8e7c58026cf02c124d55d995f4c6a7fa81ae9419a",
+          "imageSignature": true
+        }
+      ],
+      "requests": [
+        {
+          "status": 200,
+          "url": "https://xkcd.tw/api/strips.json",
+          "contentType": "application/json; charset=utf-8",
+          "bytes": 283887,
+          "sha256": "7eb79d32271a78917f2dc0eefefefe1a176fcc21fb4a6dd6ac68501375128ef1"
+        },
+        {
+          "status": 200,
+          "url": "https://xkcd.tw/api/strips.json",
+          "contentType": "application/json; charset=utf-8",
+          "bytes": 283887,
+          "sha256": "7eb79d32271a78917f2dc0eefefefe1a176fcc21fb4a6dd6ac68501375128ef1"
+        },
+        {
+          "status": 200,
+          "url": "https://xkcd.tw/api/strips.json",
+          "contentType": "application/json; charset=utf-8",
+          "bytes": 283887,
+          "sha256": "7eb79d32271a78917f2dc0eefefefe1a176fcc21fb4a6dd6ac68501375128ef1"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "key": "terrahistoricus",
+      "checkedAt": "2026-12-09T05:09:17.559Z",
+      "steps": [
+        {
+          "operation": "search",
+          "count": 28,
+          "sampleId": "terra-historicus:3114",
+          "sampleTitle": "序言组曲：火与路"
+        },
+        {
+          "operation": "details-and-chapters",
+          "count": 2,
+          "first": "ep_1565",
+          "last": "ep_6303"
+        },
+        {
+          "operation": "chapter-images",
+          "count": 61,
+          "chapter": "ep_6303"
+        },
+        {
+          "operation": "image-bytes",
+          "status": 200,
+          "url": "https://res01.hycdn.cn/bf32d209cac1f1da21d0157ea7dad357/6B18F08E/comic/pic/20261028/d3c332858ba16e20cd491492f94fb28e.jpg",
+          "contentType": "image/jpeg",
+          "bytes": 1059795,
+          "sha256": "1b0447be1d15cf901d25ae31a978c75d81115cad29eef9f4dfb01b593dfa1fcc",
+          "imageSignature": true
+        }
+      ],
+      "requests": [
+        {
+          "status": 200,
+          "url": "https://comic.hypergryph.com/api/comic?topicKey=terra-historicus",
+          "contentType": "application/json; charset=utf-8",
+          "bytes": 4534,
+          "sha256": "36c5f4c9c5abec5eabfc50da5d91593fe77b3abc453a1f7d5159066c64e46994"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.hypergryph.com/api/comic?topicKey=talos-ii-historicus",
+          "contentType": "application/json; charset=utf-8",
+          "bytes": 1099,
+          "sha256": "8839364143d3c0dbb945546c045dc8a1d7c32b7e9264d370705d27c97f0939cc"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.hypergryph.com/api/comic/3114",
+          "contentType": "application/json; charset=utf-8",
+          "bytes": 576,
+          "sha256": "1a48378b9e2d8d988e7dad4ae6d3a931e8f4a929738d767a5d0223c1ddc83dfa"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.hypergryph.com/api/comic/3114/episode/6303",
+          "contentType": "application/json; charset=utf-8",
+          "bytes": 3025,
+          "sha256": "c095038486972806a2bc5983c695903460b5f57feb67ba0ec2d6a57d31b939ff"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.hypergryph.com/api/comic/3114/episode/6303/page?pageNum=1",
+          "contentType": "application/json; charset=utf-8",
+          "bytes": 169,
+          "sha256": "e3a0c21cd19c013bc2ccc9213b57f7027c50cf7909f152d5ae88c141568d90a3"
+        }
+      ],
+      "status": "passed"
+    },
+    {
+      "key": "naver_webtoon_ko",
+      "checkedAt": "2026-12-09T05:09:20.870Z",
+      "steps": [
+        {
+          "operation": "search",
+          "count": 1,
+          "sampleId": "817945",
+          "sampleTitle": "어린이집 다니는 구나"
+        },
+        {
+          "operation": "details-and-chapters",
+          "count": 232,
+          "first": "ep_1",
+          "last": "ep_232"
+        },
+        {
+          "operation": "chapter-images",
+          "count": 16,
+          "chapter": "ep_232"
+        },
+        {
+          "operation": "image-bytes",
+          "status": 200,
+          "url": "https://image-comic.pstatic.net/webtoon/817945/232/20261117202411_8939e23e9f8c7de7324af9a3adf78723_IMAG01_1.jpg",
+          "contentType": "image/jpeg",
+          "bytes": 109585,
+          "sha256": "4fd61161fc17cfc5dab868f066f5da1455d1b79bd6b634e5d3e1e79f062c31f7",
+          "imageSignature": true
+        }
+      ],
+      "requests": [
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/webtoon/titlelist/weekday?week=all&order=update",
+          "contentType": "application/json",
+          "bytes": 323813,
+          "sha256": "63c05ed61b36c76a3626808a92955f34602e75d0a7c2a042d462e8d7749fac36"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/webtoon/titlelist/weekday?week=all&order=update",
+          "contentType": "application/json",
+          "bytes": 323813,
+          "sha256": "4ce52858f5f1562507bbf9dba8b478446108578e4a72c64337713cbe3e0435a1"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=1",
+          "contentType": "application/json",
+          "bytes": 10558,
+          "sha256": "1a6d2332f1a255cfbddf7495805ffe98fec07e01ace1d0b06a67e738c217d2dc"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=2",
+          "contentType": "application/json",
+          "bytes": 8156,
+          "sha256": "a5243b434d64087fde9729e151081fe743363da5fffe7893acbbc26d82f8a55b"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=3",
+          "contentType": "application/json",
+          "bytes": 8163,
+          "sha256": "b5ccc4ed58dde5dac5dd8c8049de7c6d1c8dcfbff7b05a3428c1a92ecef598c3"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=4",
+          "contentType": "application/json",
+          "bytes": 8155,
+          "sha256": "d2452eb1df6052d83ccb4af26c3d0f9d9b441a1266834442ac941e85f0f53577"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=5",
+          "contentType": "application/json",
+          "bytes": 8014,
+          "sha256": "3ab62c69cbae5bc9bc0f4049d848c21b50e39727e1cab5ae52bce4c96ffe1f99"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=6",
+          "contentType": "application/json",
+          "bytes": 8031,
+          "sha256": "279432e1ba40d6bc5eeea6f8b32dc89c1fa91486a86a2fe119d3b35b4c48201e"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=7",
+          "contentType": "application/json",
+          "bytes": 8069,
+          "sha256": "c723ab2cbe8bdbe5df8f0fb0cac70725974162657bcfb55e4a1780e897248df3"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=8",
+          "contentType": "application/json",
+          "bytes": 7969,
+          "sha256": "fc5234dcb7a93fc39cbd34807aeca68782a9a89b4de1eadf7fae24392e045f04"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=9",
+          "contentType": "application/json",
+          "bytes": 7935,
+          "sha256": "faede652035b9948c0e6ebe46a546183f7c2917f2735f72af34810abba2899ff"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=10",
+          "contentType": "application/json",
+          "bytes": 7915,
+          "sha256": "865273d5613144d973e74bab3098a98a7e82b93734a16b9a5471e0b72eb1883c"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=11",
+          "contentType": "application/json",
+          "bytes": 7916,
+          "sha256": "99b10b7c6eb21eaace5d07d378a5ef1cff4eeb199880885e71b731748bfad3cc"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=12",
+          "contentType": "application/json",
+          "bytes": 4854,
+          "sha256": "409a79f1cd264061dcb233ec84b2c73d9b537be8e9d0908a74fb8a7e3aea8f09"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/api/article/list?titleId=817945&page=13",
+          "contentType": "application/json",
+          "bytes": 4854,
+          "sha256": "409a79f1cd264061dcb233ec84b2c73d9b537be8e9d0908a74fb8a7e3aea8f09"
+        },
+        {
+          "status": 200,
+          "url": "https://comic.naver.com/webtoon/detail?titleId=817945&no=232",
+          "contentType": "text/html;charset=UTF-8",
+          "bytes": 208832,
+          "sha256": "396cd95215c7c51f897b1d235f5ad0b654251194e93703e7bf8960607d9685ba"
+        }
+      ],
+      "status": "passed"
+    }
+  ]
+}

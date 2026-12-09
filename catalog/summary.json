@@ -1,0 +1,33 @@
+{
+  "venera_sources": 124,
+  "venera_vendored_apache": 20,
+  "venera_native": 1,
+  "venera_upstream_links": 103,
+  "venera_categories": {
+    "all": 124,
+    "china": 9,
+    "chinese": 82,
+    "international": 26,
+    "japanese": 5,
+    "korean": 1,
+    "adult": 17,
+    "mixed": 11,
+    "safe": 0,
+    "unknown-rating": 96,
+    "gallery": 20,
+    "self-hosted": 3,
+    "direct": 39,
+    "proxy": 17,
+    "verification": 0,
+    "attention": 68
+  },
+  "cimoc_configuration_items": 155,
+  "catalog_records": 8542,
+  "unique_exact_urls": 2912,
+  "reading_runtime_verified": false,
+  "regions_independently_verified": false,
+  "targets": [
+    "Venera",
+    "Cimoc Android"
+  ]
+}

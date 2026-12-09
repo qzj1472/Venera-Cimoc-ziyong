@@ -1,0 +1,200 @@
+[
+  {
+    "key": "MANMANMANHUA",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.manmanapp.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "漫漫漫画官方中文平台",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "MKZHAN",
+    "role": "source-or-parser-config",
+    "home_url": "https://comic.mkzhan.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "漫客栈官方中文平台",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "MIGU",
+    "role": "url-or-server-or-alias",
+    "home_url": "http://www.migudm.cn/",
+    "homepage_status": "http-error",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "咪咕动漫中文平台",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "TENCENT",
+    "role": "url-or-server-or-alias",
+    "home_url": "http://ac.qq.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "腾讯动漫官方中文平台",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "TENCENTM",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://m.ac.qq.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "腾讯动漫移动站",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "U17",
+    "role": "url-or-server-or-alias",
+    "home_url": "http://www.u17.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "有妖气中文漫画平台",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "WEBTOONDONGMANMANHUA",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://www.dongmanmanhua.cn/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "咚漫中国发行平台",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "KUAIKANMANHUA",
+    "role": "global-or-non-url-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "快看漫画；配置为空不代表解析器可用",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "IQIYI",
+    "role": "source-or-parser-config",
+    "home_url": "https://bud.iqiyi.com/",
+    "homepage_status": "not-found",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "爱奇艺叭嗒中文漫画",
+    "has_selectors": true,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  }
+]

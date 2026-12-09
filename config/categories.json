@@ -1,0 +1,18 @@
+{
+  "all": "全部",
+  "china": "国内平台",
+  "chinese": "中文",
+  "international": "国际／其他语言",
+  "japanese": "日文／生肉候选",
+  "korean": "韩文／生肉候选",
+  "adult": "成人",
+  "mixed": "混合分级",
+  "safe": "上游标注全年龄",
+  "unknown-rating": "分级未确认",
+  "gallery": "画廊／写真／插画",
+  "self-hosted": "自建服务",
+  "direct": "检查主机直连有响应",
+  "proxy": "检查主机代理有响应",
+  "verification": "需要验证／登录",
+  "attention": "访问失败／待复核"
+}

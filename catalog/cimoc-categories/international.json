@@ -1,0 +1,86 @@
+[
+  {
+    "key": "EHENTAI",
+    "role": "global-or-non-url-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "adult",
+    "languages": [
+      "multi"
+    ],
+    "region": "international",
+    "categories": [
+      "all",
+      "international",
+      "adult",
+      "attention"
+    ],
+    "classification_evidence": "E-Hentai成人画廊；基线地址为空",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "MANGAKAKALOT",
+    "role": "global-or-non-url-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "unknown",
+    "languages": [
+      "en"
+    ],
+    "region": "international",
+    "categories": [
+      "all",
+      "international",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "MangaKakalot英文站；基线地址为空",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "MANGANEL",
+    "role": "global-or-non-url-config",
+    "home_url": "",
+    "homepage_status": "unverified",
+    "content_rating": "unknown",
+    "languages": [
+      "en"
+    ],
+    "region": "international",
+    "categories": [
+      "all",
+      "international",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "MangaNel英文站；基线地址为空",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "WEBTOON",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://m.webtoons.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "multi"
+    ],
+    "region": "international",
+    "categories": [
+      "all",
+      "international",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "LINE WEBTOON多语言移动站，不把中文客户端当韩文生肉",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  }
+]

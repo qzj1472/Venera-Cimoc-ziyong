@@ -1,0 +1,51 @@
+name: Refresh source indexes
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+  push:
+    paths:
+      - 'tools/**'
+      - 'tests/**'
+      - 'native/**'
+      - 'config/**'
+      - 'package*.json'
+      - '.github/workflows/refresh.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: source-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: npm ci --ignore-scripts
+      - run: python tools/refresh.py
+      - run: npm run build
+      - run: python tools/health.py
+      - run: npm run build
+      - run: npm run validate
+      - run: npm test
+      - name: Commit validated output
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/venera-candidates.json data/site-status.json upstream catalog cimoc venera index.json sourceBaseUrl.json README.md REFERENCES.md THIRD_PARTY_NOTICES.md docs/last-refresh.json docs/last-health.json docs/validation.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(sources): refresh validated source indexes"
+            git push
+          fi

@@ -1,0 +1,614 @@
+[
+  {
+    "name": "古风漫画",
+    "key": "GfmhApp",
+    "version": "1.3.0",
+    "fileName": "GfmhApp.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/gfmh.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "爱漫岛",
+    "key": "aiman",
+    "version": "2.3.6",
+    "fileName": "aiman.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/amdcomic.js",
+    "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "A漫",
+    "key": "aman8",
+    "version": "1.0.0",
+    "fileName": "aman8.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/aman.js",
+    "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Asura Scans",
+    "key": "asura_scans",
+    "version": "1.3.0",
+    "fileName": "asura_scans.js",
+    "url": "https://raw.githubusercontent.com/Micqiyue/venera-sources/cee408d01603fd2466eefd66bbd2084218862965/asura_scans.js",
+    "description": "国际／其他语言 / 分级未确认；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "百合会",
+    "key": "baihehui",
+    "version": "1.0.0",
+    "fileName": "baihehui.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baihehui.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "嗶哩漫畫",
+    "key": "bilimanga",
+    "version": "1.2.7",
+    "fileName": "bilimanga.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bilimanga.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "香香腐宅",
+    "key": "boylove",
+    "version": "1.0.0",
+    "fileName": "boylove.js",
+    "url": "https://raw.githubusercontent.com/sy0sy0/V/018fc4c3553fc231b17ae1955c1b2a3686bd5fe4/boylove.js",
+    "description": "中文 / 分级未确认；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "布卡漫画",
+    "key": "bukamh",
+    "version": "1.2.9",
+    "fileName": "bukamh.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/bukamh.js",
+    "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "Buon Dua",
+    "key": "buondua",
+    "version": "1.2.0",
+    "fileName": "buondua.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "comick",
+    "key": "comick",
+    "version": "1.2.0",
+    "fileName": "comick.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comick.js",
+    "description": "国际／其他语言 / 混合分级；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "CosBlay",
+    "key": "cosblay",
+    "version": "1.0.0",
+    "fileName": "cosblay.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosblay.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "CosplayRule34",
+    "key": "cosplayrule34",
+    "version": "1.0.0",
+    "fileName": "cosplayrule34.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplayrule34.js",
+    "description": "成人 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "CosplayTele",
+    "key": "cosplaytele",
+    "version": "1.7.0",
+    "fileName": "cosplaytele.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/cosplaytele.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "动漫屋",
+    "key": "dm5",
+    "version": "7.0.3",
+    "fileName": "dm5.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dm5.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Everia Club",
+    "key": "everiaclub",
+    "version": "1.1.0",
+    "fileName": "everiaclub.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/everiaclub.js",
+    "description": "成人 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "喜漫漫画",
+    "key": "favcomic",
+    "version": "1.0.0",
+    "fileName": "favcomic.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/favcomic.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "飞翔漫画",
+    "key": "ffppt",
+    "version": "1.0.8",
+    "fileName": "ffppt.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ffppt.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "FoamGirl",
+    "key": "foamgirl",
+    "version": "1.2.2",
+    "fileName": "foamgirl.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/foamgirl.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "4KHD",
+    "key": "fourkhd",
+    "version": "2.0.7",
+    "fileName": "fourkhd.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/4khd.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "4KHD Cosplay",
+    "key": "fourkhd_cosplay",
+    "version": "2.0.0",
+    "fileName": "fourkhd_cosplay.js",
+    "url": "https://raw.githubusercontent.com/6678670jsy/venera-sources/ec8383dc51c3b13be2dfb9f4576c3edb57629704/4khd_cosplay.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "GalleryEpic",
+    "key": "galleryepic",
+    "version": "1.0.0",
+    "fileName": "galleryepic.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/galleryepic.js",
+    "description": "分级未确认；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "GoDa漫画",
+    "key": "goda",
+    "version": "1.2.1",
+    "fileName": "goda.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/goda.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "瓜子漫画",
+    "key": "guazimanhua",
+    "version": "1.0.4",
+    "fileName": "guazimanhua.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/guazi_manhua_v1.1.0.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "闺秀网",
+    "key": "guixiu_pic",
+    "version": "1.2.0",
+    "fileName": "guixiu_pic.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/guixiu.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "嗨皮漫画",
+    "key": "happy",
+    "version": "1.0.0",
+    "fileName": "happy.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/happy.js",
+    "description": "中文 / 分级未确认；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "绅士会所",
+    "key": "hentaiclub",
+    "version": "1.0.1",
+    "fileName": "hentaiclub.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/hentaiclub.js",
+    "description": "中文 / 成人；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "HentaiFox 系列",
+    "key": "hentaifox",
+    "version": "1.0.0",
+    "fileName": "hentaifox.js",
+    "url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/hentaifox.js",
+    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "嬉皮漫畫",
+    "key": "hipmh",
+    "version": "1.0.1",
+    "fileName": "hipmh.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/hipmh.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "jcomic.net",
+    "key": "jcomic",
+    "version": "1.0.0",
+    "fileName": "jcomic.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jcomic.js",
+    "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.6"
+  },
+  {
+    "name": "JJCOS",
+    "key": "jjcos",
+    "version": "1.3.0",
+    "fileName": "jjcos.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/jjcos.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "禁漫天堂",
+    "key": "jm",
+    "version": "1.9.4",
+    "fileName": "jm.js",
+    "url": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/5996229a5b7387c66082b19ba5dc5d4e0f3e1aef/recode-jm.js",
+    "description": "中文 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.16.0"
+  },
+  {
+    "name": "禁漫天堂X",
+    "key": "jmx",
+    "version": "2.1.0",
+    "fileName": "jmx.js",
+    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/jmcomic.js",
+    "description": "中文 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "看漫画",
+    "key": "kanman",
+    "version": "2.2.7",
+    "fileName": "kanman.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/kanman.js",
+    "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Kavita",
+    "key": "kavita",
+    "version": "1.0.0",
+    "fileName": "kavita.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
+    "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "Kiutaku",
+    "key": "kiutaku",
+    "version": "1.1.0",
+    "fileName": "kiutaku.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/kiutaku.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Komga",
+    "key": "komga",
+    "version": "1.0.0",
+    "fileName": "komga.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/komga.js",
+    "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "来漫画（分流）",
+    "key": "laimanhua_split",
+    "version": "1.2.1",
+    "fileName": "laimanhua_split.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/laimanhua_split_hosts_v1.2.1_configurable.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Lanraragi",
+    "key": "lanraragi",
+    "version": "1.2.0",
+    "fileName": "lanraragi.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/lanraragi.js",
+    "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "栗子漫画",
+    "key": "lizimh",
+    "version": "1.2.4",
+    "fileName": "lizimh.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.2.2"
+  },
+  {
+    "name": "Manga18FX",
+    "key": "manga18fx",
+    "version": "1.0.2",
+    "fileName": "manga18fx.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/raw_comic/manga18fx.js",
+    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "51漫画",
+    "key": "manga51",
+    "version": "1.2.0",
+    "fileName": "manga51.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga51.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Mangabz",
+    "key": "mangabz",
+    "version": "1.0.0",
+    "fileName": "mangabz.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mangabz.js",
+    "description": "分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "MangaForFree",
+    "key": "mangaforfree",
+    "version": "0.7.4",
+    "fileName": "mangaforfree.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/raw_comic/mangaforfree.js",
+    "description": "国际／其他语言 / 成人；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "MangaRaw",
+    "key": "mangaraw",
+    "version": "1.0.0",
+    "fileName": "mangaraw.js",
+    "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b/mangaraw.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 混合分级；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "漫画人",
+    "key": "manhuaren",
+    "version": "1.0.1",
+    "fileName": "manhuaren.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuaren.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "漫蛙",
+    "key": "manwa",
+    "version": "1.1.6",
+    "fileName": "manwa.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwa.js",
+    "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "漫蛙吧",
+    "key": "manwaba",
+    "version": "1.1.3",
+    "fileName": "manwaba.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwaba_fixed_v113.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "漫网",
+    "key": "manwang",
+    "version": "1.2.0",
+    "fileName": "manwang.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwang_fixed_v120.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "18漫画",
+    "key": "mh18",
+    "version": "1.0.0",
+    "fileName": "mh18.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mh18.js",
+    "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "Mitaku",
+    "key": "mitaku",
+    "version": "1.0.0",
+    "fileName": "mitaku.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/mitaku.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "漫小肆",
+    "key": "mxs",
+    "version": "1.0.0",
+    "fileName": "mxs.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mxs.js",
+    "description": "中文 / 分级未确认；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.5.0"
+  },
+  {
+    "name": "MYCOMIC",
+    "key": "mycomic",
+    "version": "1.1.0",
+    "fileName": "mycomic.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mycomic.js",
+    "description": "分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.4.6"
+  },
+  {
+    "name": "鸟鸟韩漫",
+    "key": "nnhanman",
+    "version": "1.1.1",
+    "fileName": "nnhanman.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/translated/nnhanman.js",
+    "description": "中文 / 成人；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Ososedki",
+    "key": "ososedki",
+    "version": "1.1.1",
+    "fileName": "ososedki.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/ososedki.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "美女图库",
+    "key": "pic12345",
+    "version": "1.0.1",
+    "fileName": "pic12345.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/pic12345.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Picacg",
+    "key": "picacg",
+    "version": "1.0.6",
+    "fileName": "picacg.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
+    "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "熱辣漫畫",
+    "key": "relamanhua",
+    "version": "1.0.0",
+    "fileName": "relamanhua.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/relamanhua.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "热门漫画",
+    "key": "remenmanhua",
+    "version": "1.0.0",
+    "fileName": "remenmanhua.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/remenmanhua.js",
+    "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "如漫画",
+    "key": "rumanhua_fixed_v15",
+    "version": "1.2.8",
+    "fileName": "rumanhua_fixed_v15.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rumanhua_fixed_v16.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "六漫画",
+    "key": "sixmh",
+    "version": "1.0.1",
+    "fileName": "sixmh.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/sixmh.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "TWOIMG 美女",
+    "key": "twoimg_people",
+    "version": "1.1.1",
+    "fileName": "twoimg_people.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/twoimg.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "V2PH",
+    "key": "v2ph",
+    "version": "1.2.0",
+    "fileName": "v2ph.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/v2ph.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "W漫画",
+    "key": "wmanhua",
+    "version": "1.0.3",
+    "fileName": "wmanhua.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/wmanhua.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "Xiutaku",
+    "key": "xiutaku",
+    "version": "1.2.0",
+    "fileName": "xiutaku.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/xiutaku.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "野蛮漫画",
+    "key": "yemancomic",
+    "version": "0.1.2",
+    "fileName": "yemancomic.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/yemancomic.js",
+    "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "优酷漫画 (修复版)",
+    "key": "ykmh",
+    "version": "1.0.7",
+    "fileName": "ykmh.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/youku.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "再漫画",
+    "key": "zaimanhua",
+    "version": "1.0.2",
+    "fileName": "zaimanhua.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zaimanhua.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "zero搬运网",
+    "key": "zerobyw33",
+    "version": "1.2.0",
+    "fileName": "zerobyw33.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zerobyw33.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  }
+]

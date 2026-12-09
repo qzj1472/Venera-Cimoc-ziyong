@@ -1,0 +1,4524 @@
+[
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/311.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/311.js",
+    "sha256": "ec1cc9c7c3fe451b574848c44ffccf1827978ee62aa5690e1c811045e9b2731c",
+    "metadata": {
+      "className": "S311",
+      "name": "311漫画",
+      "key": "s311_com",
+      "version": "1.2.0",
+      "minAppVersion": "1.2.2",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/313.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/51manga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/51manga.js",
+    "sha256": "edaebdf2b61473888cce47c9d2cf58cb0cfc49c6d2d2ae88bbba2314c851a82c",
+    "metadata": {
+      "className": "Manga51",
+      "name": "51漫画",
+      "key": "manga51",
+      "version": "1.3.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/51manga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/aman.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/aman.js",
+    "sha256": "2b16b80ed5cfa66f56009ad32a98e6a4fa75cfb95f78d10cc6c5ecba38f711f3",
+    "metadata": {
+      "className": "AMan8",
+      "name": "A漫",
+      "key": "aman8",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://aman8.org/",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/amdcomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/amdcomic.js",
+    "sha256": "18c0c8b324346da24ba58992d1493facb91d50fae789d320d07968b2fa452f83",
+    "metadata": {
+      "className": "AiManDao",
+      "name": "爱漫岛",
+      "key": "aiman",
+      "version": "2.3.6",
+      "minAppVersion": "1.4.0",
+      "url": "https://137syh.github.io/venera-syh/amdcomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/baihehui.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/baihehui.js",
+    "sha256": "356372e99f8b6836151cca6ddbd5bc46a8085cdc7ec06a91ea2442289e401758",
+    "metadata": {
+      "className": "Baihehui",
+      "name": "百合会",
+      "key": "baihehui",
+      "version": "1.0.2",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/baihehui.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/banana.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/banana.js",
+    "sha256": "8ed30b390d9c74c696d045f6067336a0a46e607764a4c7d76357c46585595515",
+    "metadata": {
+      "className": "XiangJiaoManHua",
+      "name": "香蕉漫画",
+      "key": "banana",
+      "version": "1.0.4",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/banana.js",
+      "homes": [
+        "https://www.manhuauo.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/baozi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/baozi.js",
+    "sha256": "0fe528ef087e092a2d57ec32f2d9414642987e07ceaced9973c6ecf8acb1cb40",
+    "metadata": {
+      "className": "Baozi",
+      "name": "包子漫画",
+      "key": "baozi",
+      "version": "1.2.1",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/baozi.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/bilimanga.js",
+    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/bilimanga.js",
+    "sha256": "0480d3d33192a99f19c458dc3248996988a73a4493b829a8ea0c15f3083e0a63",
+    "metadata": {
+      "className": "BiliManga",
+      "name": "哔哩漫画",
+      "key": "bilimanga",
+      "version": "1.6.2",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/bilimanga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/bukamh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/bukamh.js",
+    "sha256": "34424b843c058c1545b1633024330bd98bde711ef3694da0ebbbf24bcac4f4f9",
+    "metadata": {
+      "className": "Bukamh",
+      "name": "布卡漫画",
+      "key": "bukamh",
+      "version": "1.2.9",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/bukamh.js",
+      "homes": [
+        "https://www.bukamh.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ccc.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ccc.js",
+    "sha256": "062c6d3948d728e97d529330b0db07b102b259302571a0aeb2ec0e213b38b5b5",
+    "metadata": {
+      "className": "CCC",
+      "name": "CCC追漫台",
+      "key": "ccc",
+      "version": "1.0.9",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/ccc.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/comic_walker.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/comic_walker.js",
+    "sha256": "266cab4c1172866c25fb5b61f57f56502817b2c7dc14a707d67e5e8b1f3fdf0a",
+    "metadata": {
+      "className": "ComicWalker",
+      "name": "カドコミ",
+      "key": "comic_walker",
+      "version": "1.3.2",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/index.json",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/comick.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/comick.js",
+    "sha256": "510fbc210f12ab0260d26b4b708c8d23582e11c68fad4d5f7a0aac820bc7d236",
+    "metadata": {
+      "className": "Comick",
+      "name": "comick",
+      "key": "comick",
+      "version": "1.3.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/comick.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/copy_manga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/copy_manga.js",
+    "sha256": "ea1f834157acd3787eade0a4c436f172b46e983f576e46142aa650574f373ca5",
+    "metadata": {
+      "className": "CopyManga",
+      "name": "拷贝漫画",
+      "key": "copy_manga",
+      "version": "2.3.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/copy_manga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/copy_manga_multi_accounts.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/copy_manga_multi_accounts.js",
+    "sha256": "4f16adcec431f158a80f02e4ba8eccf94f8129d74d4203de4723a771528c8d83",
+    "metadata": {
+      "className": "CopyManga",
+      "name": "拷贝漫画M",
+      "key": "copy_manga",
+      "version": "1.4.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/copy_manga_multi_accounts.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/cycomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/cycomic.js",
+    "sha256": "3db355237cecd70b8441ecd8c5b34e71de832300d1bfbaa9e7c9a076a87e0112",
+    "metadata": {
+      "className": "CycomicSource",
+      "name": "次元漫画",
+      "key": "cycomic",
+      "version": "1.0.3",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/cycomic.js",
+      "homes": [
+        "https://2cycomic.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dm5.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dm5.js",
+    "sha256": "7dee44268278d65e2dd42b886edf3473cfc09bbfbc713ed1348dca39e25ff5dc",
+    "metadata": {
+      "className": "DM5",
+      "name": "动漫屋",
+      "key": "dm5",
+      "version": "7.0.3",
+      "minAppVersion": "1.6.0",
+      "url": "https://m.dm5.com/",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dongman.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dongman.js",
+    "sha256": "a4e34d9681a48022640c072842dc37ccb4099fd1f9c04d8ab51cc38ebfa57669",
+    "metadata": {
+      "className": "Dongmanmanhua",
+      "name": "咚漫",
+      "key": "dongman",
+      "version": "1.0.8",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/dongman.js",
+      "homes": [
+        "https://www.dongmanmanhua.cn"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dongman_la.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dongman_la.js",
+    "sha256": "3da97ede8f94cce6127313d582a8dda391d7b74d04bbb125e95c246010ee5ac5",
+    "metadata": {
+      "className": "DongManLa",
+      "name": "动漫啦",
+      "key": "dongman_la",
+      "version": "1.0.3",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/dongman_la.js",
+      "homes": [
+        "https://www.dongman.la"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dongman_la_fixed_v101.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dongman_la_fixed_v101.js",
+    "sha256": "f3599e84cdebd39aa3cf752e0b97b015ea673917314572cf52e567d81a12daba",
+    "metadata": {
+      "className": "DongManLa",
+      "name": "动漫啦",
+      "key": "dongman_la",
+      "version": "1.0.1",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://www.dongman.la"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dongmanla.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dongmanla.js",
+    "sha256": "15a8e8970bd8142accb161272c6491082b193d8ceaad393025877effe63cf009",
+    "metadata": {
+      "className": "Dongmanla",
+      "name": "动漫啦",
+      "key": "dongmanla",
+      "version": "1.0.0",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://www.dongman.la"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dongmanmanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/dongmanmanhua.js",
+    "sha256": "65df758f8643f331baf978a55d5bbbe8c8fff1df285b92f63f97bb18aa48935f",
+    "metadata": {
+      "className": "Dongmanmanhua",
+      "name": "咚漫",
+      "key": "dongmanmanhua",
+      "version": "1.0.6",
+      "minAppVersion": "1.6.0",
+      "url": "",
+      "homes": [
+        "https://www.dongmanmanhua.cn"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ehentai.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ehentai.js",
+    "sha256": "1aa135bfdba24d66eaea1cbd6c66eb4d6b7a97d62ffc8ef8361f2ce5eff6038b",
+    "metadata": {
+      "className": "Ehentai",
+      "name": "ehentai",
+      "key": "ehentai",
+      "version": "1.2.1",
+      "minAppVersion": "1.5.3",
+      "url": "https://raw.githubusercontent.com/VComic-org/venera-comic-source/refs/heads/main/ehentai.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ffppt.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ffppt.js",
+    "sha256": "9073ad30b4cbfd080f35154607610450db6a76fc56f1c4f1fb263c5502488318",
+    "metadata": {
+      "className": "Ffppt",
+      "name": "飞翔漫画",
+      "key": "ffppt",
+      "version": "1.0.2",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/ffppt.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/gfmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/gfmh.js",
+    "sha256": "2b372bbc3dba44150a359b7475080d6ab6b70ec4f26bf143c1597c60e8619e0d",
+    "metadata": {
+      "className": "Gfmh",
+      "name": "古风漫画",
+      "key": "gfmh",
+      "version": "1.3.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/gfmh.js",
+      "homes": [
+        "https://gfmh.app"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/goda.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/goda.js",
+    "sha256": "d560801cd543d9cec07d1098b46f9992276cde9e904c5a8ff431a678a2f3415e",
+    "metadata": {
+      "className": "Goda",
+      "name": "GoDa漫画",
+      "key": "goda",
+      "version": "1.2.4",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/goda.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/guazi_manhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/guazi_manhua.js",
+    "sha256": "3b47fd313cc99c887b6d2fca7d320b6df72f72e52c0b322fe74ff1f683c3c489",
+    "metadata": {
+      "className": "GuaziManhua",
+      "name": "瓜子漫画",
+      "key": "guazimanhua",
+      "version": "1.0.4",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/guazi_manhua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/guazi_manhua_v1.1.0.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/guazi_manhua_v1.1.0.js",
+    "sha256": "b93ad63c5e0ac1a41c77ab95e7561f20718ad46228fb9b6b8fbb8196c3f56dc6",
+    "metadata": {
+      "className": "GuaziManhua",
+      "name": "瓜子漫画",
+      "key": "guazimanhua",
+      "version": "1.0.4",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/haokan.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/haokan.js",
+    "sha256": "88e1a9b1d513975bb86f8fae43a3dc64977bbaed470106d440c6e359d98a3839",
+    "metadata": {
+      "className": "HaoKan",
+      "name": "好看漫画",
+      "key": "haokan_txt",
+      "version": "1.0.4",
+      "minAppVersion": "1.2.2",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/haokan.js",
+      "homes": [
+        "https://www.haokantxt.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/happy.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/happy.js",
+    "sha256": "656f038a7b134135bca51e1eaca1c3e1ba761d2daa8d89e26d085b1bd8950180",
+    "metadata": {
+      "className": "Happy",
+      "name": "嗨皮漫画",
+      "key": "happy",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/happy.js",
+      "homes": [
+        "https://m.happymh.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/hcomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/hcomic.js",
+    "sha256": "0490859b636ca796a8a16b044724fed556bcfcfcdefae02e6b1e81fd6d8393d2",
+    "metadata": {
+      "className": "HComic",
+      "name": "H-Comic",
+      "key": "hcomic",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/hcomic.js",
+      "homes": [
+        "https://h-comic.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/hipmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/hipmh.js",
+    "sha256": "95a132f5468187e35cd9224cd0ae923ec544187a14a60d8bac376308218f2f1a",
+    "metadata": {
+      "className": "Hipmh",
+      "name": "嬉皮漫畫",
+      "key": "hipmh",
+      "version": "1.0.6",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/hipmh.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/hitomi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/hitomi.js",
+    "sha256": "af174079e017718268c1e55b4c955228aab80e97813fe5da15798050840c5d92",
+    "metadata": {
+      "className": "Hitomi",
+      "name": "hitomi.la",
+      "key": "hitomi",
+      "version": "1.1.2",
+      "minAppVersion": "1.4.6",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/hitomi.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/hot_manga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/hot_manga.js",
+    "sha256": "d5f440d1a2e5d41e53189eb8d3e7ba19864c43b1d6592e20eb65ef326a410fd4",
+    "metadata": {
+      "className": "HotManga",
+      "name": "热辣漫画",
+      "key": "hot_manga",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/hot_manga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ikm.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ikm.js",
+    "sha256": "fdab1f9f87c055e33fdf069a744ef1ed60c1f421c4c85806b5e69412be9a6ee3",
+    "metadata": {
+      "className": "Ikm",
+      "name": "爱看漫",
+      "key": "ikmmh",
+      "version": "2.1.2",
+      "minAppVersion": "1.0.0",
+      "url": "https://137syh.github.io/venera-syh/ikm.js",
+      "homes": [
+        "https://www.ikmmh.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ikmmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ikmmh.js",
+    "sha256": "78cc44bb2c9a69225a3446698005d3d33080dedb67ff9d9e7cc43052e14190f8",
+    "metadata": {
+      "className": "Ikm",
+      "name": "爱看漫",
+      "key": "ikmmh",
+      "version": "3.0.1",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/ikmmh.js",
+      "homes": [
+        "https://www.ikmmh.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ikmmh_v2.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ikmmh_v2.js",
+    "sha256": "b911acf018184f748b08a4466b520692f709a7f2fa022da85180804186a4b3a5",
+    "metadata": {
+      "className": "Ikm",
+      "name": "爱看漫",
+      "key": "ikmmh_v2",
+      "version": "3.0.0",
+      "minAppVersion": "1.0.0",
+      "url": "https://www.ikmmh.com",
+      "homes": [
+        "https://www.ikmmh.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/isamanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/isamanhua.js",
+    "sha256": "788af64ed6b0477c3a42a9c5f34ef0908cea6db12502ef9f091c572fc4e67158",
+    "metadata": {
+      "className": "Isamanhua",
+      "name": "爱飒漫画",
+      "key": "isamanhua",
+      "version": "1.0.0",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://m.kanman.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/jcomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/jcomic.js",
+    "sha256": "afd7dc75ac1216eec39350ca7a7228d836183b9ec61751f3064dcc53a97422b1",
+    "metadata": {
+      "className": "JComic",
+      "name": "jcomic.net",
+      "key": "jcomic",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.6",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/jcomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/jm.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/jm.js",
+    "sha256": "eb059a5ae6ad528bbcbfcfb2296a4b3945405bb5cab1faab326f1b374450d0b7",
+    "metadata": {
+      "className": "JM",
+      "name": "禁漫天堂",
+      "key": "jm",
+      "version": "1.4.3",
+      "minAppVersion": "1.5.0",
+      "url": "https://raw.githubusercontent.com/VComic-org/venera-comic-source/refs/heads/main/jm.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/jmcomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/jmcomic.js",
+    "sha256": "670aadfa410103c0e3606019fffcf9c79a5c25845938a6f0272667dc91afa357",
+    "metadata": {
+      "className": "JM",
+      "name": "禁漫天堂X",
+      "key": "jmx",
+      "version": "2.1.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://137syh.github.io/venera-syh/jmcomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/kanman.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/kanman.js",
+    "sha256": "dafac9381c690985263df2d438f183ebc36e51ee0687ba2b026a8b95d95b4d22",
+    "metadata": {
+      "className": "Kanman",
+      "name": "看漫画",
+      "key": "kanman",
+      "version": "2.2.7",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/kanman.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/kavita.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/kavita.js",
+    "sha256": "65173ae4eb4a57f33f867a67f9030078b49b7386b8a02ab5829e1966f4d47763",
+    "metadata": {
+      "className": "Kavita",
+      "name": "Kavita",
+      "key": "kavita",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/kavita.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/komga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/komga.js",
+    "sha256": "2aa5b4e7d4b32bf282f86168b22af091d7436f4e3ad603defb7b6df738a36908",
+    "metadata": {
+      "className": "Komga",
+      "name": "Komga",
+      "key": "komga",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/komga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/komiic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/komiic.js",
+    "sha256": "d957a4de13948a967368975b43e947a3dc56cb094f02e4fa9b62f8339a5e678a",
+    "metadata": {
+      "className": "Komiic",
+      "name": "Komiic",
+      "key": "Komiic",
+      "version": "1.8.3",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/Komiic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/komiic_dual.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/komiic_dual.js",
+    "sha256": "ad74a243c07ebc549254e75162fceb81097e6755054e1902ca81e0327370bd68",
+    "metadata": {
+      "className": "Komiic",
+      "name": "Komiic",
+      "key": "Komiic",
+      "version": "1.0.8",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/komiic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/laimanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/laimanhua.js",
+    "sha256": "ed9c0d8a088d31aa8b45d311a7280c35d4b971c728c74b9fe3eead94e08cbb9b",
+    "metadata": {
+      "className": "LaiManHua",
+      "name": "来漫画（分流）",
+      "key": "laimanhua_split",
+      "version": "1.2.2",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/laimanhua_split.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/laimanhua_split_hosts_v1.2.1_configurable.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/laimanhua_split_hosts_v1.2.1_configurable.js",
+    "sha256": "3b82bcbae93217536396031d14601a87584078bcac4c12ac7733d9a1aa8620b5",
+    "metadata": {
+      "className": "LaiManHua",
+      "name": "来漫画（分流）",
+      "key": "laimanhua_split",
+      "version": "1.2.1",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/lanraragi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/lanraragi.js",
+    "sha256": "55bc1f431f9e26af5a20a38cc26fc233595df10a00916ca519afc042f33ef8ad",
+    "metadata": {
+      "className": "Lanraragi",
+      "name": "Lanraragi",
+      "key": "lanraragi",
+      "version": "1.2.3",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/lanraragi.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manben.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manben.js",
+    "sha256": "b75670e66801740b7941b9be0075322cc9a9611f8338cdc5d6f2a35662ed37ae",
+    "metadata": {
+      "className": "Manben",
+      "name": "漫本",
+      "key": "manben",
+      "version": "1.1.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/manben.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manga51.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manga51.js",
+    "sha256": "c6fba1ceade91d1913cfd2a1bfcb143e9df8d8679f7dc6d54ab4be0fddff19ab",
+    "metadata": {
+      "className": "Manga51",
+      "name": "51漫画",
+      "key": "manga51",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manga_dex.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manga_dex.js",
+    "sha256": "c1fda4f7542327ea9c35a485250b7f97ba51c65b831407a4f1474ee51728ae97",
+    "metadata": {
+      "className": "MangaDex",
+      "name": "MangaDex",
+      "key": "manga_dex",
+      "version": "1.9.4",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/manga_dex.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mangabz.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mangabz.js",
+    "sha256": "45ea62f02ef64fa0ad1f176fe125572b78d326060d06bf2964c7f8bc5dd63192",
+    "metadata": {
+      "className": "Mangabz",
+      "name": "Mangabz",
+      "key": "mangabz",
+      "version": "1.0.0",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://www.mangabz.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuagui.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuagui.js",
+    "sha256": "b7f7995704b42b31010edf007c6a069bef77d3a96d03b5dca2d3456c6e2b29a4",
+    "metadata": {
+      "className": "ManHuaGui",
+      "name": "漫画柜",
+      "key": "manhuagui",
+      "version": "1.2.2",
+      "minAppVersion": "1.4.0",
+      "url": "",
+      "homes": [
+        "https://www.manhuagui.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuapi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuapi.js",
+    "sha256": "65c2d5107a45048e51541f9ec68b2e392faea2d111f05dab925ae9e7b4d80377",
+    "metadata": {
+      "className": "Manhuapi",
+      "name": "漫画皮",
+      "key": "manhuapi",
+      "version": "1.4.2",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/manhuapi.js",
+      "homes": [
+        "http://www.manhuapi.cc"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuaren.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuaren.js",
+    "sha256": "5adc51fbd180f7f4b987d9f36c1f06951d3507a61def96385af2b72eb078508d",
+    "metadata": {
+      "className": "ManHuaRen",
+      "name": "漫画人",
+      "key": "manhuaren",
+      "version": "2.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/manhuaren.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuauo_fixed_v2.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuauo_fixed_v2.js",
+    "sha256": "af540832b7f08e571fea7baae2e0bb545b760c82b5965ab4f20e21b046bb9e20",
+    "metadata": {
+      "className": "XiangJiaoManHua",
+      "name": "香蕉漫画",
+      "key": "manhuauo_banana_v2",
+      "version": "1.0.3",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://www.manhuauo.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwa.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwa.js",
+    "sha256": "66e1ec3051edd6a45972109a8e83906d7fe072dc7a1402c23f19fd8ac30bfdee",
+    "metadata": {
+      "className": "Manwa",
+      "name": "漫蛙",
+      "key": "manwa",
+      "version": "1.1.6",
+      "minAppVersion": "1.4.0",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/Y-Ymeow/venera-configs/main/manwa.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwaba.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwaba.js",
+    "sha256": "6d85a9a18d2f44fb8b71ef598e6a74fb9de4b0ddd0260b3a6cb57fc05753f481",
+    "metadata": {
+      "className": "ManWaBa",
+      "name": "漫蛙吧",
+      "key": "manwaba",
+      "version": "1.0.3",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manwaba.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwaba_fixed_v113.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwaba_fixed_v113.js",
+    "sha256": "5fc159d25409de31d43af7036b4aad36c4ae2229b423a49cef205fa8f3916eeb",
+    "metadata": {
+      "className": "ManWaBa",
+      "name": "漫蛙吧",
+      "key": "manwaba",
+      "version": "1.1.3",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manwaba.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwang.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwang.js",
+    "sha256": "f4864ddfe001645b8b3e05285cc037ed844ddaa95802ff3a8863b177d40f5fb9",
+    "metadata": {
+      "className": "ManWang",
+      "name": "漫网",
+      "key": "manwang",
+      "version": "1.3.4",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/manwang.js?v=1.3.4",
+      "homes": [
+        "https://www.manwang.net"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwang_fixed_v120.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwang_fixed_v120.js",
+    "sha256": "4520b8edb70b971f895841e4f8977d8980d2dd85ab31460445487018aca6c6c1",
+    "metadata": {
+      "className": "ManWang",
+      "name": "漫网",
+      "key": "manwang",
+      "version": "1.2.0",
+      "minAppVersion": "1.4.0",
+      "url": "",
+      "homes": [
+        "https://www.manwang.net"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mh1234.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mh1234.js",
+    "sha256": "a1d71934255b57ea7f7895a9bdedbfedceeda4fcdaec9aa765cd974792c985d5",
+    "metadata": {
+      "className": "MH1234",
+      "name": "漫画1234",
+      "key": "mh1234",
+      "version": "1.4.3",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/mh1234.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mh18.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mh18.js",
+    "sha256": "2336cb35e59885901002d655d664f879f38a866076707895c4b42582aa8876b6",
+    "metadata": {
+      "className": "MH18",
+      "name": "18漫画",
+      "key": "mh18",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/mh18.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mh4399.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mh4399.js",
+    "sha256": "4e25bc428ac5284288bc680eadcb810216b00c2e0df6840550eb198bc04647de",
+    "metadata": {
+      "className": "Mh4399",
+      "name": "4399漫画网",
+      "key": "mh4399",
+      "version": "1.0.5",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/mh4399.js",
+      "homes": [
+        "http://www.4399manhua.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mhkan.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mhkan.js",
+    "sha256": "dbc378b662daf7169b78cc1c20799f52d0acfd48aacdecf98f1bd747e875a7ef",
+    "metadata": {
+      "className": "Mhkan",
+      "name": "漫画看",
+      "key": "mhkan",
+      "version": "1.1.7",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/mhkan.js",
+      "homes": [
+        "https://m.wmh1234.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mkzhan.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mkzhan.js",
+    "sha256": "2988fe4b9c8913e9201375b0dd25ea8aa5febf7af6cac15801f2b70f1a99d429",
+    "metadata": {
+      "className": "Mkzhan",
+      "name": "漫客栈",
+      "key": "mkzhan",
+      "version": "1.1.4",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/mkzhan.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mojoin.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mojoin.js",
+    "sha256": "eac0c6d5ff2f5f5658170e0f0288ea87294a90b698803f802e0dc9ac03ad98ac",
+    "metadata": {
+      "className": "MojoinV2",
+      "name": "MOJOIN",
+      "key": "mojoin",
+      "version": "1.0.8",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/mojoin.js",
+      "homes": [
+        "https://mojoin.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mojoin_fixed_v107.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mojoin_fixed_v107.js",
+    "sha256": "ccfde1cd6784218ee5a1a407562bd1082c20b44fc5265c538c6594ce89512422",
+    "metadata": {
+      "className": "MojoinV2",
+      "name": "MOJOIN",
+      "key": "mojoin_v2",
+      "version": "1.0.7",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://mojoin.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mxs.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mxs.js",
+    "sha256": "da2c222eda825b77eb3b67ac09ec33b70bc2512cd5fc867fbe9b958df55037f8",
+    "metadata": {
+      "className": "MXS",
+      "name": "漫小肆",
+      "key": "mxs",
+      "version": "1.0.0",
+      "minAppVersion": "1.5.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/mxs.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mycomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mycomic.js",
+    "sha256": "0d1ee97148833716ff4b667872e28d14c751a17720c6518edcff1fd91c116448",
+    "metadata": {
+      "className": "MyComic",
+      "name": "MYCOMIC",
+      "key": "mycomic",
+      "version": "1.1.1",
+      "minAppVersion": "1.4.6",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/mycomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/nhentai.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/nhentai.js",
+    "sha256": "9c637790f59d072003adbdee32b1336082d58e50e6cfa4f5cd5becde18996129",
+    "metadata": {
+      "className": "Nhentai",
+      "name": "nhentai",
+      "key": "nhentai",
+      "version": "1.1.1",
+      "minAppVersion": "1.0.0",
+      "url": "https://raw.githubusercontent.com/VComic-org/venera-comic-source/refs/heads/main/nhentai.js",
+      "homes": [
+        "https://nhentai.net"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/nnhm.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/nnhm.js",
+    "sha256": "f429d7718abd60ec0a4d2f93226840714a816ff159da976e26f1cb23eb4a86d5",
+    "metadata": {
+      "className": "NiaoNiaoHanMan",
+      "name": "鸟鸟韩漫",
+      "key": "nnhm",
+      "version": "1.3.0",
+      "minAppVersion": "1.5.0",
+      "url": "https://137syh.github.io/venera-syh/nnhm.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/noymanga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/noymanga.js",
+    "sha256": "031fa44dd185f13cd0f9eb456c3bf07e506a2d53003a6a568848d9260e7c37da",
+    "metadata": {
+      "className": "Noymanga",
+      "name": "NoyManga",
+      "key": "noymanga",
+      "version": "1.1.5",
+      "minAppVersion": "1.6.0",
+      "url": "https://raw.githubusercontent.com/casthan321/Venera-community-URL/main/noymanga.js",
+      "homes": [
+        "https://noymanga.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/one_kkk.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/one_kkk.js",
+    "sha256": "2ef9dbceeb238081ade90b587833dce0c54de05227b844f1e7b5a150133526b2",
+    "metadata": {
+      "className": "OneKkk",
+      "name": "极速漫画",
+      "key": "one_kkk",
+      "version": "2.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/one_kkk.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/picacg.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/picacg.js",
+    "sha256": "a404719b7f3f338911dd0a8a77a73fc50c6aa22048cf6458413f7b5a5a9d152b",
+    "metadata": {
+      "className": "Picacg",
+      "name": "Picacg",
+      "key": "picacg",
+      "version": "1.0.6",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/picacg.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/pixiv.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/pixiv.js",
+    "sha256": "aeac0db633a52a97a62c236adf9078897e2f23fb473dca410779a7ced8149004",
+    "metadata": {
+      "className": "Pixiv",
+      "name": "Pixiv",
+      "key": "pixiv",
+      "version": "1.9.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/pixiv.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/qq_comic_official.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/qq_comic_official.js",
+    "sha256": "98ce234683ae1141b9f3104e549da0c45391cad41dde0da10fddf4fe404f17fa",
+    "metadata": {
+      "className": "TencentComicOfficial",
+      "name": "腾讯动漫（正版）",
+      "key": "qq_comic_official",
+      "version": "2.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/qq_comic_offcial.js",
+      "homes": [
+        "https://m.ac.qq.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/rawkuma.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/rawkuma.js",
+    "sha256": "f15ad92098c3d54c60436f33c3098febbae84bb1cef8a9eae855f5f990fd0f26",
+    "metadata": {
+      "className": "Rawkuma",
+      "name": "Rawkuma",
+      "key": "rawkuma",
+      "version": "1.1.3",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/rawkuma.js",
+      "homes": [
+        "https://rawkuma.net"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/remenmanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/remenmanhua.js",
+    "sha256": "e7f8f13fc036e4315203006c2a4fc7344446223443aafdeb3d3d19e09f9446bb",
+    "metadata": {
+      "className": "Remenmanhua",
+      "name": "热门漫画",
+      "key": "remenmanhua",
+      "version": "1.0.0",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "http://m.remenmanhua.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/rumanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/rumanhua.js",
+    "sha256": "93e982bd657cea4deedc0f9e785ea1321dff6e46eedb1cb9eb53200961e6f724",
+    "metadata": {
+      "className": "RuManHua",
+      "name": "如漫画",
+      "key": "rumanhua",
+      "version": "2.4.1",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/rumanhua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/rumanhua_fixed_v16.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/rumanhua_fixed_v16.js",
+    "sha256": "3727590e9d05ea769173ba7a1d9ae4169d7460cb2f3d7c38f71220d42e2a0512",
+    "metadata": {
+      "className": "RuManHua",
+      "name": "如漫画",
+      "key": "rumanhua_fixed_v15",
+      "version": "1.2.8",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sfacg_manhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sfacg_manhua.js",
+    "sha256": "5d9d9c36ea32e270f1aeaea09b69476d3c1cf78f9597d4e67889c660bf2fffa1",
+    "metadata": {
+      "className": "SfacgManhua",
+      "name": "SF漫画",
+      "key": "sfacg_manhua",
+      "version": "1.0.2",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/sfacg_manhua.js",
+      "homes": [
+        "https://manhua.sfacg.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/shonen_jump_plus.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/shonen_jump_plus.js",
+    "sha256": "d7cc9e684b14239e3c921d8ce19da7db9343ccf7692093a7d048f21822130f6b",
+    "metadata": {
+      "className": "ShonenJumpPlus",
+      "name": "少年ジャンプ＋",
+      "key": "shonen_jump_plus",
+      "version": "1.3.1",
+      "minAppVersion": "1.2.1",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/shonen_jump_plus.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sisimanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sisimanhua.js",
+    "sha256": "938f9b2398c7dc73eb92eb91cf84c042e8a59c7c6b9ea8ed1686741d51ac8d69",
+    "metadata": {
+      "className": "Sisimanhua",
+      "name": "思思漫画",
+      "key": "sisimanhua",
+      "version": "1.0.0",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://m.sisimanhua.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/baozi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/baozi.js",
+    "sha256": "ed698fbc58b216b0a22bc178947f56f637400629cd4a852bcda70b68b34349f3",
+    "metadata": {
+      "className": "Baozi",
+      "name": "包子漫画",
+      "key": "baozi",
+      "version": "1.1.7",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/baozi.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/ccc.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/ccc.js",
+    "sha256": "d916f6ef74cd1ca127388d2e74c86c72ed765148b403449d8b24a5c679e303af",
+    "metadata": {
+      "className": "CCC",
+      "name": "CCC追漫台",
+      "key": "ccc",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/ccc.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/comic_walker.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/comic_walker.js",
+    "sha256": "fa353ab61baba196e0a5375925caf04f4d258adf146f8d750e9ac3c305926b06",
+    "metadata": {
+      "className": "ComicWalker",
+      "name": "カドコミ",
+      "key": "comic_walker",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/comic_walker.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/comick.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/comick.js",
+    "sha256": "8e775b2381419d6cc8f912abb11158ee8ab5fb216b68441c6ea18e7bab135562",
+    "metadata": {
+      "className": "Comick",
+      "name": "comick",
+      "key": "comick",
+      "version": "1.2.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/comick.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/copy_manga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/copy_manga.js",
+    "sha256": "9052d056a31bf8c090947d94afbf307a9a8d01b24c497d8e37a210e4e752724d",
+    "metadata": {
+      "className": "CopyManga",
+      "name": "拷贝漫画",
+      "key": "copy_manga",
+      "version": "1.4.2",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/copy_manga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/dm5.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/dm5.js",
+    "sha256": "0adf399b0eab25937f07a9b6b23c044b7ebee8b75f1d30dcd55a1a8a4a5a400a",
+    "metadata": {
+      "className": "Dm5Source",
+      "name": "动漫屋",
+      "key": "dm5",
+      "version": "0.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://m.dm5.com",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/goda.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/goda.js",
+    "sha256": "91ddb551afa79c77d355192d48948909de91c3db0cc1c9453b1d780ddb4a120b",
+    "metadata": {
+      "className": "Goda",
+      "name": "GoDa漫画",
+      "key": "goda",
+      "version": "1.0.1",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/goda.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/ikmmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/ikmmh.js",
+    "sha256": "721708faa57c08fac5b2ad700eb16730bd8f7b283f4a2b2ce333c733f5ca9215",
+    "metadata": {
+      "className": "Ikm",
+      "name": "爱看漫",
+      "key": "ikmmh",
+      "version": "1.0.5",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/ikmmh.js",
+      "homes": [
+        "https://www.ikmmh.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/jcomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/jcomic.js",
+    "sha256": "afd7dc75ac1216eec39350ca7a7228d836183b9ec61751f3064dcc53a97422b1",
+    "metadata": {
+      "className": "JComic",
+      "name": "jcomic.net",
+      "key": "jcomic",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.6",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/jcomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/komga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/komga.js",
+    "sha256": "2aa5b4e7d4b32bf282f86168b22af091d7436f4e3ad603defb7b6df738a36908",
+    "metadata": {
+      "className": "Komga",
+      "name": "Komga",
+      "key": "komga",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/komga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/komiic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/komiic.js",
+    "sha256": "a467325b6be833afc676099e66563a9af849641ef9e548d1f2304cd2d883d1e8",
+    "metadata": {
+      "className": "Komiic",
+      "name": "Komiic",
+      "key": "Komiic",
+      "version": "1.0.3",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/komiic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/lanraragi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/lanraragi.js",
+    "sha256": "b2bc20d13979a40bb5973ac56c6fcdaccc096bd95adcafc8e2317c9eda44e130",
+    "metadata": {
+      "className": "Lanraragi",
+      "name": "Lanraragi",
+      "key": "lanraragi",
+      "version": "1.2.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/lanraragi.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/manga_dex.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/manga_dex.js",
+    "sha256": "b505c890153bf1bc5cb511146d4bef2f75d53fb6bbd1dc092cd4b33d3660af21",
+    "metadata": {
+      "className": "MangaDex",
+      "name": "MangaDex",
+      "key": "manga_dex",
+      "version": "1.1.2",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manga_dex.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/mangabz.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/mangabz.js",
+    "sha256": "ac1d497bfe0ba800b84ae3f5f5d4d0bf07dccd1174e8e24198cf5eadf00623b1",
+    "metadata": {
+      "className": "MangabzSource",
+      "name": "Mangabz",
+      "key": "mangabz",
+      "version": "0.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://www.mangabz.com",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/manhuagui.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/manhuagui.js",
+    "sha256": "a5bf6c633e0ce728361dded097424b829134d618128f72b571e42525e8950128",
+    "metadata": {
+      "className": "ManHuaGui",
+      "name": "漫画柜",
+      "key": "ManHuaGui",
+      "version": "1.2.1",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manhuagui.js",
+      "homes": [
+        "https://www.manhuagui.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/manhuaren.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/manhuaren.js",
+    "sha256": "6ec9b7ca3f843698625fed1291b25708638a506be486f6f113af71dcd71b3bf8",
+    "metadata": {
+      "className": "ManHuaRen",
+      "name": "漫画人",
+      "key": "manhuaren",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manhuaren.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/manwaba.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/manwaba.js",
+    "sha256": "2727adee5abf680436db5a962b460bd416bfdb3042c3e5b0256a595efe22323c",
+    "metadata": {
+      "className": "ManWaBa",
+      "name": "漫蛙吧",
+      "key": "manwaba",
+      "version": "1.0.3",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manwaba.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/mh1234.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/mh1234.js",
+    "sha256": "6f410a9984f172b202bad08f4d12aed7629cde43fc02280edd3f4f443558aecc",
+    "metadata": {
+      "className": "MH1234",
+      "name": "漫画1234",
+      "key": "mh1234",
+      "version": "1.0.1",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/mh1234.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/one_kkk.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/one_kkk.js",
+    "sha256": "f71e0d2db4c2771915fd3916eefe1d73440f9cc2611829e300e9b920ff9bb569",
+    "metadata": {
+      "className": "OneKkkSource",
+      "name": "极速漫画",
+      "key": "one_kkk",
+      "version": "0.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://m.1kkk.com",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/shonen_jump_plus.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/shonen_jump_plus.js",
+    "sha256": "a8a18249a4f30d907b82eec276d9bda0631c975118ae75dfcb252a6a9cdbe264",
+    "metadata": {
+      "className": "ShonenJumpPlus",
+      "name": "少年ジャンプ＋",
+      "key": "shonen_jump_plus",
+      "version": "1.1.1",
+      "minAppVersion": "1.2.1",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/shonen_jump_plus.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/yemancomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/yemancomic.js",
+    "sha256": "46ccc7b1b4951f9ebe0b0c4cd04e88cc46ce460abeadfb56e3c5e85d3290b113",
+    "metadata": {
+      "className": "YemanComicSource",
+      "name": "野蛮漫画",
+      "key": "yemancomic",
+      "version": "0.1.2",
+      "minAppVersion": "1.6.0",
+      "url": "https://yemancomic.com",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/ykmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/ykmh.js",
+    "sha256": "d0eb522a8fe55d322cca2c27c1a8f7e27dd0bf5b24fe80eab9032dead0f8bde6",
+    "metadata": {
+      "className": "YKMHSource",
+      "name": "优酷漫画",
+      "key": "ykmh",
+      "version": "1.0.1",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/ykmh.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/zaimanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/zaimanhua.js",
+    "sha256": "2d9e8d071b2cd1cd5b6c5cd5d06716c2f0aa941ebe9da8c9d96c27c1c2a17273",
+    "metadata": {
+      "className": "Zaimanhua",
+      "name": "再漫画",
+      "key": "zaimanhua",
+      "version": "1.0.3",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/zaimanhua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/tencent_comic_official.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/tencent_comic_official.js",
+    "sha256": "fd53172968ebc576a69d8bda73b8e576589a28b469e84a46890692b93e1256b6",
+    "metadata": {
+      "className": "TencentComicOfficial",
+      "name": "腾讯动漫（正版）",
+      "key": "qq_comic_official_v1",
+      "version": "1.0.3",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://m.ac.qq.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/tencent_comics.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/tencent_comics.js",
+    "sha256": "e696aaf1b4fb36d0bc29591fc407854c89e43ff4280211233192eb66b45963ed",
+    "metadata": {
+      "className": "TencentComics",
+      "name": "腾讯动漫",
+      "key": "tencent_comics",
+      "version": "1.1.3",
+      "minAppVersion": "1.6.0",
+      "url": "https://raw.githubusercontent.com/casthan321/Venera-community-URL/main/tencent_comics.js",
+      "homes": [
+        "https://m.ac.qq.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/tuku_cc.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/tuku_cc.js",
+    "sha256": "59c79f140dd68c1e848473a17a5916ff52ef009e539cf8a1de94a1b29d4a1b26",
+    "metadata": {
+      "className": "TukuCC",
+      "name": "图库漫画",
+      "key": "tuku_cc",
+      "version": "1.0.2",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/tuku_cc.js",
+      "homes": [
+        "https://www.tuku.cc"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/webtoons_zh_hant.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/webtoons_zh_hant.js",
+    "sha256": "18166b46099113835eb1a20d1bb35a84b49b1d64437b79fd6c4a1acf752c8b4d",
+    "metadata": {
+      "className": "WebtoonsZhHant",
+      "name": "LINE WEBTOON",
+      "key": "webtoons_zh_hant",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/webtoons_zh_hant.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/wmanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/wmanhua.js",
+    "sha256": "6e60a7ec42164ec8b4bc3e8dad7fa4500fd43c6a1b65b20f021758f54cc476b5",
+    "metadata": {
+      "className": "WManHua",
+      "name": "W漫画",
+      "key": "wmanhua",
+      "version": "1.0.2",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/wmanhua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/wnacg.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/wnacg.js",
+    "sha256": "545a6d818d012c1e5799d6aaf7ecd09798969acb840166ee7c56de6d02201df0",
+    "metadata": {
+      "className": "Wnacg",
+      "name": "紳士漫畫",
+      "key": "wnacg",
+      "version": "1.0.6",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/wnacg.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/xmanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/xmanhua.js",
+    "sha256": "ab5be6abb62f2d8d0247dbf14b33b9a2b4cda464e57fe53497a2921f4a5257f5",
+    "metadata": {
+      "className": "Xmanhua",
+      "name": "X漫画",
+      "key": "xmanhua",
+      "version": "1.8.1",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/xmanhua.js",
+      "homes": [
+        "https://www.xmanhua.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
+    "sha256": "cada1c28f4ed96a7025543fa275e3f43f5206c582a38ed1ba1f61b4440b4cd61",
+    "metadata": {
+      "className": "YandeRe",
+      "name": "yande.re",
+      "key": "yandere",
+      "version": "4.9.3",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/yandere.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yemancomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yemancomic.js",
+    "sha256": "42b53d66e34198ec4d1cacb31808e9386ac0392e305016d87c98a703f608c25e",
+    "metadata": {
+      "className": "YemanComicSource",
+      "name": "野蛮漫画",
+      "key": "yemancomic",
+      "version": "1.3.8",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/yemancomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ykmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/ykmh.js",
+    "sha256": "effa08b818616a670bfe5ff5e1abc42e5da925fe767dec86c84d9ea51016e861",
+    "metadata": {
+      "className": "YKMHSource",
+      "name": "优酷漫画",
+      "key": "ykmh",
+      "version": "1.1.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/ykmh.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/youku.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/youku.js",
+    "sha256": "f0b1979721bf81094772b4575c2cb1a6ebc774a58d4b3f3fa301a36b5a7d641f",
+    "metadata": {
+      "className": "YKMHSource",
+      "name": "优酷漫画 (修复版)",
+      "key": "ykmh",
+      "version": "1.0.6",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/ykmh.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/zaimanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/zaimanhua.js",
+    "sha256": "ecef4acbb4548e999cda545931cd71f5951a5b9231a10e8f23d04156064279de",
+    "metadata": {
+      "className": "Zaimanhua",
+      "name": "再漫画",
+      "key": "zaimanhua",
+      "version": "1.2.6",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/zaimanhua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/zero.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/zero.js",
+    "sha256": "348f7334f1ff01af56b1414ac22bd9a5f34203dd22fd103b64976690abcc057a",
+    "metadata": {
+      "className": "Zerobyw",
+      "name": "zero搬运网",
+      "key": "zerobyw",
+      "version": "1.2.0",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/zero.js",
+      "homes": [
+        "https://www.zerobyw33.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "Junkrat9527/venera-sources",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/zerobyw33.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/zerobyw33.js",
+    "sha256": "fec1f36630cceab05aadc8d918b64aa8a7d6f6a298499bdb257b6b34a3332895",
+    "metadata": {
+      "className": "ZeroByW33",
+      "name": "zero搬运网",
+      "key": "zerobyw33",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-configs@main/zerobyw33.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "diandianmi77/cimoc-sources",
+    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/baozimh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/baozimh.js",
+    "sha256": "b5c62121c514194f212b746da9985dff8fc519630a697d3dc516de4d26522f70",
+    "metadata": {
+      "className": "Baozi",
+      "name": "包子漫画",
+      "key": "baozimh",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/diandianmi77/cimoc-sources@main/baozimh.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "diandianmi77/cimoc-sources",
+    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
+    "sha256": "5a1720deeed7e83f16b2aceac3198778014f871ef35382e85c7105869e53b5ad",
+    "metadata": {
+      "className": "Mkzhan",
+      "name": "漫客栈",
+      "key": "mkzhan",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "diandianmi77/cimoc-sources",
+    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/rumanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/rumanhua.js",
+    "sha256": "5fd091ebfd7f26e6b3011cf067f8dc24e16a6d7f0042193e0094f3ef8583b186",
+    "metadata": {
+      "className": "Rumanhua",
+      "name": "如漫画",
+      "key": "rumanhua",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/diandianmi77/cimoc-sources@main/rumanhua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "diandianmi77/cimoc-sources",
+    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/tencent.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/tencent.js",
+    "sha256": "b7b548fa06a6ae22a90db72617985c06e4a0d6e424f0564fd8844c18a5c66a14",
+    "metadata": {
+      "className": "Tencent",
+      "name": "腾讯动漫",
+      "key": "tencent",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/diandianmi77/cimoc-sources@main/tencent.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baihehui.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baihehui.js",
+    "sha256": "ba1520f9cad1d0d960d8c0d5520c5db02d874e809e1e59c7fe41f43c474c7ccf",
+    "metadata": {
+      "className": "Baihehui",
+      "name": "百合会",
+      "key": "baihehui",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/baihehui.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baozi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baozi.js",
+    "sha256": "d1907a2788fe9f6c3f91282c458ea3564dd0cdd7be04f6abe543b1ef98108825",
+    "metadata": {
+      "className": "Baozi",
+      "name": "包子漫画",
+      "key": "baozi",
+      "version": "1.2.2",
+      "minAppVersion": "1.0.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/baozi.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bh3.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bh3.js",
+    "sha256": "5c36eae4b3db1b6d0de22869ba22305ae7fd8580821d985330f3368a3f6c1b6b",
+    "metadata": {
+      "className": "HtmlCatalogueSource",
+      "name": "《崩坏3》IP站",
+      "key": "bh3",
+      "version": "1.0.2",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/bh3.js",
+      "homes": [
+        "https://comic.bh3.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/bh3.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bilimanga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bilimanga.js",
+    "sha256": "4304ce11e947b6a9f5d0caebe43ed5b2c21711c4bc68c0f6799a62ca76927d3d",
+    "metadata": {
+      "className": "BiliManga",
+      "name": "嗶哩漫畫",
+      "key": "bilimanga",
+      "version": "1.2.7",
+      "minAppVersion": "1.6.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/bilimanga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ccc.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ccc.js",
+    "sha256": "d916f6ef74cd1ca127388d2e74c86c72ed765148b403449d8b24a5c679e303af",
+    "metadata": {
+      "className": "CCC",
+      "name": "CCC追漫台",
+      "key": "ccc",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/ccc.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comic_walker.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comic_walker.js",
+    "sha256": "736c49789faf020d054217677088e0e87b4eddf29b847ab268f6eddac559621b",
+    "metadata": {
+      "className": "ComicWalker",
+      "name": "カドコミ",
+      "key": "comic_walker",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/comic_walker.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comicabc.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comicabc.js",
+    "sha256": "dd1acef0061d04bd134e21bdcb37d250407a362358e0feb27b917ca116bd3597",
+    "metadata": {
+      "className": "ComicabcSource",
+      "name": "無限動漫",
+      "key": "comicabc",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/comicabc.js",
+      "homes": [
+        "https://www.8comic.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/comicabc.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comicfury.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comicfury.js",
+    "sha256": "139f25c4afc5516a2eb359c4e82fb5d0081302f4001b531306f8594fab1cd02e",
+    "metadata": {
+      "className": "ComicFuryChineseSource",
+      "name": "Comic Fury 中文",
+      "key": "comicfury",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/comicfury.js",
+      "homes": [
+        "https://comicfury.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/comicfury.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comick.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comick.js",
+    "sha256": "8e775b2381419d6cc8f912abb11158ee8ab5fb216b68441c6ea18e7bab135562",
+    "metadata": {
+      "className": "Comick",
+      "name": "comick",
+      "key": "comick",
+      "version": "1.2.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/comick.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/copy_manga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/copy_manga.js",
+    "sha256": "3b96bb8d7338b89d295ba6be2615c3ff7a1bde3a857141ae7777e5bd068dd40a",
+    "metadata": {
+      "className": "CopyManga",
+      "name": "拷贝漫画",
+      "key": "copy_manga",
+      "version": "1.7.2",
+      "minAppVersion": "1.6.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/copy_manga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/cxc.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/cxc.js",
+    "sha256": "d6f5fbaff90113ca450685f6e9fd0547f83bf3627c896edc9a83921a5f943a04",
+    "metadata": {
+      "className": "CxcSource",
+      "name": "CxC",
+      "key": "cxc",
+      "version": "1.0.3",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/cxc.js",
+      "homes": [
+        "https://cxc.today"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dm5.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dm5.js",
+    "sha256": "7dee44268278d65e2dd42b886edf3473cfc09bbfbc713ed1348dca39e25ff5dc",
+    "metadata": {
+      "className": "DM5",
+      "name": "动漫屋",
+      "key": "dm5",
+      "version": "7.0.3",
+      "minAppVersion": "1.6.0",
+      "url": "https://m.dm5.com/",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dongman_la_fixed_v101.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dongman_la_fixed_v101.js",
+    "sha256": "c3c1e9989d8a859c99309fc05ed5f7c179cd9eb641e20cad319bfa7acf1a1627",
+    "metadata": {
+      "className": "DongManLa",
+      "name": "动漫啦",
+      "key": "dongman_la",
+      "version": "1.0.5",
+      "minAppVersion": "1.0.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/dongman_la_fixed_v101.js",
+      "homes": [
+        "https://www.dongman.la"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dongmanmanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dongmanmanhua.js",
+    "sha256": "65df758f8643f331baf978a55d5bbbe8c8fff1df285b92f63f97bb18aa48935f",
+    "metadata": {
+      "className": "Dongmanmanhua",
+      "name": "咚漫",
+      "key": "dongmanmanhua",
+      "version": "1.0.6",
+      "minAppVersion": "1.6.0",
+      "url": "",
+      "homes": [
+        "https://www.dongmanmanhua.cn"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/favcomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/favcomic.js",
+    "sha256": "b7190951bd24f1adc6a1d7df4a73d69d8e0bcb7bb0e8cb14f3a152479755c844",
+    "metadata": {
+      "className": "FavComicSource",
+      "name": "喜漫漫画",
+      "key": "favcomic",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/favcomic.js",
+      "homes": [
+        "https://www.favcomic.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/favcomic.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ffppt.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ffppt.js",
+    "sha256": "de1f3fc4d01a48908015e4421d73a3b3de258f47bdd8c3135536ef3dc7df9a47",
+    "metadata": {
+      "className": "Ffppt",
+      "name": "飞翔漫画",
+      "key": "ffppt",
+      "version": "1.0.8",
+      "minAppVersion": "1.0.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/ffppt.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/gfmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/gfmh.js",
+    "sha256": "a49d1e4b58fdea401dc908368e429ddef26e1de54ca7c92593bf011155ce8362",
+    "metadata": {
+      "className": "Gfmh",
+      "name": "古风漫画",
+      "key": "GfmhApp",
+      "version": "1.3.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://gfmh.app/",
+      "homes": [
+        "https://gfmh.app"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/globalcomix.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/globalcomix.js",
+    "sha256": "7c01a03df62049c6ea6842909dd891b5393cbf3a2e7ab01a0a3fe8c152edbbbc",
+    "metadata": {
+      "className": "GlobalComixChineseSource",
+      "name": "GlobalComix 中文",
+      "key": "globalcomix",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/globalcomix.js",
+      "homes": [
+        "https://globalcomix.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/globalcomix.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/goda.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/goda.js",
+    "sha256": "dc94b8d5074e342633b2f1c4ca74e9d7cfa3a6952890ab9a56f5c675a1a16fc5",
+    "metadata": {
+      "className": "Goda",
+      "name": "GoDa漫画",
+      "key": "goda",
+      "version": "1.2.1",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/goda.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/guazi_manhua_v1.1.0.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/guazi_manhua_v1.1.0.js",
+    "sha256": "b93ad63c5e0ac1a41c77ab95e7561f20718ad46228fb9b6b8fbb8196c3f56dc6",
+    "metadata": {
+      "className": "GuaziManhua",
+      "name": "瓜子漫画",
+      "key": "guazimanhua",
+      "version": "1.0.4",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/hipmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/hipmh.js",
+    "sha256": "c55ce0fca5fbfff897bb3fdd766fc13948efd943ad7254ecb5d915e1730f2a47",
+    "metadata": {
+      "className": "Hipmh",
+      "name": "嬉皮漫畫",
+      "key": "hipmh",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ikmmh_v2.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ikmmh_v2.js",
+    "sha256": "07f50486363d7730f752a050a55572aaf1bb758c3f88abbf968803ae9165498c",
+    "metadata": {
+      "className": "Ikm",
+      "name": "爱看漫",
+      "key": "ikmmh_v2",
+      "version": "3.0.1",
+      "minAppVersion": "1.0.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/ikmmh_v2.js",
+      "homes": [
+        "https://www.ikmmh.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/jisumanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/jisumanhua.js",
+    "sha256": "38eb4053fc3342a4872b30371d7f28966cdd422ffd9e14828eab92b74143768e",
+    "metadata": {
+      "className": "JisuManhuaSource",
+      "name": "极速漫画",
+      "key": "jisumanhua",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/jisumanhua.js",
+      "homes": [
+        "https://www.1kkk.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/jisumanhua.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/komiic_dual.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/komiic_dual.js",
+    "sha256": "ad74a243c07ebc549254e75162fceb81097e6755054e1902ca81e0327370bd68",
+    "metadata": {
+      "className": "Komiic",
+      "name": "Komiic",
+      "key": "Komiic",
+      "version": "1.0.8",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/komiic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/kuaikanmanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/kuaikanmanhua.js",
+    "sha256": "27c142534cee69f5f66a60697cf5d34ceed69cc49730f76a662bfda693e76ec2",
+    "metadata": {
+      "className": "KuaikanSource",
+      "name": "快看漫画",
+      "key": "kuaikanmanhua",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/kuaikanmanhua.js",
+      "homes": [
+        "https://www.kuaikanmanhua.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/kuaikanmanhua.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/laimanhua_split_hosts_v1.2.1_configurable.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/laimanhua_split_hosts_v1.2.1_configurable.js",
+    "sha256": "3b82bcbae93217536396031d14601a87584078bcac4c12ac7733d9a1aa8620b5",
+    "metadata": {
+      "className": "LaiManHua",
+      "name": "来漫画（分流）",
+      "key": "laimanhua_split",
+      "version": "1.2.1",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
+    "sha256": "51450326c6bff18d8fde7744aff9d822e2341908c4863fd7c48af28ce42f9ac7",
+    "metadata": {
+      "className": "Lizimh",
+      "name": "栗子漫画",
+      "key": "lizimh",
+      "version": "1.2.4",
+      "minAppVersion": "1.2.2",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/lizimh.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manben.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manben.js",
+    "sha256": "d043c8fd82bbdbda1d3be667688ed0e6fb9a7be9bc26c146721ce26b8e05e250",
+    "metadata": {
+      "className": "ManbenSource",
+      "name": "漫本",
+      "key": "manben",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manben.js",
+      "homes": [
+        "https://www.manben.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/manben.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga51.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga51.js",
+    "sha256": "c6fba1ceade91d1913cfd2a1bfcb143e9df8d8679f7dc6d54ab4be0fddff19ab",
+    "metadata": {
+      "className": "Manga51",
+      "name": "51漫画",
+      "key": "manga51",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga_dex.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga_dex.js",
+    "sha256": "4943789e628385a2936f32d7e87146a9f4dae517a334f9f230e348f83c6d9c89",
+    "metadata": {
+      "className": "MangaDex",
+      "name": "MangaDex",
+      "key": "manga_dex",
+      "version": "1.1.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manga_dex.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mangabz.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mangabz.js",
+    "sha256": "4beecb5beefc38a78944c31ddca95161d235455912b80d3af3bb69f2e59bc418",
+    "metadata": {
+      "className": "Mangabz",
+      "name": "Mangabz",
+      "key": "mangabz",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mangabz.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuagui.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuagui.js",
+    "sha256": "a5bf6c633e0ce728361dded097424b829134d618128f72b571e42525e8950128",
+    "metadata": {
+      "className": "ManHuaGui",
+      "name": "漫画柜",
+      "key": "ManHuaGui",
+      "version": "1.2.1",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manhuagui.js",
+      "homes": [
+        "https://www.manhuagui.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuaren.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuaren.js",
+    "sha256": "568730c90b615c31742363535cf6e6d6089b2e26baaa69ff257c702f598000cf",
+    "metadata": {
+      "className": "ManHuaRen",
+      "name": "漫画人",
+      "key": "manhuaren",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manhuaren.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuashe.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuashe.js",
+    "sha256": "4e2c017de4fdc437ecd1ad792b45f6da33f967f00c5feb31ee94f0171a0b96d8",
+    "metadata": {
+      "className": "HtmlCatalogueSource",
+      "name": "漫画社",
+      "key": "manhuashe",
+      "version": "1.0.2",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manhuashe.js",
+      "homes": [
+        "https://www.311s.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/manhuashe.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuauo_fixed_v2.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuauo_fixed_v2.js",
+    "sha256": "af540832b7f08e571fea7baae2e0bb545b760c82b5965ab4f20e21b046bb9e20",
+    "metadata": {
+      "className": "XiangJiaoManHua",
+      "name": "香蕉漫画",
+      "key": "manhuauo_banana_v2",
+      "version": "1.0.3",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://www.manhuauo.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuawu.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuawu.js",
+    "sha256": "f35000f0f4b331017dfbf9f9041eaebdc4061d9a8dd23937c7714302c8a4524a",
+    "metadata": {
+      "className": "MccmsWebSource",
+      "name": "漫画屋",
+      "key": "manhuawu",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manhuawu.js",
+      "homes": [
+        "https://www.mhua5.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/manhuawu.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwaba_fixed_v113.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwaba_fixed_v113.js",
+    "sha256": "5fc159d25409de31d43af7036b4aad36c4ae2229b423a49cef205fa8f3916eeb",
+    "metadata": {
+      "className": "ManWaBa",
+      "name": "漫蛙吧",
+      "key": "manwaba",
+      "version": "1.1.3",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manwaba.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwang_fixed_v120.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwang_fixed_v120.js",
+    "sha256": "4520b8edb70b971f895841e4f8977d8980d2dd85ab31460445487018aca6c6c1",
+    "metadata": {
+      "className": "ManWang",
+      "name": "漫网",
+      "key": "manwang",
+      "version": "1.2.0",
+      "minAppVersion": "1.4.0",
+      "url": "",
+      "homes": [
+        "https://www.manwang.net"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh1234.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh1234.js",
+    "sha256": "88eed63f1e801c929ea8c785247ffe1d5b9d913032281d64445e0b6b5c92604d",
+    "metadata": {
+      "className": "Mh1234Source",
+      "name": "漫画1234",
+      "key": "mh1234",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mh1234.js",
+      "homes": [
+        "https://m.wmh1234.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/mh1234.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh160.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh160.js",
+    "sha256": "128fa2bafac08ee8765d55409562823e1c3995a6dad396707c8f2802ecf6f6dc",
+    "metadata": {
+      "className": "Mh160Source",
+      "name": "漫画160",
+      "key": "mh160",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mh160.js",
+      "homes": [
+        "https://www.mh160mh.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/mh160.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh4399.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh4399.js",
+    "sha256": "ffddebed57a843e59b341df19a11585c03c0244d5be4bddc22c1b6f95557ebca",
+    "metadata": {
+      "className": "Mh4399",
+      "name": "4399漫画网",
+      "key": "mh4399",
+      "version": "1.0.3",
+      "minAppVersion": "1.6.0",
+      "url": "",
+      "homes": [
+        "http://www.4399manhua.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mikagogo.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mikagogo.js",
+    "sha256": "cb3c96f259cf31e7688aa309866e3e7a43489211c84684d3151d444afb6c51ed",
+    "metadata": {
+      "className": "MikagogoSource",
+      "name": "米卡插画",
+      "key": "mikagogo",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mikagogo.js",
+      "homes": [
+        "https://mikagogo.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/mikagogo.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mojoin_fixed_v107.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mojoin_fixed_v107.js",
+    "sha256": "ccfde1cd6784218ee5a1a407562bd1082c20b44fc5265c538c6594ce89512422",
+    "metadata": {
+      "className": "MojoinV2",
+      "name": "MOJOIN",
+      "key": "mojoin_v2",
+      "version": "1.0.7",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://mojoin.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mycomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mycomic.js",
+    "sha256": "85432d15a15e71a03192a27e73ee61b09cd68878561c9f5543ecb5dcb2933c67",
+    "metadata": {
+      "className": "MyComic",
+      "name": "MYCOMIC",
+      "key": "mycomic",
+      "version": "1.1.0",
+      "minAppVersion": "1.4.6",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/mycomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/namicomi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/namicomi.js",
+    "sha256": "58374211f1bd2fdc04b877d21ff487b104b09954bc23eddc91660af7c0ecfee4",
+    "metadata": {
+      "className": "NamiComiChineseSource",
+      "name": "NamiComi 中文",
+      "key": "namicomi",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/namicomi.js",
+      "homes": [
+        "https://namicomi.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/namicomi.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/noymanga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/noymanga.js",
+    "sha256": "031fa44dd185f13cd0f9eb456c3bf07e506a2d53003a6a568848d9260e7c37da",
+    "metadata": {
+      "className": "Noymanga",
+      "name": "NoyManga",
+      "key": "noymanga",
+      "version": "1.1.5",
+      "minAppVersion": "1.6.0",
+      "url": "https://raw.githubusercontent.com/casthan321/Venera-community-URL/main/noymanga.js",
+      "homes": [
+        "https://noymanga.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rawkuma.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rawkuma.js",
+    "sha256": "9997666ded8be2836059b5285b5e257a71f08d47ac210f8a740c4436d12ce658",
+    "metadata": {
+      "className": "Rawkuma",
+      "name": "Rawkuma",
+      "key": "rawkuma",
+      "version": "1.1.0",
+      "minAppVersion": "1.0.0",
+      "url": "https://rawkuma.net",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/relamanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/relamanhua.js",
+    "sha256": "02e74b777aa3e51bc06a0bb6550c73a785be98e0bb79f55baa83bce5e9106e59",
+    "metadata": {
+      "className": "RelaManhuaSource",
+      "name": "熱辣漫畫",
+      "key": "relamanhua",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/relamanhua.js",
+      "homes": [
+        "https://m.2024manga.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/relamanhua.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rumanhua_fixed_v16.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rumanhua_fixed_v16.js",
+    "sha256": "3727590e9d05ea769173ba7a1d9ae4169d7460cb2f3d7c38f71220d42e2a0512",
+    "metadata": {
+      "className": "RuManHua",
+      "name": "如漫画",
+      "key": "rumanhua_fixed_v15",
+      "version": "1.2.8",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sfacg_manhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sfacg_manhua.js",
+    "sha256": "fa1533e0fb6adeeb899d4b8c3623c834ad1f7c31eb8bdd25f37350098054cc37",
+    "metadata": {
+      "className": "SfacgManhua",
+      "name": "SF漫画",
+      "key": "sfacg_manhua",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "",
+      "homes": [
+        "https://manhua.sfacg.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/shonen_jump_plus.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/shonen_jump_plus.js",
+    "sha256": "22407b426ed6610b559cc7eecd32748ebd5a20e9f2c46ac75932c7640245b954",
+    "metadata": {
+      "className": "ShonenJumpPlus",
+      "name": "少年ジャンプ＋",
+      "key": "shonen_jump_plus",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/shonen_jump_plus.js",
+      "homes": [
+        "https://shonenjumpplus.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sixmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sixmh.js",
+    "sha256": "98a3f42e0108cf9921ea35c11d7a607c0f504a532cf9c0298b5802b36829f084",
+    "metadata": {
+      "className": "MccmsWebSource",
+      "name": "六漫画",
+      "key": "sixmh",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/sixmh.js",
+      "homes": [
+        "https://www.liumanhua.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/sixmh.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sunday_webry.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sunday_webry.js",
+    "sha256": "e0df66f216f923bc080f9784c096a1d996051a520e25a493609d8f90b8e547e5",
+    "metadata": {
+      "className": "SundayWebry",
+      "name": "サンデーうぇぶり",
+      "key": "sunday_webry",
+      "version": "1.0.0",
+      "minAppVersion": "1.0.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/sunday_webry.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tencent_comic_official.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tencent_comic_official.js",
+    "sha256": "fd53172968ebc576a69d8bda73b8e576589a28b469e84a46890692b93e1256b6",
+    "metadata": {
+      "className": "TencentComicOfficial",
+      "name": "腾讯动漫（正版）",
+      "key": "qq_comic_official_v1",
+      "version": "1.0.3",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": [
+        "https://m.ac.qq.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/terrahistoricus.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/terrahistoricus.js",
+    "sha256": "0d3210279f763ccd5869fd833adef4b35227d2ebefabe3a8049e642382d972a7",
+    "metadata": {
+      "className": "TerraHistoricusSource",
+      "name": "泰拉记事社",
+      "key": "terrahistoricus",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/terrahistoricus.js",
+      "homes": [
+        "https://comic.hypergryph.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/terrahistoricus.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/toomics.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/toomics.js",
+    "sha256": "3151796678a25b83f3f1e52222f89b2c1d28af85c52f093e9750db013270c5ee",
+    "metadata": {
+      "className": "ToomicsChineseSource",
+      "name": "Toomics 玩漫（繁中）",
+      "key": "toomics",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/toomics.js",
+      "homes": [
+        "https://global.toomics.com"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/toomics.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tuku_cc.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tuku_cc.js",
+    "sha256": "235e01bc5009b5aab75a21c95730d4be41fbc834322ba989b37d7c68d94f9150",
+    "metadata": {
+      "className": "TukuCC",
+      "name": "图库漫画",
+      "key": "tuku_cc",
+      "version": "1.0.1",
+      "minAppVersion": "1.4.0",
+      "url": "",
+      "homes": [
+        "https://www.tuku.cc"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/webtoons_zh_hant.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/webtoons_zh_hant.js",
+    "sha256": "d4bc4b0641af7533e2a7ca1bd358c099ce2844a57721f256b9e8c42a3664bfb6",
+    "metadata": {
+      "className": "WebtoonsZhHant",
+      "name": "LINE WEBTOON",
+      "key": "webtoons_zh_hant",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/wmanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/wmanhua.js",
+    "sha256": "113b94d281f16f53877f75c18df909c2e0b3e3233746cb99ac7b3976e6cc0398",
+    "metadata": {
+      "className": "WManHua",
+      "name": "W漫画",
+      "key": "wmanhua",
+      "version": "1.0.3",
+      "minAppVersion": "1.4.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/wmanhua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/xkcd.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/xkcd.js",
+    "sha256": "dc79b8b0721d51f51e6e764ecc7ad54e6e7b8ce25b0dd888f9709f310de18416",
+    "metadata": {
+      "className": "XkcdChineseSource",
+      "name": "xkcd 中文",
+      "key": "xkcd",
+      "version": "1.0.2",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/xkcd.js",
+      "homes": [
+        "https://xkcd.tw"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/xkcd.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/youku.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/youku.js",
+    "sha256": "ae5fba5713b3398d6d40b9dc3a016050078d692af10d4f99d7d786c05a4d0d40",
+    "metadata": {
+      "className": "YKMHSource",
+      "name": "优酷漫画 (修复版)",
+      "key": "ykmh",
+      "version": "1.0.7",
+      "minAppVersion": "1.4.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/youku.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zaimanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zaimanhua.js",
+    "sha256": "96b89df7bcdaa2f3c1a02d15ce19575c5fdffceb768083dff552c8afc5969f1b",
+    "metadata": {
+      "className": "Zaimanhua",
+      "name": "再漫画",
+      "key": "zaimanhua",
+      "version": "1.0.2",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/zaimanhua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zazhimi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zazhimi.js",
+    "sha256": "957666403736b4428038068d2df591b3aeb328689661757662a357bf0164c4ba",
+    "metadata": {
+      "className": "ZazhimiSource",
+      "name": "杂志迷",
+      "key": "zazhimi",
+      "version": "1.0.2",
+      "minAppVersion": "1.6.3",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/zazhimi.js",
+      "homes": [
+        "https://www.zazhimi.net"
+      ]
+    },
+    "redistributable": true,
+    "local_file": "upstream/venera/zazhimi.js"
+  },
+  {
+    "repository": "handahao666-boop/venera_comic_source",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zerobyw33.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zerobyw33.js",
+    "sha256": "fec1f36630cceab05aadc8d918b64aa8a7d6f6a298499bdb257b6b34a3332895",
+    "metadata": {
+      "className": "ZeroByW33",
+      "name": "zero搬运网",
+      "key": "zerobyw33",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-configs@main/zerobyw33.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/6678670jsy/venera-sources/ec8383dc51c3b13be2dfb9f4576c3edb57629704/4khd_cosplay.js",
+    "download_url": "https://raw.githubusercontent.com/6678670jsy/venera-sources/ec8383dc51c3b13be2dfb9f4576c3edb57629704/4khd_cosplay.js",
+    "sha256": "bd1374c61127fd9de387b4a57a89d70e0ad03ab383cbcc77bb91588e3f2057cc",
+    "metadata": {
+      "className": "FourKHDCosplay",
+      "name": "4KHD Cosplay",
+      "key": "fourkhd_cosplay",
+      "version": "2.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://raw.githubusercontent.com/6678670jsy/venera-sources/main/4khd_cosplay.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/5996229a5b7387c66082b19ba5dc5d4e0f3e1aef/recode-jm.js",
+    "download_url": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/5996229a5b7387c66082b19ba5dc5d4e0f3e1aef/recode-jm.js",
+    "sha256": "fc26300c3e48c82eabb670c1a425d02a3e63c98b3ca8c6366a1b0dae5f6ca584",
+    "metadata": {
+      "className": "JM",
+      "name": "禁漫天堂",
+      "key": "jm",
+      "version": "1.9.4",
+      "minAppVersion": "1.16.0",
+      "url": "https://github.com/BB-CHICKEN/venera-jm/releases/latest/download/recode-jm.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/JunQianNuo/venera-sources/b489d5e2d8c53e6a2a03af9a8bf87dab25a0df0a/dist/baozi_fixed.js",
+    "download_url": "https://raw.githubusercontent.com/JunQianNuo/venera-sources/b489d5e2d8c53e6a2a03af9a8bf87dab25a0df0a/dist/baozi_fixed.js",
+    "sha256": "d5be7f79acce09fe65144c026bd129db550a7bce894adb665ac41848c3a4e638",
+    "metadata": {
+      "className": "BaoziFixed",
+      "name": "包子漫画（修订版）",
+      "key": "baozi_fixed",
+      "version": "1.1.3",
+      "minAppVersion": "1.4.0",
+      "url": "https://raw.githubusercontent.com/JunQianNuo/venera-sources/main/dist/baozi_fixed.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/jmcomic.js",
+    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/jmcomic.js",
+    "sha256": "670aadfa410103c0e3606019fffcf9c79a5c25845938a6f0272667dc91afa357",
+    "metadata": {
+      "className": "JM",
+      "name": "禁漫天堂X",
+      "key": "jmx",
+      "version": "2.1.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://137syh.github.io/venera-syh/jmcomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/webtoons_zh_hant.js",
+    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/webtoons_zh_hant.js",
+    "sha256": "18166b46099113835eb1a20d1bb35a84b49b1d64437b79fd6c4a1acf752c8b4d",
+    "metadata": {
+      "className": "WebtoonsZhHant",
+      "name": "LINE WEBTOON",
+      "key": "webtoons_zh_hant",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/webtoons_zh_hant.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/manhuagui.js",
+    "download_url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/8338b789096bf9132c9f0f6d899dd4f14efe551d/manhuagui.js",
+    "sha256": "e285c5dd21c66dc3fdb3ee20e51b0d9fdee611350565ae40b96a9bc7e3b67934",
+    "metadata": {
+      "className": "ManHuaGui",
+      "name": "漫画柜",
+      "key": "ManHuaGui",
+      "version": "1.2.3",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/manhuagui.js",
+      "homes": [
+        "https://www.manhuagui.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b/mangaraw.js",
+    "download_url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b/mangaraw.js",
+    "sha256": "c4ab175ea3dafd57d99b86019d1faf033775cc4adc7037473df18d3de98e3f7d",
+    "metadata": {
+      "className": "MangaRawSource",
+      "name": "MangaRaw",
+      "key": "mangaraw",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/LX7kM9/venera-configs@main/mangaraw.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/Micqiyue/venera-sources/cee408d01603fd2466eefd66bbd2084218862965/asura_scans.js",
+    "download_url": "https://raw.githubusercontent.com/Micqiyue/venera-sources/cee408d01603fd2466eefd66bbd2084218862965/asura_scans.js",
+    "sha256": "a852624ec250b589183b680cb48d306323c64d961c40f239ea0cf0a4bacce043",
+    "metadata": {
+      "className": "AsuraScans",
+      "name": "Asura Scans",
+      "key": "asura_scans",
+      "version": "1.3.0",
+      "minAppVersion": "1.0.0",
+      "url": "",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/Ra1nbo-w/mhy-v/53c133b354b968586d69d57b09e630e0e23b848f/sources/copy_manga.js",
+    "download_url": "https://raw.githubusercontent.com/Ra1nbo-w/mhy-v/53c133b354b968586d69d57b09e630e0e23b848f/sources/copy_manga.js",
+    "sha256": "7a472063e163a7a33f888554c83e1043c3a400641ee9e43d04e6de64b4933b22",
+    "metadata": {
+      "className": "CopyWeb",
+      "name": "拷贝漫画",
+      "key": "copy_web_routes",
+      "version": "2.3.2",
+      "minAppVersion": "1.16.0",
+      "url": "https://raw.githubusercontent.com/Ra1nbo-w/mhy-v/main/sources/copy_manga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/dm5.js",
+    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/dm5.js",
+    "sha256": "7dee44268278d65e2dd42b886edf3473cfc09bbfbc713ed1348dca39e25ff5dc",
+    "metadata": {
+      "className": "DM5",
+      "name": "动漫屋",
+      "key": "dm5",
+      "version": "7.0.3",
+      "minAppVersion": "1.6.0",
+      "url": "https://m.dm5.com/",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/manhuaren.js",
+    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/manhuaren.js",
+    "sha256": "568730c90b615c31742363535cf6e6d6089b2e26baaa69ff257c702f598000cf",
+    "metadata": {
+      "className": "ManHuaRen",
+      "name": "漫画人",
+      "key": "manhuaren",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manhuaren.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/shonen_jump_plus.js",
+    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/shonen_jump_plus.js",
+    "sha256": "22407b426ed6610b559cc7eecd32748ebd5a20e9f2c46ac75932c7640245b954",
+    "metadata": {
+      "className": "ShonenJumpPlus",
+      "name": "少年ジャンプ＋",
+      "key": "shonen_jump_plus",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/shonen_jump_plus.js",
+      "homes": [
+        "https://shonenjumpplus.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/sunday_webry.js",
+    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/3349bdd9cb92554826c179e70216eb7f46660d4b/sunday_webry.js",
+    "sha256": "e0df66f216f923bc080f9784c096a1d996051a520e25a493609d8f90b8e547e5",
+    "metadata": {
+      "className": "SundayWebry",
+      "name": "サンデーうぇぶり",
+      "key": "sunday_webry",
+      "version": "1.0.0",
+      "minAppVersion": "1.0.0",
+      "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/sunday_webry.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/hentaifox.js",
+    "download_url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/hentaifox.js",
+    "sha256": "1521fc63cea10c184d9e9bbf395500698ad5232259b6f991e594a631b9c1c694",
+    "metadata": {
+      "className": "HentaiFoxSource",
+      "name": "HentaiFox 系列",
+      "key": "hentaifox",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/HGNBH/my-venera-sources@main/hentaifox.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/lofter.js",
+    "download_url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/lofter.js",
+    "sha256": "e9e50018c6574d58d71f969ad429e9ba7f0924e08737f2fd88f6f101171c8db6",
+    "metadata": {
+      "className": "LofterSource",
+      "name": "LOFTER 同人图文",
+      "key": "lofter",
+      "version": "1.0.1",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/HGNBH/my-venera-sources@main/lofter.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/mycomic.js",
+    "download_url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/mycomic.js",
+    "sha256": "ff5914a97cef0c3c413ab6831b42a7e454ea1b40ea6469ceb67683fac23e63b5",
+    "metadata": {
+      "className": "MyComic",
+      "name": "MYCOMIC",
+      "key": "mycomic",
+      "version": "1.2.1",
+      "minAppVersion": "1.4.6",
+      "url": "https://cdn.jsdelivr.net/gh/maplessovo/venera-configs@main/mycomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
+    "download_url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
+    "sha256": "722ee52a2d8d57ce945355f1bc0477475205ee717b4225b1fb118de3fb9ea0b9",
+    "metadata": {
+      "className": "Nhentai",
+      "name": "nhentai",
+      "key": "nhentai",
+      "version": "1.1.2",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/maplessovo/venera-configs@main/nhentai.js",
+      "homes": [
+        "https://nhentai.net"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/raw_comic/manga18fx.js",
+    "download_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/raw_comic/manga18fx.js",
+    "sha256": "2c6a2d86f30a4a9bf8687834618dccc7c52ac2e96befc15a7f0eea05b183c47e",
+    "metadata": {
+      "className": "Manga18fx",
+      "name": "Manga18FX",
+      "key": "manga18fx",
+      "version": "1.0.2",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/raw_comic/manga18fx.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/4khd.js",
+    "download_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/4khd.js",
+    "sha256": "a0fc9199723dba45be5c9adae42b6ccbaf66b2a096c085f4bec15469fcf4c3e0",
+    "metadata": {
+      "className": "FourKHDv2",
+      "name": "4KHD",
+      "key": "fourkhd",
+      "version": "2.0.7",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/4khd.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js",
+    "download_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js",
+    "sha256": "2cba3e6205a4e09059de879a6891a16f1b660f44bd7c54614ddd3966923493b3",
+    "metadata": {
+      "className": "BuonDua",
+      "name": "Buon Dua",
+      "key": "buondua",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/buondua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/cosplaytele.js",
+    "download_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/cosplaytele.js",
+    "sha256": "dd6e35d1a5b603cb21b615c2c0d97b92ff26515bbe52b2fdbe950a528f4a56e2",
+    "metadata": {
+      "className": "CosplayTele",
+      "name": "CosplayTele",
+      "key": "cosplaytele",
+      "version": "1.7.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplaytele.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/sy0sy0/V/018fc4c3553fc231b17ae1955c1b2a3686bd5fe4/boylove.js",
+    "download_url": "https://raw.githubusercontent.com/sy0sy0/V/018fc4c3553fc231b17ae1955c1b2a3686bd5fe4/boylove.js",
+    "sha256": "2c9ef1c1271c24c1fb0d0c355cff1824ac9a50fc3fa43a4e7998591798627624",
+    "metadata": {
+      "className": "BoyLove",
+      "name": "香香腐宅",
+      "key": "boylove",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/sy0sy0/V@main/boylove.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/copy_manga_multi_accounts.js",
+    "download_url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/copy_manga_multi_accounts.js",
+    "sha256": "1d8d8f855fed67ab34b6b349001731795abeae8c41ef008a2557fc8aadaf4859",
+    "metadata": {
+      "className": "CopyManga",
+      "name": "拷贝漫画M",
+      "key": "copy_manga_multi_accounts",
+      "version": "1.4.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/copy_manga_multi_accounts.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "laincat/vensrc",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/ehentai.js",
+    "download_url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/ehentai.js",
+    "sha256": "ef15f80d8090cb9ec1fcb18b502017a47694484e81d51c85e6b06ea162c58e4a",
+    "metadata": {
+      "className": "Ehentai",
+      "name": "ehentai",
+      "key": "ehentai",
+      "version": "1.2.0",
+      "minAppVersion": "1.5.3",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/ehentai.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/51manga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/51manga.js",
+    "sha256": "5a505f80319071bddf6f0de2b1bc2f32d9153bcb7c5d11679e7c1fe88ab3221e",
+    "metadata": {
+      "className": "Manga51",
+      "name": "51漫画",
+      "key": "manga51",
+      "version": "1.1.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/normal_comic/51manga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/bilimanga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/bilimanga.js",
+    "sha256": "e21b7984e309e0a1b730d737da914834ce15908b59c45c0d4d2be2627cecbbe2",
+    "metadata": {
+      "className": "BiliManga",
+      "name": "嗶哩漫畫",
+      "key": "bilimanga",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/normal_comic/bilimanga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/rumanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/rumanhua.js",
+    "sha256": "017847c6901f8e491c28e6cb7b3da2a3475e6512b88374ecd41b7922dcca38a7",
+    "metadata": {
+      "className": "RuManhua",
+      "name": "如漫画",
+      "key": "rumanhua",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/normal_comic/rumanhua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/zerobyw33.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/zerobyw33.js",
+    "sha256": "17b9a4ae12100e367b54c116d5ee9810a9520eacbf7ab46cf930fe6485dd2fe7",
+    "metadata": {
+      "className": "ZeroByW33",
+      "name": "zero搬运网",
+      "key": "zerobyw33",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/normal_comic/zerobyw33.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/raw_comic/manga18fx.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/raw_comic/manga18fx.js",
+    "sha256": "2c6a2d86f30a4a9bf8687834618dccc7c52ac2e96befc15a7f0eea05b183c47e",
+    "metadata": {
+      "className": "Manga18fx",
+      "name": "Manga18FX",
+      "key": "manga18fx",
+      "version": "1.0.2",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/raw_comic/manga18fx.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/raw_comic/mangaforfree.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/raw_comic/mangaforfree.js",
+    "sha256": "617657b4235f2ba5d0b100eef5d577dfb8611d06a965642990b3c32ee41f5621",
+    "metadata": {
+      "className": "MangaForFree",
+      "name": "MangaForFree",
+      "key": "mangaforfree",
+      "version": "0.7.4",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/raw_comic/mangaforfree.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/4khd.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/4khd.js",
+    "sha256": "a0fc9199723dba45be5c9adae42b6ccbaf66b2a096c085f4bec15469fcf4c3e0",
+    "metadata": {
+      "className": "FourKHDv2",
+      "name": "4KHD",
+      "key": "fourkhd",
+      "version": "2.0.7",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/4khd.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/buondua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/buondua.js",
+    "sha256": "2cba3e6205a4e09059de879a6891a16f1b660f44bd7c54614ddd3966923493b3",
+    "metadata": {
+      "className": "BuonDua",
+      "name": "Buon Dua",
+      "key": "buondua",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/buondua.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosblay.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosblay.js",
+    "sha256": "b90e424a9b85056d234b340dc1ac02bfe11b3abf07ace4e5424c2d1d522be50e",
+    "metadata": {
+      "className": "CosBlay",
+      "name": "CosBlay",
+      "key": "cosblay",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosblay.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplayrule34.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplayrule34.js",
+    "sha256": "265964f453dae39739036af803a7930b1a0530d9b764f465adaa3d28c2e02352",
+    "metadata": {
+      "className": "CosplayRule34",
+      "name": "CosplayRule34",
+      "key": "cosplayrule34",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplayrule34.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplaytele.js",
+    "download_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/cosplaytele.js",
+    "sha256": "dd6e35d1a5b603cb21b615c2c0d97b92ff26515bbe52b2fdbe950a528f4a56e2",
+    "metadata": {
+      "className": "CosplayTele",
+      "name": "CosplayTele",
+      "key": "cosplaytele",
+      "version": "1.7.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplaytele.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/everiaclub.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/everiaclub.js",
+    "sha256": "c93c0d36386bcc781d7edadb27a88c81f4d18c0c1c806ee778206a45cbdd31b4",
+    "metadata": {
+      "className": "EveriaClub",
+      "name": "Everia Club",
+      "key": "everiaclub",
+      "version": "1.1.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/everiaclub.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/foamgirl.js",
+    "download_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/foamgirl.js",
+    "sha256": "e69074a5204c2f03532f37b85a2f3056bc6a17fe3d616a1a9cfacd51539fadf1",
+    "metadata": {
+      "className": "FoamGirl",
+      "name": "FoamGirl",
+      "key": "foamgirl",
+      "version": "1.2.2",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/foamgirl.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/galleryepic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/galleryepic.js",
+    "sha256": "400f5ca7fd46d18c3832858de35a58081624447f9e249b0c5e2f8f36bacda6ba",
+    "metadata": {
+      "className": "GalleryEpic",
+      "name": "GalleryEpic",
+      "key": "galleryepic",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/galleryepic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/guixiu.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/guixiu.js",
+    "sha256": "cbd3a432215b9ebc8ed290a98825ebeee8bb3588c3368191fe114d96a80c3e01",
+    "metadata": {
+      "className": "GuiXiu",
+      "name": "闺秀网",
+      "key": "guixiu_pic",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/guixiu.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/hentaiclub.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/hentaiclub.js",
+    "sha256": "20acc17ba134a94094f9a57ca1c524d9e54ffbe6301bbd880d48f8b1fbe20ef8",
+    "metadata": {
+      "className": "HentaiClub",
+      "name": "绅士会所",
+      "key": "hentaiclub",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/hentaiclub.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/jjcos.js",
+    "download_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/jjcos.js",
+    "sha256": "27a34128c375cac6d2e8e232ae983dd6de705b5c05f4a2796bb4bea95bacff6d",
+    "metadata": {
+      "className": "JJCos",
+      "name": "JJCOS",
+      "key": "jjcos",
+      "version": "1.3.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/jjcos.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/kiutaku.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/kiutaku.js",
+    "sha256": "f48424abde971435ccf26f6d908efb6dbbab0c5d8709cf00c80dddb71ab283ba",
+    "metadata": {
+      "className": "Kiutaku",
+      "name": "Kiutaku",
+      "key": "kiutaku",
+      "version": "1.1.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/kiutaku.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/mitaku.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/mitaku.js",
+    "sha256": "775844ab98af77aebdb86b9a5fd25b54cad08d5bc70c053455ddfcfe07dd941b",
+    "metadata": {
+      "className": "Mitaku",
+      "name": "Mitaku",
+      "key": "mitaku",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/mitaku.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/ososedki.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/ososedki.js",
+    "sha256": "9abac2acac992d64cab3f84f91e4a3f150e11e9711341597b6c5b99eafdd6954",
+    "metadata": {
+      "className": "Ososedki",
+      "name": "Ososedki",
+      "key": "ososedki",
+      "version": "1.1.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/ososedki.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/pic12345.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/pic12345.js",
+    "sha256": "bd1902405a618cd93132674566f9c8885fbf1b2fcaa9101177107e6449ea5165",
+    "metadata": {
+      "className": "Pic12345",
+      "name": "美女图库",
+      "key": "pic12345",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/pic12345.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/twoimg.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/twoimg.js",
+    "sha256": "7077e87e4a3af7b72a19f9ea7055bfdfa0770f96d6c1fa4e3de544bb1d98c1b7",
+    "metadata": {
+      "className": "TwoImg",
+      "name": "TWOIMG 美女",
+      "key": "twoimg_people",
+      "version": "1.1.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/twoimg.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/v2ph.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/v2ph.js",
+    "sha256": "e78bf6e69d4afcaa4b72085276a1c2ab94473f69ba11e52e5bd1455173d28e5d",
+    "metadata": {
+      "className": "V2PH",
+      "name": "V2PH",
+      "key": "v2ph",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/v2ph.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/xiutaku.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/xiutaku.js",
+    "sha256": "c4f8273a0aea7bc7d7585cc3b3cbc5d99e0cc3f8775a939dd2cf6b042815c612",
+    "metadata": {
+      "className": "Xiutaku",
+      "name": "Xiutaku",
+      "key": "xiutaku",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/real_person_photo_book/xiutaku.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/translated/nnhanman.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/translated/nnhanman.js",
+    "sha256": "41b72c230bf6336f67cd99002beca4032be3023cb43ab982288cad29574554a1",
+    "metadata": {
+      "className": "Nnhanman",
+      "name": "鸟鸟韩漫",
+      "key": "nnhanman",
+      "version": "1.1.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/translated/nnhanman.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/baozi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/baozi.js",
+    "sha256": "6ccb52e7734e54c6dfcfcb9729adb46409f1e5c9d83bbda54313b066013e4255",
+    "metadata": {
+      "className": "Baozi",
+      "name": "包子漫画",
+      "key": "baozi",
+      "version": "1.1.6",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/baozi.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/ccc.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/ccc.js",
+    "sha256": "d7db634cd6a66782fb69787d8f0209a39f47e814a1abba7c9ebdb5e4fca3fde9",
+    "metadata": {
+      "className": "CCC",
+      "name": "CCC追漫台",
+      "key": "ccc",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/ccc.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/comic_walker.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/comic_walker.js",
+    "sha256": "d039289f0aacda36990f090f93779bf54116e4d0e20c626c7ac29c73ec1e3513",
+    "metadata": {
+      "className": "ComicWalker",
+      "name": "カドコミ",
+      "key": "comic_walker",
+      "version": "1.0.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/comic_walker.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/comick.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/comick.js",
+    "sha256": "8e775b2381419d6cc8f912abb11158ee8ab5fb216b68441c6ea18e7bab135562",
+    "metadata": {
+      "className": "Comick",
+      "name": "comick",
+      "key": "comick",
+      "version": "1.2.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/comick.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/copy_manga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/copy_manga.js",
+    "sha256": "5012ce0782dc0410a1dbef7be84e17652875b3b82bdd46c0099097f076364ac5",
+    "metadata": {
+      "className": "CopyManga",
+      "name": "拷贝漫画",
+      "key": "copy_manga",
+      "version": "1.4.3",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/copy_manga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/copy_manga_multi_accounts.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/copy_manga_multi_accounts.js",
+    "sha256": "1d8d8f855fed67ab34b6b349001731795abeae8c41ef008a2557fc8aadaf4859",
+    "metadata": {
+      "className": "CopyManga",
+      "name": "拷贝漫画M",
+      "key": "copy_manga_multi_accounts",
+      "version": "1.4.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/copy_manga_multi_accounts.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/ehentai.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/ehentai.js",
+    "sha256": "ef15f80d8090cb9ec1fcb18b502017a47694484e81d51c85e6b06ea162c58e4a",
+    "metadata": {
+      "className": "Ehentai",
+      "name": "ehentai",
+      "key": "ehentai",
+      "version": "1.2.0",
+      "minAppVersion": "1.5.3",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/ehentai.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/goda.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/goda.js",
+    "sha256": "dc94b8d5074e342633b2f1c4ca74e9d7cfa3a6952890ab9a56f5c675a1a16fc5",
+    "metadata": {
+      "className": "Goda",
+      "name": "GoDa漫画",
+      "key": "goda",
+      "version": "1.2.1",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/goda.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/happy.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/happy.js",
+    "sha256": "656f038a7b134135bca51e1eaca1c3e1ba761d2daa8d89e26d085b1bd8950180",
+    "metadata": {
+      "className": "Happy",
+      "name": "嗨皮漫画",
+      "key": "happy",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/happy.js",
+      "homes": [
+        "https://m.happymh.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hcomic.js",
+    "download_url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/hcomic.js",
+    "sha256": "0490859b636ca796a8a16b044724fed556bcfcfcdefae02e6b1e81fd6d8393d2",
+    "metadata": {
+      "className": "HComic",
+      "name": "H-Comic",
+      "key": "hcomic",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/hcomic.js",
+      "homes": [
+        "https://h-comic.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hitomi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hitomi.js",
+    "sha256": "af174079e017718268c1e55b4c955228aab80e97813fe5da15798050840c5d92",
+    "metadata": {
+      "className": "Hitomi",
+      "name": "hitomi.la",
+      "key": "hitomi",
+      "version": "1.1.2",
+      "minAppVersion": "1.4.6",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/hitomi.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hot_manga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hot_manga.js",
+    "sha256": "d5f440d1a2e5d41e53189eb8d3e7ba19864c43b1d6592e20eb65ef326a410fd4",
+    "metadata": {
+      "className": "HotManga",
+      "name": "热辣漫画",
+      "key": "hot_manga",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/hot_manga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/ikmmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/ikmmh.js",
+    "sha256": "a5382a807db16123c5dec210552ab3abde1f842fb4ac2027813773d62c53dd7a",
+    "metadata": {
+      "className": "Ikm",
+      "name": "爱看漫",
+      "key": "ikmmh",
+      "version": "1.0.6",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/ikmmh.js",
+      "homes": [
+        "https://www.ikmmh.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jcomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jcomic.js",
+    "sha256": "afd7dc75ac1216eec39350ca7a7228d836183b9ec61751f3064dcc53a97422b1",
+    "metadata": {
+      "className": "JComic",
+      "name": "jcomic.net",
+      "key": "jcomic",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.6",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/jcomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jm.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jm.js",
+    "sha256": "a91bc8cc8b1a69eda20cdf2a04deea3fe0522baf2de84caa0c851211cb5f78ad",
+    "metadata": {
+      "className": "JM",
+      "name": "禁漫天堂",
+      "key": "jm",
+      "version": "1.4.0",
+      "minAppVersion": "1.5.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/jm.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
+    "sha256": "65173ae4eb4a57f33f867a67f9030078b49b7386b8a02ab5829e1966f4d47763",
+    "metadata": {
+      "className": "Kavita",
+      "name": "Kavita",
+      "key": "kavita",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/kavita.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/komga.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/komga.js",
+    "sha256": "2aa5b4e7d4b32bf282f86168b22af091d7436f4e3ad603defb7b6df738a36908",
+    "metadata": {
+      "className": "Komga",
+      "name": "Komga",
+      "key": "komga",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/komga.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/komiic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/komiic.js",
+    "sha256": "a467325b6be833afc676099e66563a9af849641ef9e548d1f2304cd2d883d1e8",
+    "metadata": {
+      "className": "Komiic",
+      "name": "Komiic",
+      "key": "Komiic",
+      "version": "1.0.3",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/komiic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/lanraragi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/lanraragi.js",
+    "sha256": "b2bc20d13979a40bb5973ac56c6fcdaccc096bd95adcafc8e2317c9eda44e130",
+    "metadata": {
+      "className": "Lanraragi",
+      "name": "Lanraragi",
+      "key": "lanraragi",
+      "version": "1.2.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/lanraragi.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/manga_dex.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/manga_dex.js",
+    "sha256": "c8beb84262da8fa3922ff0392fc2f79f03ee36ae08933d10571172ef6c8ce21d",
+    "metadata": {
+      "className": "MangaDex",
+      "name": "MangaDex",
+      "key": "manga_dex",
+      "version": "1.2.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manga_dex.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/manhuagui.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/manhuagui.js",
+    "sha256": "a5bf6c633e0ce728361dded097424b829134d618128f72b571e42525e8950128",
+    "metadata": {
+      "className": "ManHuaGui",
+      "name": "漫画柜",
+      "key": "ManHuaGui",
+      "version": "1.2.1",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manhuagui.js",
+      "homes": [
+        "https://www.manhuagui.com"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/manhuaren.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/manhuaren.js",
+    "sha256": "6ec9b7ca3f843698625fed1291b25708638a506be486f6f113af71dcd71b3bf8",
+    "metadata": {
+      "className": "ManHuaRen",
+      "name": "漫画人",
+      "key": "manhuaren",
+      "version": "1.0.0",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manhuaren.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/manwaba.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/manwaba.js",
+    "sha256": "6d85a9a18d2f44fb8b71ef598e6a74fb9de4b0ddd0260b3a6cb57fc05753f481",
+    "metadata": {
+      "className": "ManWaBa",
+      "name": "漫蛙吧",
+      "key": "manwaba",
+      "version": "1.0.3",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/manwaba.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mh1234.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mh1234.js",
+    "sha256": "17d910952f7de6d47b10cca2302193e84b7ae1873219f91dfa927d0cc4e8897e",
+    "metadata": {
+      "className": "MH1234",
+      "name": "漫画1234",
+      "key": "mh1234",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/mh1234.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mh18.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mh18.js",
+    "sha256": "88ba802dbc33988702b9cc3b9e8d2b669acc46d3f76d2040fd91832504a637ee",
+    "metadata": {
+      "className": "MH18",
+      "name": "18漫画",
+      "key": "mh18",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/mh18.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mxs.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mxs.js",
+    "sha256": "da2c222eda825b77eb3b67ac09ec33b70bc2512cd5fc867fbe9b958df55037f8",
+    "metadata": {
+      "className": "MXS",
+      "name": "漫小肆",
+      "key": "mxs",
+      "version": "1.0.0",
+      "minAppVersion": "1.5.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/mxs.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mycomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mycomic.js",
+    "sha256": "85432d15a15e71a03192a27e73ee61b09cd68878561c9f5543ecb5dcb2933c67",
+    "metadata": {
+      "className": "MyComic",
+      "name": "MYCOMIC",
+      "key": "mycomic",
+      "version": "1.1.0",
+      "minAppVersion": "1.4.6",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/mycomic.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/nhentai.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/nhentai.js",
+    "sha256": "0f68757f89d493926cbf4c039c256d34365d0639aaa6996acbcde7c162257982",
+    "metadata": {
+      "className": "Nhentai",
+      "name": "nhentai",
+      "key": "nhentai",
+      "version": "1.1.0",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/nhentai.js",
+      "homes": [
+        "https://nhentai.net"
+      ]
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
+    "sha256": "a404719b7f3f338911dd0a8a77a73fc50c6aa22048cf6458413f7b5a5a9d152b",
+    "metadata": {
+      "className": "Picacg",
+      "name": "Picacg",
+      "key": "picacg",
+      "version": "1.0.6",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/picacg.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/shonen_jump_plus.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/shonen_jump_plus.js",
+    "sha256": "a8a18249a4f30d907b82eec276d9bda0631c975118ae75dfcb252a6a9cdbe264",
+    "metadata": {
+      "className": "ShonenJumpPlus",
+      "name": "少年ジャンプ＋",
+      "key": "shonen_jump_plus",
+      "version": "1.1.1",
+      "minAppVersion": "1.2.1",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/shonen_jump_plus.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/wnacg.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/wnacg.js",
+    "sha256": "545a6d818d012c1e5799d6aaf7ecd09798969acb840166ee7c56de6d02201df0",
+    "metadata": {
+      "className": "Wnacg",
+      "name": "紳士漫畫",
+      "key": "wnacg",
+      "version": "1.0.6",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/wnacg.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/ykmh.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/ykmh.js",
+    "sha256": "c03ea3696420c3e71b0a638c9d8a3a3666d20ce0d0095e6b13970a27186fea4b",
+    "metadata": {
+      "className": "YKMHSource",
+      "name": "优酷漫画",
+      "key": "ykmh",
+      "version": "1.0.0",
+      "minAppVersion": "1.4.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/ykmh.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "venera-app/venera-configs",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/zaimanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/zaimanhua.js",
+    "sha256": "96b89df7bcdaa2f3c1a02d15ce19575c5fdffceb768083dff552c8afc5969f1b",
+    "metadata": {
+      "className": "Zaimanhua",
+      "name": "再漫画",
+      "key": "zaimanhua",
+      "version": "1.0.2",
+      "minAppVersion": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/venera-app/venera-configs@main/zaimanhua.js",
+      "homes": []
+    },
+    "redistributable": false
+  }
+]

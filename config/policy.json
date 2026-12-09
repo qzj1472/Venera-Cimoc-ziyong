@@ -1,0 +1,51 @@
+{
+  "repository": "qzj1472/Venera-Cimoc-ziyong",
+  "branch": "main",
+  "preferred_repositories": [
+    "handahao666-boop/venera_comic_source",
+    "diandianmi77/cimoc-sources",
+    "laincat/vensrc",
+    "venera-app/venera-configs",
+    "meaninglesslyy/venera-config",
+    "Junkrat9527/venera-sources"
+  ],
+  "apache_files": [
+    "xkcd.js", "bh3.js", "manhuashe.js", "zazhimi.js", "terrahistoricus.js",
+    "manhuawu.js", "sixmh.js", "mh1234.js", "mh160.js", "globalcomix.js",
+    "namicomi.js", "toomics.js", "kuaikanmanhua.js", "relamanhua.js",
+    "comicfury.js", "comicabc.js", "favcomic.js", "jisumanhua.js", "mikagogo.js", "manben.js"
+  ],
+  "aliases": {
+    "manhuagui": "ManHuaGui",
+    "baozimh": "baozi",
+    "baozi_fixed": "baozi",
+    "copy_web_routes": "copy_manga",
+    "gfmh": "GfmhApp",
+    "dongman": "dongmanmanhua",
+    "dongmanla": "dongman_la",
+    "ikmmh": "ikmmh_v2",
+    "banana": "manhuauo_banana_v2",
+    "mhkan": "mh1234",
+    "mojoin": "mojoin_v2",
+    "nnhm": "nnhanman",
+    "qq_comic_official": "qq_comic_official_v1",
+    "tencent_comics": "qq_comic_official_v1",
+    "tencent": "qq_comic_official_v1",
+    "rumanhua_fixed_v15": "rumanhua",
+    "s311_com": "manhuashe",
+    "one_kkk": "jisumanhua",
+    "hot_manga": "relamanhua",
+    "zerobyw": "zerobyw33"
+  },
+  "cimoc": {
+    "baseline": "cimoc-miuscapp",
+    "fallback_order": ["cimoc-top", "cimoc-gitcode", "cimoc-github"],
+    "feeds": {
+      "cimoc-miuscapp": "https://miuscapp.com/cimoc/sourceBaseUrl.json",
+      "cimoc-top": "https://www.cimoc.top/cimoc/sourc/master/raw/sourceBaseUrl.json",
+      "cimoc-gitcode": "https://raw.gitcode.com/Haleydutest/cupdate/raw/main/sourceBaseUrl.json",
+      "cimoc-github": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json"
+    },
+    "automatic_site_replacements": false
+  }
+}

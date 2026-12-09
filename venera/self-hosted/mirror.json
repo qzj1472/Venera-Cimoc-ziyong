@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Kavita",
+    "key": "kavita",
+    "version": "1.0.0",
+    "fileName": "kavita.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
+    "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "Komga",
+    "key": "komga",
+    "version": "1.0.0",
+    "fileName": "komga.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/komga.js",
+    "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "Lanraragi",
+    "key": "lanraragi",
+    "version": "1.2.0",
+    "fileName": "lanraragi.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/lanraragi.js",
+    "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.0"
+  }
+]

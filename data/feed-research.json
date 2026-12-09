@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "venera-app/venera-configs",
+    "ecosystem": "Venera",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/index.json",
+    "status": "list-saved",
+    "entries": 33,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/index.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/index.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 4741,
+        "received_sha256": "04f85e10db259bffe4384adaad05f17e576546667df31152e65ae915d4ea33ab",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "handahao666-boop/venera_comic_source",
+    "ecosystem": "Venera",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/index.json",
+    "status": "list-saved",
+    "entries": 64,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/index.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/index.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 10357,
+        "received_sha256": "a9c51e299441b68f4b68c8b8663415b98cffe045a202a4ecad05be827a9c389d",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "meaninglesslyy/venera-config",
+    "ecosystem": "Venera",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/index.json",
+    "status": "list-saved",
+    "entries": 29,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/index.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/index.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 6274,
+        "received_sha256": "ab7ff750bf14176bd64dcdca9db38766cc89c0339038034071fb701c1763bbdf",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Junkrat9527/venera-sources",
+    "ecosystem": "Venera",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/index.json",
+    "status": "list-saved",
+    "entries": 121,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/index.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/index.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 23294,
+        "received_sha256": "e7705ec58a9b15258be9e0cd97c512ad9dbd9f463826602632cac5050d5fbe19",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "diandianmi77/cimoc-sources",
+    "ecosystem": "Venera",
+    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/index.json",
+    "status": "list-saved",
+    "entries": 4,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/index.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/index.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 807,
+        "received_sha256": "f9126ffd6c86970c81bc1856f8ae7989f40effbc3c78b8d66defe0b30531ecf9",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "laincat/vensrc",
+    "ecosystem": "Venera",
+    "url": "https://github.com/laincat/vensrc/releases/latest/download/index.json",
+    "status": "list-saved",
+    "entries": 24,
+    "attempts": [
+      {
+        "url": "https://github.com/laincat/vensrc/releases/latest/download/index.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:44:16+08:00",
+        "http_status": 200,
+        "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1430815004/0fa8c879-2ec7-4ee6-9eeb-68d6749aab21?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-08T19%3A38%3A30Z&rscd=attachment%3B+filename%3Dindex.json&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-08T18%3A37%3A43Z&ske=2026-12-08T19%3A38%3A30Z&sks=b&skv=2018-11-09&sig=P74pOD5p%2BKKhq6dRPkTEkoPIN7cpr3%2FBptG%2FQR9dTD0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5Njc1NTc1NiwibmJmIjoxNzk2NzU1NDU2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qLyKY-7WuTBnXvri0folYW2W-oQy-g_AQwnSN16sitc&response-content-disposition=attachment%3B%20filename%3Dindex.json&response-content-type=application%2Foctet-stream",
+        "content_type": "application/octet-stream",
+        "bytes_received": 8630,
+        "received_sha256": "b57dafeaedafc1b45eadcdcc02161caab485edd2c865c81e71ee1c660eb2b152",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Aidoku-Community/sources",
+    "ecosystem": "Aidoku",
+    "url": "https://aidoku-community.github.io/sources/index.min.json",
+    "status": "list-saved",
+    "entries": 203,
+    "attempts": [
+      {
+        "url": "https://aidoku-community.github.io/sources/index.min.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://aidoku-community.github.io/sources/index.min.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 49671,
+        "received_sha256": "b5fc5e2488ce82ec0c63eab6c4263507ab6c247b610af86cdee18c93d2c62244",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "0BlueYan0/aidoku-new-zh-sources",
+    "ecosystem": "Aidoku",
+    "url": "https://0blueyan0.github.io/aidoku-new-zh-sources/index.min.json",
+    "status": "list-saved",
+    "entries": 23,
+    "attempts": [
+      {
+        "url": "https://0blueyan0.github.io/aidoku-new-zh-sources/index.min.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://0blueyan0.github.io/aidoku-new-zh-sources/index.min.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 5318,
+        "received_sha256": "a6e43dfbab939df7644e638bc0e23dee46e5c87cca82174bc0bf4a66280c488e",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "keiyoushi/extensions-source",
+    "ecosystem": "Mihon",
+    "url": "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb",
+    "status": "list-saved",
+    "entries": 1726,
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:58:13+08:00",
+        "http_status": 0,
+        "final_url": "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb",
+        "content_type": "",
+        "bytes_received": 0,
+        "received_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "network-error",
+        "error": "curl: (35) Recv failure: Connection was reset\r\n"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb",
+        "route": "system-proxy",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.pb",
+        "content_type": "application/octet-stream",
+        "bytes_received": 127533,
+        "received_sha256": "8cfa5ff1d72b57f81805435627103bc27018e31d8229b5e3fc20fcf59029d423",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "cimoc-miuscapp",
+    "ecosystem": "Cimoc-config",
+    "url": "https://miuscapp.com/cimoc/sourceBaseUrl.json",
+    "status": "list-saved",
+    "entries": 155,
+    "attempts": [
+      {
+        "url": "https://miuscapp.com/cimoc/sourceBaseUrl.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://miuscapp.com/cimoc/sourceBaseUrl.json",
+        "content_type": "application/json",
+        "bytes_received": 31299,
+        "received_sha256": "fe90effc1c0beba2f8c2ece1550464cc330b021d0cb17875a02bfd82b6c0befd",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "cimoc-top",
+    "ecosystem": "Cimoc-config",
+    "url": "https://www.cimoc.top/cimoc/sourc/master/raw/sourceBaseUrl.json",
+    "status": "list-saved",
+    "entries": 155,
+    "attempts": [
+      {
+        "url": "https://www.cimoc.top/cimoc/sourc/master/raw/sourceBaseUrl.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://www.cimoc.top/cimoc/sourc/master/raw/sourceBaseUrl.json",
+        "content_type": "application/json",
+        "bytes_received": 31297,
+        "received_sha256": "10528e356cfab1ed35abe2298d17617219cd50f3c69c34e1d54671c76be99e5a",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "cimoc-gitcode",
+    "ecosystem": "Cimoc-config",
+    "url": "https://raw.gitcode.com/Haleydutest/cupdate/raw/main/sourceBaseUrl.json",
+    "status": "list-saved",
+    "entries": 155,
+    "attempts": [
+      {
+        "url": "https://raw.gitcode.com/Haleydutest/cupdate/raw/main/sourceBaseUrl.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://raw.gitcode.com/Haleydutest/cupdate/raw/main/sourceBaseUrl.json",
+        "content_type": "text/plain;charset=UTF-8",
+        "bytes_received": 31300,
+        "received_sha256": "50761c957f7e4de9427b325f6c26bba6ed5eece47ed581748f4638836ae89417",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "cimoc-gitcode-old",
+    "ecosystem": "Cimoc-config",
+    "url": "https://gitcode.net/Haleydutest/cupdate/-/raw/master/sourceBaseUrl.json",
+    "status": "list-unavailable",
+    "entries": null,
+    "attempts": [
+      {
+        "url": "https://gitcode.net/Haleydutest/cupdate/-/raw/master/sourceBaseUrl.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://passport.csdn.net/login?code=applets",
+        "content_type": "text/html; charset=utf-8",
+        "bytes_received": 1639,
+        "received_sha256": "02abd8ee7cefa5c298ce72f858905d7978eb6317b4baa0fbbb1f6dbe02ccd6fe",
+        "status": "needs-login",
+        "error": ""
+      },
+      {
+        "url": "https://gitcode.net/Haleydutest/cupdate/-/raw/master/sourceBaseUrl.json",
+        "route": "system-proxy",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://passport.csdn.net/login?code=applets",
+        "content_type": "text/html; charset=utf-8",
+        "bytes_received": 1639,
+        "received_sha256": "02abd8ee7cefa5c298ce72f858905d7978eb6317b4baa0fbbb1f6dbe02ccd6fe",
+        "status": "needs-login",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "cimoc-github",
+    "ecosystem": "Cimoc-config",
+    "url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
+    "status": "list-saved",
+    "entries": 155,
+    "attempts": [
+      {
+        "url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:58:13+08:00",
+        "http_status": 0,
+        "final_url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
+        "content_type": "",
+        "bytes_received": 0,
+        "received_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "status": "network-error",
+        "error": "curl: (35) Recv failure: Connection was reset\r\n"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
+        "route": "system-proxy",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
+        "content_type": "text/plain; charset=utf-8",
+        "bytes_received": 31292,
+        "received_sha256": "d2226079d63df82c45d0dccaad0c4970deef1e8b8a330b4118ab6c1ecacbe21f",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/afroditscans.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/afroditscans.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/afroditscans.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/afroditscans.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 260,
+        "received_sha256": "3f344d1f0580840c2411a11a5f09062aa9ab0776f2f6beb2488b41dfb01df8dc",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/animebootstrap.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/animebootstrap.json",
+    "status": "list-saved",
+    "entries": 4,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/animebootstrap.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/animebootstrap.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 1753,
+        "received_sha256": "0dbe370f5ed31072e3ebcae373346e9fd498744dad452a8299f9e8179fe9c75b",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/asurascans.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/asurascans.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/asurascans.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/asurascans.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 2100,
+        "received_sha256": "6f358abcf04de474402333784aad8abc22c8119c0cda99c99fddb833ecd24e0e",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/atsumoe.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/atsumoe.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/atsumoe.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/atsumoe.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 190,
+        "received_sha256": "7660c96342b33b532ae9e80b031ec10a5ff12a29c8857dd18fdc97e7caf3d6b5",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/baozimh.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/baozimh.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/baozimh.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:04+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/baozimh.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 334,
+        "received_sha256": "839fc47022ade6fdd5906a3e3fbb7dbc279dd5c5b2a10019d560f4f83f10b789",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/batoto.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/batoto.json",
+    "status": "list-saved",
+    "entries": 2,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/batoto.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/batoto.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 1098,
+        "received_sha256": "e7d19393ac8164d743ead5ead20da01374e541777baa37e3c930dbcf7c7564e4",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/cupfox.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/cupfox.json",
+    "status": "list-saved",
+    "entries": 6,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/cupfox.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/cupfox.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 1933,
+        "received_sha256": "1d321a5793aeaa12e6e81d260fdd022500f9398a17cfa51b81d9e0f080daeef6",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/demonicscans.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/demonicscans.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/demonicscans.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/demonicscans.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 212,
+        "received_sha256": "9602ffc635a60462197413ee50bcef3d3e658ad0d6656379d3a524f513d4ba37",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/ehentai.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/ehentai.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/ehentai.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/ehentai.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 645,
+        "received_sha256": "fe08271a1616e546373b74b7a31dc3b93a733de2aded2678e5ae8de4f2c745c3",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/eightmuses.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/eightmuses.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/eightmuses.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 421,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/eightmuses.json",
+        "content_type": "text/plain; charset=utf-8",
+        "bytes_received": 291,
+        "received_sha256": "e46c697d2ad9ba1c6198ac1b1f8ebe46e79f31f63061197268475c07a121b7da",
+        "status": "http-error",
+        "error": ""
+      },
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/eightmuses.json",
+        "route": "system-proxy",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/eightmuses.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 851,
+        "received_sha256": "a232306c55c0e924f8822b063fb21c71996f105c39edef3c9f86f2c2b387bd0f",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/fmreader.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/fmreader.json",
+    "status": "list-saved",
+    "entries": 4,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/fmreader.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/fmreader.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 2741,
+        "received_sha256": "216d854a13389e3d050fd17668ec349c11cb6976f61be73c1d24805f1bee30eb",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/foolslide.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/foolslide.json",
+    "status": "list-saved",
+    "entries": 9,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/foolslide.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/foolslide.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 3850,
+        "received_sha256": "797aa7dd868ff0cdb606ba4792222150ba39d6811000ae9fc2be7326f49ec9fd",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/fuzzydoodle.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/fuzzydoodle.json",
+    "status": "list-saved",
+    "entries": 3,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/fuzzydoodle.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/fuzzydoodle.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 2301,
+        "received_sha256": "dac7d9be1528b4b7dd2c4a27723ae7b8de2df5768554e794133a831810f9b429",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/galleryadults.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/galleryadults.json",
+    "status": "list-saved",
+    "entries": 13,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/galleryadults.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/galleryadults.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 9698,
+        "received_sha256": "dbd216e75f5154b47691c7025b083efc174728f94ab6c8c37262714bd55161b4",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/gattsu.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/gattsu.json",
+    "status": "list-saved",
+    "entries": 4,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/gattsu.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/gattsu.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 2008,
+        "received_sha256": "c1155d38a3c3cb5118639deb640a8cb11aea11ccdc3fe222bf74560304dba039",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/guya.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/guya.json",
+    "status": "list-saved",
+    "entries": 4,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/guya.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/guya.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 944,
+        "received_sha256": "c374ee25cb8a306ab522ed25ce5a44276f667263bfaf36f5366b05f80c99f48d",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/heancms.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/heancms.json",
+    "status": "list-saved",
+    "entries": 7,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/heancms.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/heancms.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 5478,
+        "received_sha256": "7a8dc757256935d876a5fa8edaacbae808659c48aafa537aefde1c777be204cf",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/heancmsalt.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/heancmsalt.json",
+    "status": "list-saved",
+    "entries": 3,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/heancmsalt.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/heancmsalt.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 2025,
+        "received_sha256": "a908a5a55247f4eabf7a32b4208dcf77c12a8e58f4c1f411d815a7053530a8f9",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/hitomi.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/hitomi.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/hitomi.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/hitomi.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 690,
+        "received_sha256": "6a5e97701d1f9c942b5e7f3935f96cab7f01ad23a4ffd819aa040d9ea88d7e83",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/hotcomics.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/hotcomics.json",
+    "status": "list-saved",
+    "entries": 13,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/hotcomics.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:05+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/hotcomics.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 8288,
+        "received_sha256": "e11035b1be2ead868b1c5c21fa38aaa5f97173a53add257fa561e73e5445c633",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/iken.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/iken.json",
+    "status": "list-saved",
+    "entries": 7,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/iken.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/iken.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 5079,
+        "received_sha256": "dcb1460b20d0c125b65a0cf232c9e03be174c66bee8496ed59170712700fe55e",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/keyoapp.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/keyoapp.json",
+    "status": "list-saved",
+    "entries": 13,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/keyoapp.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/keyoapp.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 6132,
+        "received_sha256": "0f37859e4a35d7062e713e07e1ed17453bf9c313fb9c39c7669b2a17f3062996",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/liliana.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/liliana.json",
+    "status": "list-saved",
+    "entries": 6,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/liliana.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/liliana.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 1573,
+        "received_sha256": "3c9bfd9f9f2ad0befae4069140610ccc397020b704066acb4df7308247b773e0",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/madara.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/madara.json",
+    "status": "list-saved",
+    "entries": 552,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/madara.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/madara.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 276895,
+        "received_sha256": "33ab9e66d840621efe3f31dc0239f4133cad54e62c089e0388c0b7215581b24a",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/madtheme.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/madtheme.json",
+    "status": "list-saved",
+    "entries": 10,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/madtheme.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/madtheme.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 7874,
+        "received_sha256": "2e90ef0ecb54a5f8e5449ad93d257381200e8c5235c4ba3cc7b469d63cf662ff",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/manga18.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/manga18.json",
+    "status": "list-saved",
+    "entries": 6,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/manga18.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/manga18.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 3272,
+        "received_sha256": "b3057710fea43baa82df515615378043f934830d67ae751cecde98fea5d1515c",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangaball.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangaball.json",
+    "status": "list-saved",
+    "entries": 7,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangaball.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangaball.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 1917,
+        "received_sha256": "6eb6de0633920ae79a74da3b6a0c7bb95f7d3f995574ace18f1f4497829ed1c8",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangabox.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangabox.json",
+    "status": "list-saved",
+    "entries": 6,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangabox.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangabox.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 4593,
+        "received_sha256": "9a468aed5392a909e113dcddb302734b728c625b0eba9a9482e39ba402dd8ddb",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangabuddy.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangabuddy.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangabuddy.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangabuddy.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 298,
+        "received_sha256": "f394f9efe94b376e3148f56d51b620eaab5256d243d2f3b35ef829c46e9044ac",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangadex.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangadex.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangadex.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangadex.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 197,
+        "received_sha256": "7167a094369ad0043e3c6a14fa96eec79ec251b5fb4f3ff6e6d8d88a7369cb29",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangadventure.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangadventure.json",
+    "status": "list-saved",
+    "entries": 2,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangadventure.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangadventure.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 729,
+        "received_sha256": "d47542c696c2cffa3d34b13bf4a7b1f1b5f75ad3f20c175bb878efcff2c03a16",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangafire.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangafire.json",
+    "status": "list-saved",
+    "entries": 6,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangafire.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:06+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangafire.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 2410,
+        "received_sha256": "9ef9c40e668d1485dd4612f1b9f8b6a7ccedbf7f42adf1318108221152009a4e",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangago.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangago.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangago.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangago.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 194,
+        "received_sha256": "77477a2346b27976551246429ba0453fd462b7300e89bb939030560d6f00b0e8",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangakawaii.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangakawaii.json",
+    "status": "list-saved",
+    "entries": 2,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangakawaii.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangakawaii.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 697,
+        "received_sha256": "3eba16944287433a6ed013d79e0c00908c9a1c8e44e2aa0e297c4f210a9db245",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangapill.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangapill.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangapill.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangapill.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 200,
+        "received_sha256": "5211dea0ead35aa8a6eec6775020306aaf8f6422ab15c02addfcec9ca8a78f7b",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangaplus.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangaplus.json",
+    "status": "list-saved",
+    "entries": 9,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangaplus.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangaplus.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 3933,
+        "received_sha256": "8eb3e67d8d6b5e15cfa16540fa65ed8166390316111c0d401dbc724a407885a3",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangareader.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangareader.json",
+    "status": "list-saved",
+    "entries": 259,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangareader.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangareader.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 95660,
+        "received_sha256": "b471dd864c55555c00bf20a153c7f7b5f57ee4edbcc4cd1226c36660436cd59e",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mangataro.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangataro.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangataro.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mangataro.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 248,
+        "received_sha256": "15920ce4a02e653a55ce03576164bae9d4cbabe1cbced7e2e0cba7cdedc7a5f2",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/mmrcms.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mmrcms.json",
+    "status": "list-saved",
+    "entries": 16,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mmrcms.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/mmrcms.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 6353,
+        "received_sha256": "92257d275bc4c23b4eea6baec560b8501515a9e9b199f5fabfa73fdf1d178799",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/natsu.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/natsu.json",
+    "status": "list-saved",
+    "entries": 3,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/natsu.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/natsu.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 905,
+        "received_sha256": "bae9e5bee18c23f6bd782c1d0b961c4438dd59ff7c4c9443741d3c35a0f54f9f",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/onemanga.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/onemanga.json",
+    "status": "list-saved",
+    "entries": 24,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/onemanga.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/onemanga.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 11005,
+        "received_sha256": "e4d2e5f38f2164bb4cd0aa9db07dd647120f8d44f7e999e77694a67c69d0b762",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/pizzareader.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/pizzareader.json",
+    "status": "list-saved",
+    "entries": 8,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/pizzareader.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/pizzareader.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 1865,
+        "received_sha256": "0fcad911de9867a602227321b1e684d8dacb6f411a7004906d049af22e7079f5",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/scan.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/scan.json",
+    "status": "list-saved",
+    "entries": 7,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/scan.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/scan.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 3424,
+        "received_sha256": "81b5b5af10c701f2aee97ba287d74d777dafe499a2b086762b7cf8e0c1aa8bef",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/signedrest.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/signedrest.json",
+    "status": "list-saved",
+    "entries": 5,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/signedrest.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/signedrest.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 17155,
+        "received_sha256": "d44ed8019609ae3efebb0afb41f57271e045881d5d7305f0a0c3f7094816ffa4",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/sinmh.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/sinmh.json",
+    "status": "list-saved",
+    "entries": 2,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/sinmh.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/sinmh.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 488,
+        "received_sha256": "70c2b169a057fe70aac8354f56f4af2514c63b84547963e87aa6c5d4f4172d82",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/webtoons.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/webtoons.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/webtoons.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/webtoons.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 229,
+        "received_sha256": "fbc1ba1671050918f0af2e0ac2a1391328f3c057d9ed78f091bc1f76db0a78fc",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/weebcentral.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/weebcentral.json",
+    "status": "list-saved",
+    "entries": 1,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/weebcentral.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/weebcentral.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 209,
+        "received_sha256": "daf78bccf7bbd5d90be3794434801ab665e721ec036a0980071c01fb34b92d6e",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/wpcomics.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/wpcomics.json",
+    "status": "list-saved",
+    "entries": 17,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/wpcomics.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/wpcomics.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 10874,
+        "received_sha256": "d49914cc244f6490829b7158d3e3cdd781a973ff6e87fb494da7cd36901c2065",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/zeistmanga.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/zeistmanga.json",
+    "status": "list-saved",
+    "entries": 50,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/zeistmanga.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:07+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/zeistmanga.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 17705,
+        "received_sha256": "4063f882bdd40543f190eb2061458e2f33cc7549b306bcb4b58e35da79d7e116",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  },
+  {
+    "id": "Nyora-Manga/nyora-data-driven/zmanga.json",
+    "ecosystem": "Nyora",
+    "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/zmanga.json",
+    "status": "list-saved",
+    "entries": 4,
+    "attempts": [
+      {
+        "url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/zmanga.json",
+        "route": "direct",
+        "checked_at": "2026-12-09T02:33:08+08:00",
+        "http_status": 200,
+        "final_url": "https://cdn.jsdmirror.com/gh/Nyora-Manga/nyora-data-driven@main/repo/zmanga.json",
+        "content_type": "application/json; charset=utf-8",
+        "bytes_received": 1041,
+        "received_sha256": "55eac4fb7d00bc86e007728c8ae1072092cfff5f17b71c161f06ac0e09d6ebf0",
+        "status": "http-reachable",
+        "error": ""
+      }
+    ]
+  }
+]

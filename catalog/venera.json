@@ -1,0 +1,4886 @@
+[
+  {
+    "site_key": "GfmhApp",
+    "key": "GfmhApp",
+    "name": "古风漫画",
+    "home_url": "https://gfmh.app/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "network-error",
+    "homepage_check": {
+      "url": "https://gfmh.app/",
+      "checked_at": "2026-12-09T05:07:13.303266+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://gfmh.app/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/gfmh.js",
+    "upstream_sha256": "a49d1e4b58fdea401dc908368e429ddef26e1de54ca7c92593bf011155ce8362",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/gfmh.js",
+    "published_sha256": "a49d1e4b58fdea401dc908368e429ddef26e1de54ca7c92593bf011155ce8362",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "Komiic",
+    "key": "Komiic",
+    "name": "Komiic",
+    "home_url": "https://komiic.com/",
+    "languages": [
+      "zh-Hant"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "international",
+      "unknown-rating",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://komiic.com/",
+      "checked_at": "2026-12-09T05:07:18.575336+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://komiic.com/",
+      "error": "",
+      "title": "Komiic",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/komiic_dual.js",
+    "upstream_sha256": "ad74a243c07ebc549254e75162fceb81097e6755054e1902ca81e0327370bd68",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/komiic_dual.js",
+    "published_sha256": "ad74a243c07ebc549254e75162fceb81097e6755054e1902ca81e0327370bd68",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "Komiic繁体中文站"
+  },
+  {
+    "site_key": "ManHuaGui",
+    "key": "ManHuaGui",
+    "name": "漫画柜",
+    "home_url": "https://www.manhuagui.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://www.manhuagui.com/",
+      "checked_at": "2026-12-09T05:07:53.779180+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.manhuagui.com/",
+      "error": "",
+      "title": "在线看漫画_飒漫乐画_妃夕妍雪 - 看漫画",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuagui.js",
+    "upstream_sha256": "a5bf6c633e0ce728361dded097424b829134d618128f72b571e42525e8950128",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuagui.js",
+    "published_sha256": "a5bf6c633e0ce728361dded097424b829134d618128f72b571e42525e8950128",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "aiman",
+    "key": "aiman",
+    "name": "爱漫岛",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/amdcomic.js",
+    "upstream_sha256": "18c0c8b324346da24ba58992d1493facb91d50fae789d320d07968b2fa452f83",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/amdcomic.js",
+    "published_sha256": "18c0c8b324346da24ba58992d1493facb91d50fae789d320d07968b2fa452f83",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "aman8",
+    "key": "aman8",
+    "name": "A漫",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/aman.js",
+    "upstream_sha256": "2b16b80ed5cfa66f56009ad32a98e6a4fa75cfb95f78d10cc6c5ecba38f711f3",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/aman.js",
+    "published_sha256": "2b16b80ed5cfa66f56009ad32a98e6a4fa75cfb95f78d10cc6c5ecba38f711f3",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "asura_scans",
+    "key": "asura_scans",
+    "name": "Asura Scans",
+    "home_url": "",
+    "languages": [
+      "en"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/Micqiyue/venera-sources/cee408d01603fd2466eefd66bbd2084218862965/asura_scans.js",
+    "upstream_sha256": "a852624ec250b589183b680cb48d306323c64d961c40f239ea0cf0a4bacce043",
+    "published_url": "https://raw.githubusercontent.com/Micqiyue/venera-sources/cee408d01603fd2466eefd66bbd2084218862965/asura_scans.js",
+    "published_sha256": "a852624ec250b589183b680cb48d306323c64d961c40f239ea0cf0a4bacce043",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游英文Asura Scans配置"
+  },
+  {
+    "site_key": "baihehui",
+    "key": "baihehui",
+    "name": "百合会",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baihehui.js",
+    "upstream_sha256": "ba1520f9cad1d0d960d8c0d5520c5db02d874e809e1e59c7fe41f43c474c7ccf",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baihehui.js",
+    "published_sha256": "ba1520f9cad1d0d960d8c0d5520c5db02d874e809e1e59c7fe41f43c474c7ccf",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "baozi",
+    "key": "baozi",
+    "name": "包子漫画",
+    "home_url": "https://cn.webmota.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://cn.webmota.com/",
+      "checked_at": "2026-12-09T05:07:08.035806+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://cn.webmota.com/",
+      "route": "direct",
+      "title": "包子漫画 - 免费高清连载漫画在线阅读（国漫/韩漫/日漫）",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baozi.js",
+    "upstream_sha256": "d1907a2788fe9f6c3f91282c458ea3564dd0cdd7be04f6abe543b1ef98108825",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baozi.js",
+    "published_sha256": "d1907a2788fe9f6c3f91282c458ea3564dd0cdd7be04f6abe543b1ef98108825",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游包子镜像列表及脚本声明"
+  },
+  {
+    "site_key": "bh3",
+    "key": "bh3",
+    "name": "《崩坏3》IP站",
+    "home_url": "https://comic.bh3.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "china",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://comic.bh3.com/",
+      "checked_at": "2026-12-09T05:07:10.707059+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comic.bh3.com/",
+      "route": "direct",
+      "title": "《崩坏3》IP站",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bh3.js",
+    "upstream_sha256": "5c36eae4b3db1b6d0de22869ba22305ae7fd8580821d985330f3368a3f6c1b6b",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/bh3.js",
+    "published_sha256": "2a81d398160751c182b0f3a772fe0bba23ef6fe5de9e9eaac1a16cf5c5b7a670",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "崩坏3官方漫画平台；Keiyoushi zh/bh3；未据官方身份推定全年龄"
+  },
+  {
+    "site_key": "bilimanga",
+    "key": "bilimanga",
+    "name": "嗶哩漫畫",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bilimanga.js",
+    "upstream_sha256": "4304ce11e947b6a9f5d0caebe43ed5b2c21711c4bc68c0f6799a62ca76927d3d",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bilimanga.js",
+    "published_sha256": "4304ce11e947b6a9f5d0caebe43ed5b2c21711c4bc68c0f6799a62ca76927d3d",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "boylove",
+    "key": "boylove",
+    "name": "香香腐宅",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/sy0sy0/V/018fc4c3553fc231b17ae1955c1b2a3686bd5fe4/boylove.js",
+    "upstream_sha256": "2c9ef1c1271c24c1fb0d0c355cff1824ac9a50fc3fa43a4e7998591798627624",
+    "published_url": "https://raw.githubusercontent.com/sy0sy0/V/018fc4c3553fc231b17ae1955c1b2a3686bd5fe4/boylove.js",
+    "published_sha256": "2c9ef1c1271c24c1fb0d0c355cff1824ac9a50fc3fa43a4e7998591798627624",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "bukamh",
+    "key": "bukamh",
+    "name": "布卡漫画",
+    "home_url": "https://www.bukamh.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "network-error",
+    "homepage_check": {
+      "url": "https://www.bukamh.com/",
+      "checked_at": "2026-12-09T05:07:44.533086+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.bukamh.com/",
+      "error": "<urlopen error _ssl.c:989: The handshake operation timed out>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/bukamh.js",
+    "upstream_sha256": "34424b843c058c1545b1633024330bd98bde711ef3694da0ebbbf24bcac4f4f9",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/bukamh.js",
+    "published_sha256": "34424b843c058c1545b1633024330bd98bde711ef3694da0ebbbf24bcac4f4f9",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "buondua",
+    "key": "buondua",
+    "name": "Buon Dua",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js",
+    "upstream_sha256": "2cba3e6205a4e09059de879a6891a16f1b660f44bd7c54614ddd3966923493b3",
+    "published_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js",
+    "published_sha256": "2cba3e6205a4e09059de879a6891a16f1b660f44bd7c54614ddd3966923493b3",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "ccc",
+    "key": "ccc",
+    "name": "CCC追漫台",
+    "home_url": "https://www.creative-comic.tw/",
+    "languages": [
+      "zh-Hant"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "taiwan",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "international",
+      "unknown-rating",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://www.creative-comic.tw/",
+      "checked_at": "2026-12-09T05:07:48.739275+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.creative-comic.tw/",
+      "error": "",
+      "title": "CCC追漫台",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ccc.js",
+    "upstream_sha256": "d916f6ef74cd1ca127388d2e74c86c72ed765148b403449d8b24a5c679e303af",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ccc.js",
+    "published_sha256": "d916f6ef74cd1ca127388d2e74c86c72ed765148b403449d8b24a5c679e303af",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "台湾CCC追漫台"
+  },
+  {
+    "site_key": "comic_walker",
+    "key": "comic_walker",
+    "name": "カドコミ",
+    "home_url": "https://comic-walker.com/",
+    "languages": [
+      "ja"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "japan",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "original-candidate",
+    "categories": [
+      "all",
+      "international",
+      "japanese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://comic-walker.com/",
+      "checked_at": "2026-12-09T05:07:09.771386+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comic-walker.com/",
+      "route": "direct",
+      "title": "カドコミ (コミックウォーカー)｜KADOKAWAの無料漫画が読める！",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comic_walker.js",
+    "upstream_sha256": "736c49789faf020d054217677088e0e87b4eddf29b847ab268f6eddac559621b",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comic_walker.js",
+    "published_sha256": "736c49789faf020d054217677088e0e87b4eddf29b847ab268f6eddac559621b",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "KADOKAWA日本官方发行"
+  },
+  {
+    "site_key": "comicabc",
+    "key": "comicabc",
+    "name": "無限動漫",
+    "home_url": "https://www.8comic.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://www.8comic.com/",
+      "checked_at": "2026-12-09T05:07:43.046958+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.8comic.com/",
+      "error": "",
+      "title": "無限動漫 - 最新熱門免費動畫漫畫分享觀看",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comicabc.js",
+    "upstream_sha256": "dd1acef0061d04bd134e21bdcb37d250407a362358e0feb27b917ca116bd3597",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/comicabc.js",
+    "published_sha256": "7bb2d2a776a08289d8dd329a15c53726b39740475fc1c37c55fc4538442d4c9c",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "comicfury",
+    "key": "comicfury",
+    "name": "Comic Fury 中文",
+    "home_url": "https://comicfury.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "mixed",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "international",
+      "mixed",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://comicfury.com/",
+      "checked_at": "2026-12-09T05:07:11.394242+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comicfury.com/",
+      "route": "direct",
+      "title": "ComicFury webcomic hosting - We host webcomics, for free (no ads either!) - Get your full-control webcomic hosting here",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comicfury.js",
+    "upstream_sha256": "139f25c4afc5516a2eb359c4e82fb5d0081302f4001b531306f8594fab1cd02e",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/comicfury.js",
+    "published_sha256": "1252e97d9fa757ebbb599635a6e3d50bd46272e9e4a75673504538921c0c44ca",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "脚本中文过滤；全站混合分级"
+  },
+  {
+    "site_key": "comick",
+    "key": "comick",
+    "name": "comick",
+    "home_url": "",
+    "languages": [
+      "all"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "mixed",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "mixed",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comick.js",
+    "upstream_sha256": "8e775b2381419d6cc8f912abb11158ee8ab5fb216b68441c6ea18e7bab135562",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comick.js",
+    "published_sha256": "8e775b2381419d6cc8f912abb11158ee8ab5fb216b68441c6ea18e7bab135562",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游多语言聚合站配置"
+  },
+  {
+    "site_key": "copy_manga",
+    "key": "copy_manga",
+    "name": "拷贝漫画",
+    "home_url": "https://www.mangacopy.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://www.mangacopy.com/",
+      "checked_at": "2026-12-09T05:07:53.342392+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.mangacopy.com/",
+      "error": "",
+      "title": "拷貝漫畫 - 海賊王 海贼王 哥布林殺手 哥布林杀手 漫畫 漫画 FGO FGO 東方 东方 艦娘 舰娘 同人志 本子 更新 全集 在綫漫畫 在线漫画 - 拷貝漫畫 拷贝漫画",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/copy_manga.js",
+    "upstream_sha256": "3b96bb8d7338b89d295ba6be2615c3ff7a1bde3a857141ae7777e5bd068dd40a",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/copy_manga.js",
+    "published_sha256": "3b96bb8d7338b89d295ba6be2615c3ff7a1bde3a857141ae7777e5bd068dd40a",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游拷贝漫画站点地址，移除先前误提取的广告API"
+  },
+  {
+    "site_key": "copy_manga_multi_accounts",
+    "key": "copy_manga_multi_accounts",
+    "name": "拷贝漫画M",
+    "home_url": "https://www.mangacopy.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://www.mangacopy.com/",
+      "checked_at": "2026-12-09T05:07:53.342392+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.mangacopy.com/",
+      "error": "",
+      "title": "拷貝漫畫 - 海賊王 海贼王 哥布林殺手 哥布林杀手 漫畫 漫画 FGO FGO 東方 东方 艦娘 舰娘 同人志 本子 更新 全集 在綫漫畫 在线漫画 - 拷貝漫畫 拷贝漫画",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/copy_manga_multi_accounts.js",
+    "upstream_sha256": "1d8d8f855fed67ab34b6b349001731795abeae8c41ef008a2557fc8aadaf4859",
+    "published_url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/copy_manga_multi_accounts.js",
+    "published_sha256": "1d8d8f855fed67ab34b6b349001731795abeae8c41ef008a2557fc8aadaf4859",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游拷贝漫画多账号实现"
+  },
+  {
+    "site_key": "cosblay",
+    "key": "cosblay",
+    "name": "CosBlay",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosblay.js",
+    "upstream_sha256": "b90e424a9b85056d234b340dc1ac02bfe11b3abf07ace4e5424c2d1d522be50e",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosblay.js",
+    "published_sha256": "b90e424a9b85056d234b340dc1ac02bfe11b3abf07ace4e5424c2d1d522be50e",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "cosplayrule34",
+    "key": "cosplayrule34",
+    "name": "CosplayRule34",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "adult",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplayrule34.js",
+    "upstream_sha256": "265964f453dae39739036af803a7930b1a0530d9b764f465adaa3d28c2e02352",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplayrule34.js",
+    "published_sha256": "265964f453dae39739036af803a7930b1a0530d9b764f465adaa3d28c2e02352",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "cosplaytele",
+    "key": "cosplaytele",
+    "name": "CosplayTele",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/cosplaytele.js",
+    "upstream_sha256": "dd6e35d1a5b603cb21b615c2c0d97b92ff26515bbe52b2fdbe950a528f4a56e2",
+    "published_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/cosplaytele.js",
+    "published_sha256": "dd6e35d1a5b603cb21b615c2c0d97b92ff26515bbe52b2fdbe950a528f4a56e2",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "cxc",
+    "key": "cxc",
+    "name": "CxC",
+    "home_url": "https://cxc.today/",
+    "languages": [
+      "zh-Hant"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "taiwan",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "international",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://cxc.today/",
+      "checked_at": "2026-12-09T05:07:11.918063+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://cxc.today/",
+      "route": "direct",
+      "title": "",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/cxc.js",
+    "upstream_sha256": "d6f5fbaff90113ca450685f6e9fd0547f83bf3627c896edc9a83921a5f943a04",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/cxc.js",
+    "published_sha256": "d6f5fbaff90113ca450685f6e9fd0547f83bf3627c896edc9a83921a5f943a04",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "台湾CxC图文平台"
+  },
+  {
+    "site_key": "cycomic",
+    "key": "cycomic",
+    "name": "次元漫画",
+    "home_url": "https://2cycomic.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://2cycomic.com/",
+      "checked_at": "2026-12-09T05:07:04.915047+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://2cycomic.com/",
+      "route": "direct",
+      "title": "次元-您的漫画宝藏库-免费在线漫画平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/cycomic.js",
+    "upstream_sha256": "3db355237cecd70b8441ecd8c5b34e71de832300d1bfbaa9e7c9a076a87e0112",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/cycomic.js",
+    "published_sha256": "3db355237cecd70b8441ecd8c5b34e71de832300d1bfbaa9e7c9a076a87e0112",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "dm5",
+    "key": "dm5",
+    "name": "动漫屋",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dm5.js",
+    "upstream_sha256": "7dee44268278d65e2dd42b886edf3473cfc09bbfbc713ed1348dca39e25ff5dc",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dm5.js",
+    "published_sha256": "7dee44268278d65e2dd42b886edf3473cfc09bbfbc713ed1348dca39e25ff5dc",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "dongman_la",
+    "key": "dongman_la",
+    "name": "动漫啦",
+    "home_url": "https://www.dongman.la/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.dongman.la/",
+      "checked_at": "2026-12-09T05:07:49.555056+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.dongman.la/",
+      "route": "direct",
+      "title": "动漫啦，您最忠诚的漫画朋友",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dongman_la_fixed_v101.js",
+    "upstream_sha256": "c3c1e9989d8a859c99309fc05ed5f7c179cd9eb641e20cad319bfa7acf1a1627",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dongman_la_fixed_v101.js",
+    "published_sha256": "c3c1e9989d8a859c99309fc05ed5f7c179cd9eb641e20cad319bfa7acf1a1627",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "dongmanmanhua",
+    "key": "dongmanmanhua",
+    "name": "咚漫",
+    "home_url": "https://www.dongmanmanhua.cn/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "china",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.dongmanmanhua.cn/",
+      "checked_at": "2026-12-09T05:07:49.642307+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.dongmanmanhua.cn/",
+      "route": "direct",
+      "title": "咚漫漫画官网|咚咚手指 看看漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dongmanmanhua.js",
+    "upstream_sha256": "65df758f8643f331baf978a55d5bbbe8c8fff1df285b92f63f97bb18aa48935f",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dongmanmanhua.js",
+    "published_sha256": "65df758f8643f331baf978a55d5bbbe8c8fff1df285b92f63f97bb18aa48935f",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "咚漫中国发行平台"
+  },
+  {
+    "site_key": "ehentai",
+    "key": "ehentai",
+    "name": "ehentai",
+    "home_url": "https://e-hentai.org/",
+    "languages": [
+      "all"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "adult",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://e-hentai.org/",
+      "checked_at": "2026-12-09T05:07:12.720257+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://e-hentai.org/",
+      "error": "",
+      "title": "E-Hentai Galleries - The Free Hentai Doujinshi, Manga and Image Gallery System",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/ehentai.js",
+    "upstream_sha256": "ef15f80d8090cb9ec1fcb18b502017a47694484e81d51c85e6b06ea162c58e4a",
+    "published_url": "https://raw.githubusercontent.com/venera-app/venera-configs/a04e05591f7832f7166d6660546613c114d6738a/ehentai.js",
+    "published_sha256": "ef15f80d8090cb9ec1fcb18b502017a47694484e81d51c85e6b06ea162c58e4a",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游成人画廊目录"
+  },
+  {
+    "site_key": "everiaclub",
+    "key": "everiaclub",
+    "name": "Everia Club",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "adult",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/everiaclub.js",
+    "upstream_sha256": "c93c0d36386bcc781d7edadb27a88c81f4d18c0c1c806ee778206a45cbdd31b4",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/everiaclub.js",
+    "published_sha256": "c93c0d36386bcc781d7edadb27a88c81f4d18c0c1c806ee778206a45cbdd31b4",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "favcomic",
+    "key": "favcomic",
+    "name": "喜漫漫画",
+    "home_url": "https://www.favcomic.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "network-error",
+    "homepage_check": {
+      "url": "https://www.favcomic.com/",
+      "checked_at": "2026-12-09T05:07:50.135573+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.favcomic.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/favcomic.js",
+    "upstream_sha256": "b7190951bd24f1adc6a1d7df4a73d69d8e0bcb7bb0e8cb14f3a152479755c844",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/favcomic.js",
+    "published_sha256": "ef1efde25a4dce54c9e4f95f98de5864868ee3faf9ffe62733909ab046ef6b0b",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "ffppt",
+    "key": "ffppt",
+    "name": "飞翔漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ffppt.js",
+    "upstream_sha256": "de1f3fc4d01a48908015e4421d73a3b3de258f47bdd8c3135536ef3dc7df9a47",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ffppt.js",
+    "published_sha256": "de1f3fc4d01a48908015e4421d73a3b3de258f47bdd8c3135536ef3dc7df9a47",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "foamgirl",
+    "key": "foamgirl",
+    "name": "FoamGirl",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/foamgirl.js",
+    "upstream_sha256": "e69074a5204c2f03532f37b85a2f3056bc6a17fe3d616a1a9cfacd51539fadf1",
+    "published_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/foamgirl.js",
+    "published_sha256": "e69074a5204c2f03532f37b85a2f3056bc6a17fe3d616a1a9cfacd51539fadf1",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "fourkhd",
+    "key": "fourkhd",
+    "name": "4KHD",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/4khd.js",
+    "upstream_sha256": "a0fc9199723dba45be5c9adae42b6ccbaf66b2a096c085f4bec15469fcf4c3e0",
+    "published_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/4khd.js",
+    "published_sha256": "a0fc9199723dba45be5c9adae42b6ccbaf66b2a096c085f4bec15469fcf4c3e0",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "fourkhd_cosplay",
+    "key": "fourkhd_cosplay",
+    "name": "4KHD Cosplay",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/6678670jsy/venera-sources/ec8383dc51c3b13be2dfb9f4576c3edb57629704/4khd_cosplay.js",
+    "upstream_sha256": "bd1374c61127fd9de387b4a57a89d70e0ad03ab383cbcc77bb91588e3f2057cc",
+    "published_url": "https://raw.githubusercontent.com/6678670jsy/venera-sources/ec8383dc51c3b13be2dfb9f4576c3edb57629704/4khd_cosplay.js",
+    "published_sha256": "bd1374c61127fd9de387b4a57a89d70e0ad03ab383cbcc77bb91588e3f2057cc",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "galleryepic",
+    "key": "galleryepic",
+    "name": "GalleryEpic",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/galleryepic.js",
+    "upstream_sha256": "400f5ca7fd46d18c3832858de35a58081624447f9e249b0c5e2f8f36bacda6ba",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/galleryepic.js",
+    "published_sha256": "400f5ca7fd46d18c3832858de35a58081624447f9e249b0c5e2f8f36bacda6ba",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "globalcomix",
+    "key": "globalcomix",
+    "name": "GlobalComix 中文",
+    "home_url": "https://globalcomix.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "mixed",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "international",
+      "mixed",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://globalcomix.com/",
+      "checked_at": "2026-12-09T05:07:13.565690+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://globalcomix.com/",
+      "error": "",
+      "title": "GlobalComix - Read Comics and Manga Online Free",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/globalcomix.js",
+    "upstream_sha256": "7c01a03df62049c6ea6842909dd891b5393cbf3a2e7ab01a0a3fe8c152edbbbc",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/globalcomix.js",
+    "published_sha256": "41fb69854cb1b9e1bcfb95255444e881735562fba4f851e0b5b311832f42b32a",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "脚本lang_id=cn；全站混合分级"
+  },
+  {
+    "site_key": "goda",
+    "key": "goda",
+    "name": "GoDa漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/goda.js",
+    "upstream_sha256": "dc94b8d5074e342633b2f1c4ca74e9d7cfa3a6952890ab9a56f5c675a1a16fc5",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/goda.js",
+    "published_sha256": "dc94b8d5074e342633b2f1c4ca74e9d7cfa3a6952890ab9a56f5c675a1a16fc5",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "guazimanhua",
+    "key": "guazimanhua",
+    "name": "瓜子漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/guazi_manhua_v1.1.0.js",
+    "upstream_sha256": "b93ad63c5e0ac1a41c77ab95e7561f20718ad46228fb9b6b8fbb8196c3f56dc6",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/guazi_manhua_v1.1.0.js",
+    "published_sha256": "b93ad63c5e0ac1a41c77ab95e7561f20718ad46228fb9b6b8fbb8196c3f56dc6",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "guixiu_pic",
+    "key": "guixiu_pic",
+    "name": "闺秀网",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/guixiu.js",
+    "upstream_sha256": "cbd3a432215b9ebc8ed290a98825ebeee8bb3588c3368191fe114d96a80c3e01",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/guixiu.js",
+    "published_sha256": "cbd3a432215b9ebc8ed290a98825ebeee8bb3588c3368191fe114d96a80c3e01",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "haokan_txt",
+    "key": "haokan_txt",
+    "name": "好看漫画",
+    "home_url": "https://www.haokantxt.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.haokantxt.com/",
+      "checked_at": "2026-12-09T05:07:50.780555+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.haokantxt.com/",
+      "route": "direct",
+      "title": "好看漫画排行榜｜基于漫友真实推荐的漫画库",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/haokan.js",
+    "upstream_sha256": "88e1a9b1d513975bb86f8fae43a3dc64977bbaed470106d440c6e359d98a3839",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/haokan.js",
+    "published_sha256": "88e1a9b1d513975bb86f8fae43a3dc64977bbaed470106d440c6e359d98a3839",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "happy",
+    "key": "happy",
+    "name": "嗨皮漫画",
+    "home_url": "https://m.happymh.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "network-error",
+    "homepage_check": {
+      "url": "https://m.happymh.com/",
+      "checked_at": "2026-12-09T05:07:26.630216+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://m.happymh.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/happy.js",
+    "upstream_sha256": "656f038a7b134135bca51e1eaca1c3e1ba761d2daa8d89e26d085b1bd8950180",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/happy.js",
+    "published_sha256": "656f038a7b134135bca51e1eaca1c3e1ba761d2daa8d89e26d085b1bd8950180",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "hcomic",
+    "key": "hcomic",
+    "name": "H-Comic",
+    "home_url": "https://h-comic.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://h-comic.com/",
+      "checked_at": "2026-12-09T05:07:14.714439+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://h-comic.com/",
+      "error": "",
+      "title": "H-Comic - 免費成人漫畫、全彩中文h漫、過萬本分類漫畫線上閱讀",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hcomic.js",
+    "upstream_sha256": "0490859b636ca796a8a16b044724fed556bcfcfcdefae02e6b1e81fd6d8393d2",
+    "published_url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/hcomic.js",
+    "published_sha256": "0490859b636ca796a8a16b044724fed556bcfcfcdefae02e6b1e81fd6d8393d2",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游H-Comic成人目录"
+  },
+  {
+    "site_key": "hentaiclub",
+    "key": "hentaiclub",
+    "name": "绅士会所",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/hentaiclub.js",
+    "upstream_sha256": "20acc17ba134a94094f9a57ca1c524d9e54ffbe6301bbd880d48f8b1fbe20ef8",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/hentaiclub.js",
+    "published_sha256": "20acc17ba134a94094f9a57ca1c524d9e54ffbe6301bbd880d48f8b1fbe20ef8",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游绅士会所成人目录"
+  },
+  {
+    "site_key": "hentaifox",
+    "key": "hentaifox",
+    "name": "HentaiFox 系列",
+    "home_url": "",
+    "languages": [
+      "en"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "adult",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/hentaifox.js",
+    "upstream_sha256": "1521fc63cea10c184d9e9bbf395500698ad5232259b6f991e594a631b9c1c694",
+    "published_url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/hentaifox.js",
+    "published_sha256": "1521fc63cea10c184d9e9bbf395500698ad5232259b6f991e594a631b9c1c694",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游成人目录"
+  },
+  {
+    "site_key": "hipmh",
+    "key": "hipmh",
+    "name": "嬉皮漫畫",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/hipmh.js",
+    "upstream_sha256": "c55ce0fca5fbfff897bb3fdd766fc13948efd943ad7254ecb5d915e1730f2a47",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/hipmh.js",
+    "published_sha256": "c55ce0fca5fbfff897bb3fdd766fc13948efd943ad7254ecb5d915e1730f2a47",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "hitomi",
+    "key": "hitomi",
+    "name": "hitomi.la",
+    "home_url": "https://hitomi.la/",
+    "languages": [
+      "all"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "adult",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://hitomi.la/",
+      "checked_at": "2026-12-09T05:07:15.549502+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://hitomi.la/",
+      "error": "",
+      "title": "| Hitomi.la",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hitomi.js",
+    "upstream_sha256": "af174079e017718268c1e55b4c955228aab80e97813fe5da15798050840c5d92",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hitomi.js",
+    "published_sha256": "af174079e017718268c1e55b4c955228aab80e97813fe5da15798050840c5d92",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游成人目录"
+  },
+  {
+    "site_key": "ikmmh_v2",
+    "key": "ikmmh_v2",
+    "name": "爱看漫",
+    "home_url": "https://www.ikmmh.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.ikmmh.com/",
+      "checked_at": "2026-12-09T05:07:50.896226+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.ikmmh.com/",
+      "route": "direct",
+      "title": "爱看漫-您的漫画宝藏库-免费在线漫画平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ikmmh_v2.js",
+    "upstream_sha256": "07f50486363d7730f752a050a55572aaf1bb758c3f88abbf968803ae9165498c",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ikmmh_v2.js",
+    "published_sha256": "07f50486363d7730f752a050a55572aaf1bb758c3f88abbf968803ae9165498c",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "isamanhua",
+    "key": "isamanhua",
+    "name": "爱飒漫画",
+    "home_url": "https://m.kanman.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://m.kanman.com/",
+      "checked_at": "2026-12-09T05:07:26.864164+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.kanman.com/",
+      "route": "direct",
+      "title": "穿越西元3000后漫画 斗罗大陆漫画 斗破苍穹漫画 漫画大全 看漫网 看漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/isamanhua.js",
+    "upstream_sha256": "788af64ed6b0477c3a42a9c5f34ef0908cea6db12502ef9f091c572fc4e67158",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/isamanhua.js",
+    "published_sha256": "788af64ed6b0477c3a42a9c5f34ef0908cea6db12502ef9f091c572fc4e67158",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "jcomic",
+    "key": "jcomic",
+    "name": "jcomic.net",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jcomic.js",
+    "upstream_sha256": "afd7dc75ac1216eec39350ca7a7228d836183b9ec61751f3064dcc53a97422b1",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jcomic.js",
+    "published_sha256": "afd7dc75ac1216eec39350ca7a7228d836183b9ec61751f3064dcc53a97422b1",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游jcomic成人目录"
+  },
+  {
+    "site_key": "jisumanhua",
+    "key": "jisumanhua",
+    "name": "极速漫画",
+    "home_url": "https://www.1kkk.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.1kkk.com/",
+      "checked_at": "2026-12-09T05:07:40.435221+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.1kkk.com/",
+      "route": "direct",
+      "title": "极速漫画_在线漫画_为看漫画的人而生",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/jisumanhua.js",
+    "upstream_sha256": "38eb4053fc3342a4872b30371d7f28966cdd422ffd9e14828eab92b74143768e",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/jisumanhua.js",
+    "published_sha256": "bbc6ef4bb7d923f8ea9334bba5b070aee3b39bfb5eb017251cc44f9b6bc380d5",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "jjcos",
+    "key": "jjcos",
+    "name": "JJCOS",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/jjcos.js",
+    "upstream_sha256": "27a34128c375cac6d2e8e232ae983dd6de705b5c05f4a2796bb4bea95bacff6d",
+    "published_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/jjcos.js",
+    "published_sha256": "27a34128c375cac6d2e8e232ae983dd6de705b5c05f4a2796bb4bea95bacff6d",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "jm",
+    "key": "jm",
+    "name": "禁漫天堂",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/5996229a5b7387c66082b19ba5dc5d4e0f3e1aef/recode-jm.js",
+    "upstream_sha256": "fc26300c3e48c82eabb670c1a425d02a3e63c98b3ca8c6366a1b0dae5f6ca584",
+    "published_url": "https://raw.githubusercontent.com/BB-CHICKEN/venera-jm/5996229a5b7387c66082b19ba5dc5d4e0f3e1aef/recode-jm.js",
+    "published_sha256": "fc26300c3e48c82eabb670c1a425d02a3e63c98b3ca8c6366a1b0dae5f6ca584",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游禁漫成人目录"
+  },
+  {
+    "site_key": "jmx",
+    "key": "jmx",
+    "name": "禁漫天堂X",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/jmcomic.js",
+    "upstream_sha256": "670aadfa410103c0e3606019fffcf9c79a5c25845938a6f0272667dc91afa357",
+    "published_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/jmcomic.js",
+    "published_sha256": "670aadfa410103c0e3606019fffcf9c79a5c25845938a6f0272667dc91afa357",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游禁漫X成人目录"
+  },
+  {
+    "site_key": "kanman",
+    "key": "kanman",
+    "name": "看漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/kanman.js",
+    "upstream_sha256": "dafac9381c690985263df2d438f183ebc36e51ee0687ba2b026a8b95d95b4d22",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/kanman.js",
+    "published_sha256": "dafac9381c690985263df2d438f183ebc36e51ee0687ba2b026a8b95d95b4d22",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "kavita",
+    "key": "kavita",
+    "name": "Kavita",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "self-hosted",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "self-hosted",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
+    "upstream_sha256": "65173ae4eb4a57f33f867a67f9030078b49b7386b8a02ab5829e1966f4d47763",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
+    "published_sha256": "65173ae4eb4a57f33f867a67f9030078b49b7386b8a02ab5829e1966f4d47763",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "用户自行配置的Kavita服务"
+  },
+  {
+    "site_key": "kiutaku",
+    "key": "kiutaku",
+    "name": "Kiutaku",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/kiutaku.js",
+    "upstream_sha256": "f48424abde971435ccf26f6d908efb6dbbab0c5d8709cf00c80dddb71ab283ba",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/kiutaku.js",
+    "published_sha256": "f48424abde971435ccf26f6d908efb6dbbab0c5d8709cf00c80dddb71ab283ba",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "komga",
+    "key": "komga",
+    "name": "Komga",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "self-hosted",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "self-hosted",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/komga.js",
+    "upstream_sha256": "2aa5b4e7d4b32bf282f86168b22af091d7436f4e3ad603defb7b6df738a36908",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/komga.js",
+    "published_sha256": "2aa5b4e7d4b32bf282f86168b22af091d7436f4e3ad603defb7b6df738a36908",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "用户自行配置的Komga服务"
+  },
+  {
+    "site_key": "kuaikanmanhua",
+    "key": "kuaikanmanhua",
+    "name": "快看漫画",
+    "home_url": "https://www.kuaikanmanhua.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "china",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.kuaikanmanhua.com/",
+      "checked_at": "2026-12-09T05:07:51.520050+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.kuaikanmanhua.com/",
+      "route": "direct",
+      "title": "快看漫画_官方漫画_漫画大全免费在线观看",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/kuaikanmanhua.js",
+    "upstream_sha256": "27c142534cee69f5f66a60697cf5d34ceed69cc49730f76a662bfda693e76ec2",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/kuaikanmanhua.js",
+    "published_sha256": "88e2c7e03de90fd7bf769504986e7b58a1bdf5efd47115a4358c068ff950cd2d",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "快看中文官方平台"
+  },
+  {
+    "site_key": "laimanhua_split",
+    "key": "laimanhua_split",
+    "name": "来漫画（分流）",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/laimanhua_split_hosts_v1.2.1_configurable.js",
+    "upstream_sha256": "3b82bcbae93217536396031d14601a87584078bcac4c12ac7733d9a1aa8620b5",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/laimanhua_split_hosts_v1.2.1_configurable.js",
+    "published_sha256": "3b82bcbae93217536396031d14601a87584078bcac4c12ac7733d9a1aa8620b5",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "lanraragi",
+    "key": "lanraragi",
+    "name": "Lanraragi",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "self-hosted",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "self-hosted",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/lanraragi.js",
+    "upstream_sha256": "b2bc20d13979a40bb5973ac56c6fcdaccc096bd95adcafc8e2317c9eda44e130",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/lanraragi.js",
+    "published_sha256": "b2bc20d13979a40bb5973ac56c6fcdaccc096bd95adcafc8e2317c9eda44e130",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "用户自行配置的LANraragi服务"
+  },
+  {
+    "site_key": "lizimh",
+    "key": "lizimh",
+    "name": "栗子漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
+    "upstream_sha256": "51450326c6bff18d8fde7744aff9d822e2341908c4863fd7c48af28ce42f9ac7",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
+    "published_sha256": "51450326c6bff18d8fde7744aff9d822e2341908c4863fd7c48af28ce42f9ac7",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "lofter",
+    "key": "lofter",
+    "name": "LOFTER 同人图文",
+    "home_url": "https://www.lofter.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "china",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "gallery",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.lofter.com/",
+      "checked_at": "2026-12-09T05:07:52.565615+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.lofter.com/front/login",
+      "route": "direct",
+      "title": "LOFTER（乐乎） - 让兴趣，更有趣",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/lofter.js",
+    "upstream_sha256": "e9e50018c6574d58d71f969ad429e9ba7f0924e08737f2fd88f6f101171c8db6",
+    "published_url": "https://raw.githubusercontent.com/hgnbh/sw/4f1cff24024ab591d245d9a8f01a9cb1c60f6803/lofter.js",
+    "published_sha256": "e9e50018c6574d58d71f969ad429e9ba7f0924e08737f2fd88f6f101171c8db6",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "LOFTER中文图文平台"
+  },
+  {
+    "site_key": "manben",
+    "key": "manben",
+    "name": "漫本",
+    "home_url": "https://www.manben.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.manben.com/",
+      "checked_at": "2026-12-09T05:07:52.808449+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.manben.com/",
+      "route": "direct",
+      "title": "漫本_原创漫画发行平台_漫画_在线漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manben.js",
+    "upstream_sha256": "d043c8fd82bbdbda1d3be667688ed0e6fb9a7be9bc26c146721ce26b8e05e250",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manben.js",
+    "published_sha256": "2d0c9a3c7d96909e2d98c624771d682efddd84dba8a616228d90c698e2b6c562",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "manga18fx",
+    "key": "manga18fx",
+    "name": "Manga18FX",
+    "home_url": "",
+    "languages": [
+      "en"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "adult",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/raw_comic/manga18fx.js",
+    "upstream_sha256": "2c6a2d86f30a4a9bf8687834618dccc7c52ac2e96befc15a7f0eea05b183c47e",
+    "published_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/raw_comic/manga18fx.js",
+    "published_sha256": "2c6a2d86f30a4a9bf8687834618dccc7c52ac2e96befc15a7f0eea05b183c47e",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游成人站配置"
+  },
+  {
+    "site_key": "manga51",
+    "key": "manga51",
+    "name": "51漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga51.js",
+    "upstream_sha256": "c6fba1ceade91d1913cfd2a1bfcb143e9df8d8679f7dc6d54ab4be0fddff19ab",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga51.js",
+    "published_sha256": "c6fba1ceade91d1913cfd2a1bfcb143e9df8d8679f7dc6d54ab4be0fddff19ab",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "manga_dex",
+    "key": "manga_dex",
+    "name": "MangaDex",
+    "home_url": "https://mangadex.org/",
+    "languages": [
+      "all"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "mixed",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "mixed",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://mangadex.org/",
+      "checked_at": "2026-12-09T05:07:29.027456+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://mangadex.org/edge/challenge?src=Lw",
+      "route": "direct",
+      "title": "MangaDex - Browser verification...",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga_dex.js",
+    "upstream_sha256": "4943789e628385a2936f32d7e87146a9f4dae517a334f9f230e348f83c6d9c89",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga_dex.js",
+    "published_sha256": "4943789e628385a2936f32d7e87146a9f4dae517a334f9f230e348f83c6d9c89",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "MangaDex多语言及内容分级"
+  },
+  {
+    "site_key": "mangabz",
+    "key": "mangabz",
+    "name": "Mangabz",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mangabz.js",
+    "upstream_sha256": "4beecb5beefc38a78944c31ddca95161d235455912b80d3af3bb69f2e59bc418",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mangabz.js",
+    "published_sha256": "4beecb5beefc38a78944c31ddca95161d235455912b80d3af3bb69f2e59bc418",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "mangaforfree",
+    "key": "mangaforfree",
+    "name": "MangaForFree",
+    "home_url": "",
+    "languages": [
+      "en"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "adult",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/raw_comic/mangaforfree.js",
+    "upstream_sha256": "617657b4235f2ba5d0b100eef5d577dfb8611d06a965642990b3c32ee41f5621",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/raw_comic/mangaforfree.js",
+    "published_sha256": "617657b4235f2ba5d0b100eef5d577dfb8611d06a965642990b3c32ee41f5621",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游成人站配置"
+  },
+  {
+    "site_key": "mangaraw",
+    "key": "mangaraw",
+    "name": "MangaRaw",
+    "home_url": "",
+    "languages": [
+      "ja"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "mixed",
+    "media": "manga",
+    "translation_status": "original-candidate",
+    "categories": [
+      "all",
+      "international",
+      "japanese",
+      "mixed",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b/mangaraw.js",
+    "upstream_sha256": "c4ab175ea3dafd57d99b86019d1faf033775cc4adc7037473df18d3de98e3f7d",
+    "published_url": "https://raw.githubusercontent.com/LX7kM9/venera-configs/c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b/mangaraw.js",
+    "published_sha256": "c4ab175ea3dafd57d99b86019d1faf033775cc4adc7037473df18d3de98e3f7d",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游MangaRaw日文站配置"
+  },
+  {
+    "site_key": "manhuapi",
+    "key": "manhuapi",
+    "name": "漫画皮",
+    "home_url": "http://www.manhuapi.cc/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "http://www.manhuapi.cc/",
+      "checked_at": "2026-12-09T05:07:03.079246+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.manhuapi.cc/",
+      "route": "direct",
+      "title": "漫画皮在线漫画免费阅读_高清好看的网络漫画尽在漫画皮漫画网",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuapi.js",
+    "upstream_sha256": "65c2d5107a45048e51541f9ec68b2e392faea2d111f05dab925ae9e7b4d80377",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuapi.js",
+    "published_sha256": "65c2d5107a45048e51541f9ec68b2e392faea2d111f05dab925ae9e7b4d80377",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "manhuaren",
+    "key": "manhuaren",
+    "name": "漫画人",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuaren.js",
+    "upstream_sha256": "568730c90b615c31742363535cf6e6d6089b2e26baaa69ff257c702f598000cf",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuaren.js",
+    "published_sha256": "568730c90b615c31742363535cf6e6d6089b2e26baaa69ff257c702f598000cf",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "manhuashe",
+    "key": "manhuashe",
+    "name": "漫画社",
+    "home_url": "https://www.311s.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.311s.com/",
+      "checked_at": "2026-12-09T05:07:41.743873+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.311s.com/",
+      "route": "direct",
+      "title": "免费漫画大全 | 更新最快最全的漫画站 | 漫画社",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuashe.js",
+    "upstream_sha256": "4e2c017de4fdc437ecd1ad792b45f6da33f967f00c5feb31ee94f0171a0b96d8",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuashe.js",
+    "published_sha256": "9758c3af1cbf121c33ec92f70bb72f8e4e794453287a8c4486b05a64e35d77f4",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "manhuauo_banana_v2",
+    "key": "manhuauo_banana_v2",
+    "name": "香蕉漫画",
+    "home_url": "https://www.manhuauo.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.manhuauo.com/",
+      "checked_at": "2026-12-09T05:07:53.837815+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.manhuauo.com/",
+      "route": "direct",
+      "title": "喵趣漫画 - 喵趣漫画在线观看_专属漫画站_免费下拉式阅读",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuauo_fixed_v2.js",
+    "upstream_sha256": "af540832b7f08e571fea7baae2e0bb545b760c82b5965ab4f20e21b046bb9e20",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuauo_fixed_v2.js",
+    "published_sha256": "af540832b7f08e571fea7baae2e0bb545b760c82b5965ab4f20e21b046bb9e20",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "manhuawu",
+    "key": "manhuawu",
+    "name": "漫画屋",
+    "home_url": "https://www.mhua5.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.mhua5.com/",
+      "checked_at": "2026-12-09T05:07:54.822709+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.mhua5.com/",
+      "route": "direct",
+      "title": "漫画屋-漫画大全-免费漫画在线看-最好看的漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuawu.js",
+    "upstream_sha256": "f35000f0f4b331017dfbf9f9041eaebdc4061d9a8dd23937c7714302c8a4524a",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
+    "published_sha256": "6cddecd27d6070eb51fe8687a0b96341908c2ddcb5de5e5805adc72bace06f04",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "manwa",
+    "key": "manwa",
+    "name": "漫蛙",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwa.js",
+    "upstream_sha256": "66e1ec3051edd6a45972109a8e83906d7fe072dc7a1402c23f19fd8ac30bfdee",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwa.js",
+    "published_sha256": "66e1ec3051edd6a45972109a8e83906d7fe072dc7a1402c23f19fd8ac30bfdee",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "manwaba",
+    "key": "manwaba",
+    "name": "漫蛙吧",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwaba_fixed_v113.js",
+    "upstream_sha256": "5fc159d25409de31d43af7036b4aad36c4ae2229b423a49cef205fa8f3916eeb",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwaba_fixed_v113.js",
+    "published_sha256": "5fc159d25409de31d43af7036b4aad36c4ae2229b423a49cef205fa8f3916eeb",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "manwang",
+    "key": "manwang",
+    "name": "漫网",
+    "home_url": "https://www.manwang.net/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "network-error",
+    "homepage_check": {
+      "url": "https://www.manwang.net/",
+      "checked_at": "2026-12-09T05:07:54.244174+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.manwang.net/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwang_fixed_v120.js",
+    "upstream_sha256": "4520b8edb70b971f895841e4f8977d8980d2dd85ab31460445487018aca6c6c1",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwang_fixed_v120.js",
+    "published_sha256": "4520b8edb70b971f895841e4f8977d8980d2dd85ab31460445487018aca6c6c1",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "mh1234",
+    "key": "mh1234",
+    "name": "漫画1234",
+    "home_url": "https://m.wmh1234.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://m.wmh1234.com/",
+      "checked_at": "2026-12-09T05:07:28.061159+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://m.wmh1234.com/",
+      "error": "",
+      "title": "在线漫画、热门排行与最新更新 - 漫画1234网",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "The read operation timed out"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh1234.js",
+    "upstream_sha256": "88eed63f1e801c929ea8c785247ffe1d5b9d913032281d64445e0b6b5c92604d",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/mh1234.js",
+    "published_sha256": "52a7323e439aea94544cc5379d7068e8886d18a7abd33021579ed69bf9c040e7",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "mh160",
+    "key": "mh160",
+    "name": "漫画160",
+    "home_url": "https://www.mh160mh.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.mh160mh.com/",
+      "checked_at": "2026-12-09T05:07:54.348228+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.mh160mh.com/",
+      "route": "direct",
+      "title": "漫画160 - 斗破苍穹漫画,斗罗大陆漫画,咒术回战,海贼王,推荐爱漫画者上漫画160在线漫画网",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh160.js",
+    "upstream_sha256": "128fa2bafac08ee8765d55409562823e1c3995a6dad396707c8f2802ecf6f6dc",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/mh160.js",
+    "published_sha256": "61f5776cf4b5d1809f928c921eafd6d8c594cae9d31e860446d6cabc87756984",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "mh18",
+    "key": "mh18",
+    "name": "18漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mh18.js",
+    "upstream_sha256": "88ba802dbc33988702b9cc3b9e8d2b669acc46d3f76d2040fd91832504a637ee",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mh18.js",
+    "published_sha256": "88ba802dbc33988702b9cc3b9e8d2b669acc46d3f76d2040fd91832504a637ee",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游18漫画成人目录"
+  },
+  {
+    "site_key": "mh4399",
+    "key": "mh4399",
+    "name": "4399漫画网",
+    "home_url": "http://www.4399manhua.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "china",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "http://www.4399manhua.com/",
+      "checked_at": "2026-12-09T05:07:02.080270+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "http://www.4399manhua.com/",
+      "route": "direct",
+      "title": "4399漫画网 - 国内领先的漫画在线--",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh4399.js",
+    "upstream_sha256": "ffddebed57a843e59b341df19a11585c03c0244d5be4bddc22c1b6f95557ebca",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh4399.js",
+    "published_sha256": "ffddebed57a843e59b341df19a11585c03c0244d5be4bddc22c1b6f95557ebca",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "4399中文漫画平台"
+  },
+  {
+    "site_key": "mikagogo",
+    "key": "mikagogo",
+    "name": "米卡插画",
+    "home_url": "https://mikagogo.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://mikagogo.com/",
+      "checked_at": "2026-12-09T05:07:29.749877+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://mikagogo.com/",
+      "route": "direct",
+      "title": "米卡插画(MIKAGOGO) - 插画壁纸美图享不停~",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mikagogo.js",
+    "upstream_sha256": "cb3c96f259cf31e7688aa309866e3e7a43489211c84684d3151d444afb6c51ed",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/mikagogo.js",
+    "published_sha256": "55130a5d7b9475a802d683605c1f85fc9b854e61429898d257554d1d5a090ce9",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "mitaku",
+    "key": "mitaku",
+    "name": "Mitaku",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/mitaku.js",
+    "upstream_sha256": "775844ab98af77aebdb86b9a5fd25b54cad08d5bc70c053455ddfcfe07dd941b",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/mitaku.js",
+    "published_sha256": "775844ab98af77aebdb86b9a5fd25b54cad08d5bc70c053455ddfcfe07dd941b",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "mkzhan",
+    "key": "mkzhan",
+    "name": "漫客栈",
+    "home_url": "https://www.mkzhan.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "china",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.mkzhan.com/",
+      "checked_at": "2026-12-09T05:07:54.927496+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.mkzhan.com/",
+      "route": "direct",
+      "title": "国内原创在线漫画平台_好看的漫画大全 - 漫客栈",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "diandianmi77/cimoc-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
+    "upstream_sha256": "5a1720deeed7e83f16b2aceac3198778014f871ef35382e85c7105869e53b5ad",
+    "published_url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
+    "published_sha256": "5a1720deeed7e83f16b2aceac3198778014f871ef35382e85c7105869e53b5ad",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "漫客栈中文官方平台"
+  },
+  {
+    "site_key": "mojoin_v2",
+    "key": "mojoin_v2",
+    "name": "MOJOIN",
+    "home_url": "https://mojoin.com/",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://mojoin.com/",
+      "checked_at": "2026-12-09T05:07:30.486335+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://mojoin.com/",
+      "route": "direct",
+      "title": "MOJOIN 線上漫畫、小說平台- 漫畫｜台灣免費原創漫畫線上看！",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mojoin_fixed_v107.js",
+    "upstream_sha256": "ccfde1cd6784218ee5a1a407562bd1082c20b44fc5265c538c6594ce89512422",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mojoin_fixed_v107.js",
+    "published_sha256": "ccfde1cd6784218ee5a1a407562bd1082c20b44fc5265c538c6594ce89512422",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "mxs",
+    "key": "mxs",
+    "name": "漫小肆",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mxs.js",
+    "upstream_sha256": "da2c222eda825b77eb3b67ac09ec33b70bc2512cd5fc867fbe9b958df55037f8",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mxs.js",
+    "published_sha256": "da2c222eda825b77eb3b67ac09ec33b70bc2512cd5fc867fbe9b958df55037f8",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "mycomic",
+    "key": "mycomic",
+    "name": "MYCOMIC",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mycomic.js",
+    "upstream_sha256": "85432d15a15e71a03192a27e73ee61b09cd68878561c9f5543ecb5dcb2933c67",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mycomic.js",
+    "published_sha256": "85432d15a15e71a03192a27e73ee61b09cd68878561c9f5543ecb5dcb2933c67",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "namicomi",
+    "key": "namicomi",
+    "name": "NamiComi 中文",
+    "home_url": "https://namicomi.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "mixed",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "international",
+      "mixed",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://namicomi.com/",
+      "checked_at": "2026-12-09T05:07:30.772222+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://namicomi.com/en",
+      "route": "direct",
+      "title": "NamiComi - Read Comics and Manga Online",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/namicomi.js",
+    "upstream_sha256": "58374211f1bd2fdc04b877d21ff487b104b09954bc23eddc91660af7c0ecfee4",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/namicomi.js",
+    "published_sha256": "93d00862c86c6830461b94a6bdfe8098bdf8d4390156372d9576f47b6668b15d",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "脚本中文过滤；全站混合分级"
+  },
+  {
+    "site_key": "naver_webtoon_ko",
+    "key": "naver_webtoon_ko",
+    "name": "NAVER WEBTOON 韩文原文",
+    "home_url": "https://comic.naver.com/",
+    "languages": [
+      "ko"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "korea",
+    "content_rating": "mixed",
+    "media": "manga",
+    "translation_status": "original-candidate",
+    "categories": [
+      "all",
+      "international",
+      "korean",
+      "mixed",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://comic.naver.com/",
+      "checked_at": "2026-12-09T05:07:11.119058+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comic.naver.com/index",
+      "route": "direct",
+      "title": "네이버웹툰",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "qzj1472/Venera-Cimoc-ziyong",
+    "upstream_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/native/naver_webtoon_ko.js",
+    "upstream_sha256": "3fb1d8759f3f40d36a1ca81d0c59a20d700e4268be6b19188c7d09c60bd2c0a7",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/naver_webtoon_ko.js",
+    "published_sha256": "3fb1d8759f3f40d36a1ca81d0c59a20d700e4268be6b19188c7d09c60bd2c0a7",
+    "distribution": "native-project-implementation",
+    "classification_evidence": "NAVER官方韩文API及公开阅读页；本项目实现仅列出非成人免费章节"
+  },
+  {
+    "site_key": "nhentai",
+    "key": "nhentai",
+    "name": "nhentai",
+    "home_url": "https://nhentai.net/",
+    "languages": [
+      "all"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "adult",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://nhentai.net/",
+      "checked_at": "2026-12-09T05:07:31.511663+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://nhentai.net/",
+      "error": "",
+      "title": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "laincat/vensrc",
+    "upstream_url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
+    "upstream_sha256": "722ee52a2d8d57ce945355f1bc0477475205ee717b4225b1fb118de3fb9ea0b9",
+    "published_url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
+    "published_sha256": "722ee52a2d8d57ce945355f1bc0477475205ee717b4225b1fb118de3fb9ea0b9",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游成人目录"
+  },
+  {
+    "site_key": "nnhanman",
+    "key": "nnhanman",
+    "name": "鸟鸟韩漫",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "translated",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/translated/nnhanman.js",
+    "upstream_sha256": "41b72c230bf6336f67cd99002beca4032be3023cb43ab982288cad29574554a1",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/translated/nnhanman.js",
+    "published_sha256": "41b72c230bf6336f67cd99002beca4032be3023cb43ab982288cad29574554a1",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游鸟鸟韩漫中文成人站；非韩文生肉"
+  },
+  {
+    "site_key": "noymanga",
+    "key": "noymanga",
+    "name": "NoyManga",
+    "home_url": "https://noymanga.com/",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://noymanga.com/",
+      "checked_at": "2026-12-09T05:07:31.797478+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://noymanga.com/",
+      "route": "direct",
+      "title": "NoyAcg - 漫畫&同人誌社區",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/noymanga.js",
+    "upstream_sha256": "031fa44dd185f13cd0f9eb456c3bf07e506a2d53003a6a568848d9260e7c37da",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/noymanga.js",
+    "published_sha256": "031fa44dd185f13cd0f9eb456c3bf07e506a2d53003a6a568848d9260e7c37da",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "ososedki",
+    "key": "ososedki",
+    "name": "Ososedki",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/ososedki.js",
+    "upstream_sha256": "9abac2acac992d64cab3f84f91e4a3f150e11e9711341597b6c5b99eafdd6954",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/ososedki.js",
+    "published_sha256": "9abac2acac992d64cab3f84f91e4a3f150e11e9711341597b6c5b99eafdd6954",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "pic12345",
+    "key": "pic12345",
+    "name": "美女图库",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/pic12345.js",
+    "upstream_sha256": "bd1902405a618cd93132674566f9c8885fbf1b2fcaa9101177107e6449ea5165",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/pic12345.js",
+    "published_sha256": "bd1902405a618cd93132674566f9c8885fbf1b2fcaa9101177107e6449ea5165",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "picacg",
+    "key": "picacg",
+    "name": "Picacg",
+    "home_url": "https://picaapi.picacomic.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "attention"
+    ],
+    "homepage_status": "http-error",
+    "homepage_check": {
+      "url": "https://picaapi.picacomic.com/",
+      "checked_at": "2026-12-09T05:07:32.202231+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 400,
+      "route": "system-proxy",
+      "final_url": "https://picaapi.picacomic.com/",
+      "error": "HTTP Error 400: Bad Request",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 400,
+          "error": "HTTP Error 400: Bad Request"
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
+    "upstream_sha256": "a404719b7f3f338911dd0a8a77a73fc50c6aa22048cf6458413f7b5a5a9d152b",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
+    "published_sha256": "a404719b7f3f338911dd0a8a77a73fc50c6aa22048cf6458413f7b5a5a9d152b",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游哔咔成人目录及API配置"
+  },
+  {
+    "site_key": "pixiv",
+    "key": "pixiv",
+    "name": "Pixiv",
+    "home_url": "https://www.pixiv.net/",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "japan",
+    "content_rating": "mixed",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "mixed",
+      "gallery",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://www.pixiv.net/",
+      "checked_at": "2026-12-09T05:07:55.123786+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.pixiv.net/",
+      "error": "",
+      "title": "イラスト・マンガ・小説 作品コミュニケーションサービス [pixiv(ピクシブ)]",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/pixiv.js",
+    "upstream_sha256": "aeac0db633a52a97a62c236adf9078897e2f23fb473dca410779a7ced8149004",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/pixiv.js",
+    "published_sha256": "aeac0db633a52a97a62c236adf9078897e2f23fb473dca410779a7ced8149004",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "Pixiv插画及漫画平台；含成人分级"
+  },
+  {
+    "site_key": "qq_comic_official_v1",
+    "key": "qq_comic_official_v1",
+    "name": "腾讯动漫（正版）",
+    "home_url": "https://m.ac.qq.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "china",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://m.ac.qq.com/",
+      "checked_at": "2026-12-09T05:07:21.895671+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://ac.qq.com/",
+      "route": "direct",
+      "title": "腾讯动漫官网_漫画在线阅读_免费下拉式看漫画平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tencent_comic_official.js",
+    "upstream_sha256": "fd53172968ebc576a69d8bda73b8e576589a28b469e84a46890692b93e1256b6",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tencent_comic_official.js",
+    "published_sha256": "fd53172968ebc576a69d8bda73b8e576589a28b469e84a46890692b93e1256b6",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "腾讯动漫中文官方平台"
+  },
+  {
+    "site_key": "rawkuma",
+    "key": "rawkuma",
+    "name": "Rawkuma",
+    "home_url": "https://rawkuma.com/",
+    "languages": [
+      "ja"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "mixed",
+    "media": "manga",
+    "translation_status": "original-candidate",
+    "categories": [
+      "all",
+      "international",
+      "japanese",
+      "mixed",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://rawkuma.com/",
+      "checked_at": "2026-12-09T05:07:32.825800+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://rawkuma.com/",
+      "route": "direct",
+      "title": "Rawkuma - Read Raw Manga Online Free | High Quality Japanese Manga",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rawkuma.js",
+    "upstream_sha256": "9997666ded8be2836059b5285b5e257a71f08d47ac210f8a740c4436d12ce658",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rawkuma.js",
+    "published_sha256": "9997666ded8be2836059b5285b5e257a71f08d47ac210f8a740c4436d12ce658",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游声明日文原文站；混合内容"
+  },
+  {
+    "site_key": "relamanhua",
+    "key": "relamanhua",
+    "name": "熱辣漫畫",
+    "home_url": "https://m.2024manga.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "not-found",
+    "homepage_check": {
+      "url": "https://m.2024manga.com/",
+      "checked_at": "2026-12-09T05:07:20.554073+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "not-found",
+      "http_status": 404,
+      "route": "system-proxy",
+      "final_url": "https://m.2024manga.com/",
+      "error": "HTTP Error 404: Not Found",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/relamanhua.js",
+    "upstream_sha256": "02e74b777aa3e51bc06a0bb6550c73a785be98e0bb79f55baa83bce5e9106e59",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/relamanhua.js",
+    "published_sha256": "2d04a198e184446f4724a84f6c2edcdbc0a6db019da403b3f736cf35531be632",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "remenmanhua",
+    "key": "remenmanhua",
+    "name": "热门漫画",
+    "home_url": "http://m.remenmanhua.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "not-found",
+    "homepage_check": {
+      "url": "http://m.remenmanhua.com/",
+      "checked_at": "2026-12-09T05:07:00.747841+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "not-found",
+      "http_status": 404,
+      "route": "system-proxy",
+      "final_url": "http://m.remenmanhua.com/",
+      "error": "HTTP Error 404: Not Found",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "[WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/remenmanhua.js",
+    "upstream_sha256": "e7f8f13fc036e4315203006c2a4fc7344446223443aafdeb3d3d19e09f9446bb",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/remenmanhua.js",
+    "published_sha256": "e7f8f13fc036e4315203006c2a4fc7344446223443aafdeb3d3d19e09f9446bb",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "rumanhua",
+    "key": "rumanhua_fixed_v15",
+    "name": "如漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rumanhua_fixed_v16.js",
+    "upstream_sha256": "3727590e9d05ea769173ba7a1d9ae4169d7460cb2f3d7c38f71220d42e2a0512",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rumanhua_fixed_v16.js",
+    "published_sha256": "3727590e9d05ea769173ba7a1d9ae4169d7460cb2f3d7c38f71220d42e2a0512",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "sfacg_manhua",
+    "key": "sfacg_manhua",
+    "name": "SF漫画",
+    "home_url": "https://manhua.sfacg.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "china",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://manhua.sfacg.com/",
+      "checked_at": "2026-12-09T05:07:29.202221+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://manhua.sfacg.com/",
+      "route": "direct",
+      "title": "漫画_在线漫画_日漫_海贼王漫画_彩漫_条漫_妖神记漫画-SF漫画每日更新",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sfacg_manhua.js",
+    "upstream_sha256": "fa1533e0fb6adeeb899d4b8c3623c834ad1f7c31eb8bdd25f37350098054cc37",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sfacg_manhua.js",
+    "published_sha256": "fa1533e0fb6adeeb899d4b8c3623c834ad1f7c31eb8bdd25f37350098054cc37",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "SF中文官方平台"
+  },
+  {
+    "site_key": "shonen_jump_plus",
+    "key": "shonen_jump_plus",
+    "name": "少年ジャンプ＋",
+    "home_url": "https://shonenjumpplus.com/",
+    "languages": [
+      "ja"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "japan",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "original-candidate",
+    "categories": [
+      "all",
+      "international",
+      "japanese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://shonenjumpplus.com/",
+      "checked_at": "2026-12-09T05:07:33.709096+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://shonenjumpplus.com/",
+      "route": "direct",
+      "title": "少年ジャンプ＋｜人気オリジナル連載が全話無料！の最強WEBマンガ誌",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/shonen_jump_plus.js",
+    "upstream_sha256": "22407b426ed6610b559cc7eecd32748ebd5a20e9f2c46ac75932c7640245b954",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/shonen_jump_plus.js",
+    "published_sha256": "22407b426ed6610b559cc7eecd32748ebd5a20e9f2c46ac75932c7640245b954",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "少年Jump+日本官方发行"
+  },
+  {
+    "site_key": "sisimanhua",
+    "key": "sisimanhua",
+    "name": "思思漫画",
+    "home_url": "https://m.sisimanhua.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://m.sisimanhua.com/",
+      "checked_at": "2026-12-09T05:07:27.246880+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.sisimanhua.com/",
+      "route": "direct",
+      "title": "日月同错漫画-泰拉战纪漫画-掠夺婚姻漫画-思思漫画网",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sisimanhua.js",
+    "upstream_sha256": "938f9b2398c7dc73eb92eb91cf84c042e8a59c7c6b9ea8ed1686741d51ac8d69",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sisimanhua.js",
+    "published_sha256": "938f9b2398c7dc73eb92eb91cf84c042e8a59c7c6b9ea8ed1686741d51ac8d69",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "sixmh",
+    "key": "sixmh",
+    "name": "六漫画",
+    "home_url": "https://www.liumanhua.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "network-error",
+    "homepage_check": {
+      "url": "https://www.liumanhua.com/",
+      "checked_at": "2026-12-09T05:07:52.228273+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.liumanhua.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sixmh.js",
+    "upstream_sha256": "98a3f42e0108cf9921ea35c11d7a607c0f504a532cf9c0298b5802b36829f084",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/sixmh.js",
+    "published_sha256": "08501e8aae37885337a5a0972567a866b788568f174f8dbc8a15d98904873e42",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "sunday_webry",
+    "key": "sunday_webry",
+    "name": "サンデーうぇぶり",
+    "home_url": "https://www.sunday-webry.com/",
+    "languages": [
+      "ja"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "japan",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "original-candidate",
+    "categories": [
+      "all",
+      "international",
+      "japanese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.sunday-webry.com/",
+      "checked_at": "2026-12-09T05:07:56.828941+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.sunday-webry.com/",
+      "route": "direct",
+      "title": "サンデーうぇぶり",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sunday_webry.js",
+    "upstream_sha256": "e0df66f216f923bc080f9784c096a1d996051a520e25a493609d8f90b8e547e5",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sunday_webry.js",
+    "published_sha256": "e0df66f216f923bc080f9784c096a1d996051a520e25a493609d8f90b8e547e5",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "小学馆日本官方发行"
+  },
+  {
+    "site_key": "terrahistoricus",
+    "key": "terrahistoricus",
+    "name": "泰拉记事社",
+    "home_url": "https://comic.hypergryph.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "china",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://comic.hypergryph.com/",
+      "checked_at": "2026-12-09T05:07:10.827026+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comic.hypergryph.com/",
+      "route": "direct",
+      "title": "",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/terrahistoricus.js",
+    "upstream_sha256": "0d3210279f763ccd5869fd833adef4b35227d2ebefabe3a8049e642382d972a7",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/terrahistoricus.js",
+    "published_sha256": "5905d6dfef065b8c016c2eb2b7b66119d274bc8f36f2985027652d04514c33a8",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "鹰角官方漫画平台；Keiyoushi zh/terrahistoricus；未据官方身份推定全年龄"
+  },
+  {
+    "site_key": "toomics",
+    "key": "toomics",
+    "name": "Toomics 玩漫（繁中）",
+    "home_url": "https://global.toomics.com/",
+    "languages": [
+      "zh-Hant"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "mixed",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "international",
+      "mixed",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://global.toomics.com/",
+      "checked_at": "2026-12-09T05:07:13.541671+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://global.toomics.com/en",
+      "error": "",
+      "title": "Toomics - Read unlimited VIP comics online",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/toomics.js",
+    "upstream_sha256": "3151796678a25b83f3f1e52222f89b2c1d28af85c52f093e9750db013270c5ee",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/toomics.js",
+    "published_sha256": "921553b01ddf373b6bb18ca1f3bacab3a7f8b66b5a3c4581a568998cb9ecb867",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "脚本繁体中文；全站混合分级"
+  },
+  {
+    "site_key": "tuku_cc",
+    "key": "tuku_cc",
+    "name": "图库漫画",
+    "home_url": "https://www.tuku.cc/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.tuku.cc/",
+      "checked_at": "2026-12-09T05:07:58.870667+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.tuku.cc/",
+      "route": "direct",
+      "title": "图库漫画-在线漫画-免费日韩漫画在线阅读平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tuku_cc.js",
+    "upstream_sha256": "235e01bc5009b5aab75a21c95730d4be41fbc834322ba989b37d7c68d94f9150",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tuku_cc.js",
+    "published_sha256": "235e01bc5009b5aab75a21c95730d4be41fbc834322ba989b37d7c68d94f9150",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "twoimg_people",
+    "key": "twoimg_people",
+    "name": "TWOIMG 美女",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/twoimg.js",
+    "upstream_sha256": "7077e87e4a3af7b72a19f9ea7055bfdfa0770f96d6c1fa4e3de544bb1d98c1b7",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/twoimg.js",
+    "published_sha256": "7077e87e4a3af7b72a19f9ea7055bfdfa0770f96d6c1fa4e3de544bb1d98c1b7",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "v2ph",
+    "key": "v2ph",
+    "name": "V2PH",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/v2ph.js",
+    "upstream_sha256": "e78bf6e69d4afcaa4b72085276a1c2ab94473f69ba11e52e5bd1455173d28e5d",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/v2ph.js",
+    "published_sha256": "e78bf6e69d4afcaa4b72085276a1c2ab94473f69ba11e52e5bd1455173d28e5d",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "webtoons_zh_hant",
+    "key": "webtoons_zh_hant",
+    "name": "LINE WEBTOON",
+    "home_url": "https://www.webtoons.com/zh-hant/",
+    "languages": [
+      "zh-Hant"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "international",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.webtoons.com/zh-hant/",
+      "checked_at": "2026-12-09T05:08:01.749140+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.webtoons.com/zh-hant/",
+      "route": "direct",
+      "title": "无法显示此网页",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/webtoons_zh_hant.js",
+    "upstream_sha256": "d4bc4b0641af7533e2a7ca1bd358c099ce2844a57721f256b9e8c42a3664bfb6",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/webtoons_zh_hant.js",
+    "published_sha256": "d4bc4b0641af7533e2a7ca1bd358c099ce2844a57721f256b9e8c42a3664bfb6",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "LINE WEBTOON繁体中文区域"
+  },
+  {
+    "site_key": "wmanhua",
+    "key": "wmanhua",
+    "name": "W漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/wmanhua.js",
+    "upstream_sha256": "113b94d281f16f53877f75c18df909c2e0b3e3233746cb99ac7b3976e6cc0398",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/wmanhua.js",
+    "published_sha256": "113b94d281f16f53877f75c18df909c2e0b3e3233746cb99ac7b3976e6cc0398",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "wnacg",
+    "key": "wnacg",
+    "name": "紳士漫畫",
+    "home_url": "https://www.wnacg.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "unknown",
+    "content_rating": "adult",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "adult",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://www.wnacg.com/",
+      "checked_at": "2026-12-09T05:08:02.678064+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.wnacg.com/",
+      "error": "",
+      "title": "紳士漫畫-專註分享漢化本子&#124;邪惡漫畫",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "venera-app/venera-configs",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/wnacg.js",
+    "upstream_sha256": "545a6d818d012c1e5799d6aaf7ecd09798969acb840166ee7c56de6d02201df0",
+    "published_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/wnacg.js",
+    "published_sha256": "545a6d818d012c1e5799d6aaf7ecd09798969acb840166ee7c56de6d02201df0",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游绅士漫画成人目录"
+  },
+  {
+    "site_key": "xiutaku",
+    "key": "xiutaku",
+    "name": "Xiutaku",
+    "home_url": "",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "gallery",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "meaninglesslyy/venera-config",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/xiutaku.js",
+    "upstream_sha256": "c4f8273a0aea7bc7d7585cc3b3cbc5d99e0cc3f8775a939dd2cf6b042815c612",
+    "published_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/xiutaku.js",
+    "published_sha256": "c4f8273a0aea7bc7d7585cc3b3cbc5d99e0cc3f8775a939dd2cf6b042815c612",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "xkcd",
+    "key": "xkcd",
+    "name": "xkcd 中文",
+    "home_url": "https://xkcd.tw/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "manual-source-review",
+    "region": "international",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "translated",
+    "categories": [
+      "all",
+      "chinese",
+      "international",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://xkcd.tw/",
+      "checked_at": "2026-12-09T05:08:06.254608+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://xkcd.tw/",
+      "route": "direct",
+      "title": "首頁 - xkcd 中文翻譯",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/xkcd.js",
+    "upstream_sha256": "dc79b8b0721d51f51e6e764ecc7ad54e6e7b8ce25b0dd888f9709f310de18416",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/xkcd.js",
+    "published_sha256": "bc1f331c94bfb81109f406375bf7492c76f6c8096eee5aeba38b002992eea3f0",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "脚本配置为xkcd中文翻译档案"
+  },
+  {
+    "site_key": "xmanhua",
+    "key": "xmanhua",
+    "name": "X漫画",
+    "home_url": "https://www.xmanhua.com/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://www.xmanhua.com/",
+      "checked_at": "2026-12-09T05:08:03.196576+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.xmanhua.com/",
+      "error": "",
+      "title": "日本漫畫_在線漫畫閱讀第一站_xmanhua",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/xmanhua.js",
+    "upstream_sha256": "ab5be6abb62f2d8d0247dbf14b33b9a2b4cda464e57fe53497a2921f4a5257f5",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/xmanhua.js",
+    "published_sha256": "ab5be6abb62f2d8d0247dbf14b33b9a2b4cda464e57fe53497a2921f4a5257f5",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "yandere",
+    "key": "yandere",
+    "name": "yande.re",
+    "home_url": "https://yande.re/",
+    "languages": [],
+    "language_evidence": "upstream-metadata",
+    "region": "international",
+    "content_rating": "mixed",
+    "media": "gallery",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "international",
+      "mixed",
+      "gallery",
+      "proxy"
+    ],
+    "homepage_status": "proxy-http-reachable",
+    "homepage_check": {
+      "url": "https://yande.re/",
+      "checked_at": "2026-12-09T05:08:06.504045+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://yande.re/post",
+      "error": "",
+      "title": "/ | yande.re",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
+    "upstream_sha256": "cada1c28f4ed96a7025543fa275e3f43f5206c582a38ed1ba1f61b4440b4cd61",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
+    "published_sha256": "cada1c28f4ed96a7025543fa275e3f43f5206c582a38ed1ba1f61b4440b4cd61",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "上游插画站及分级系统"
+  },
+  {
+    "site_key": "yemancomic",
+    "key": "yemancomic",
+    "name": "野蛮漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "Junkrat9527/venera-sources",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/yemancomic.js",
+    "upstream_sha256": "46ccc7b1b4951f9ebe0b0c4cd04e88cc46ce460abeadfb56e3c5e85d3290b113",
+    "published_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/yemancomic.js",
+    "published_sha256": "46ccc7b1b4951f9ebe0b0c4cd04e88cc46ce460abeadfb56e3c5e85d3290b113",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "ykmh",
+    "key": "ykmh",
+    "name": "优酷漫画 (修复版)",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/youku.js",
+    "upstream_sha256": "ae5fba5713b3398d6d40b9dc3a016050078d692af10d4f99d7d786c05a4d0d40",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/youku.js",
+    "published_sha256": "ae5fba5713b3398d6d40b9dc3a016050078d692af10d4f99d7d786c05a4d0d40",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "zaimanhua",
+    "key": "zaimanhua",
+    "name": "再漫画",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zaimanhua.js",
+    "upstream_sha256": "96b89df7bcdaa2f3c1a02d15ce19575c5fdffceb768083dff552c8afc5969f1b",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zaimanhua.js",
+    "published_sha256": "96b89df7bcdaa2f3c1a02d15ce19575c5fdffceb768083dff552c8afc5969f1b",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "zazhimi",
+    "key": "zazhimi",
+    "name": "杂志迷",
+    "home_url": "https://www.zazhimi.net/",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "homepage_status": "direct-http-reachable",
+    "homepage_check": {
+      "url": "https://www.zazhimi.net/",
+      "checked_at": "2026-12-09T05:08:05.357888+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.zazhimi.net/",
+      "route": "direct",
+      "title": "我是Zazhimi–潮流娱乐自媒体",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zazhimi.js",
+    "upstream_sha256": "957666403736b4428038068d2df591b3aeb328689661757662a357bf0164c4ba",
+    "published_url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/zazhimi.js",
+    "published_sha256": "6d1fdf24599f90a9b920be2a515ec0f9f8723d2434f60ed47ceb82dc65f6cf1d",
+    "distribution": "local-apache-adaptation; update-url-only",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  },
+  {
+    "site_key": "zerobyw33",
+    "key": "zerobyw33",
+    "name": "zero搬运网",
+    "home_url": "",
+    "languages": [
+      "zh"
+    ],
+    "language_evidence": "name-inference-candidate; not-site-verification",
+    "region": "unknown",
+    "content_rating": "unknown",
+    "media": "manga",
+    "translation_status": "unknown",
+    "categories": [
+      "all",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "homepage_status": "unverified",
+    "homepage_check": null,
+    "reading_status": "unverified",
+    "repository": "handahao666-boop/venera_comic_source",
+    "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zerobyw33.js",
+    "upstream_sha256": "fec1f36630cceab05aadc8d918b64aa8a7d6f6a298499bdb257b6b34a3332895",
+    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/zerobyw33.js",
+    "published_sha256": "fec1f36630cceab05aadc8d918b64aa8a7d6f6a298499bdb257b6b34a3332895",
+    "distribution": "upstream-link; no-third-party-code-republication",
+    "classification_evidence": "upstream metadata; unknown fields retained"
+  }
+]

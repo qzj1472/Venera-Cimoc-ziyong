@@ -1,0 +1,155 @@
+[
+  {
+    "name": "CosplayRule34",
+    "key": "cosplayrule34",
+    "version": "1.0.0",
+    "fileName": "cosplayrule34.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplayrule34.js",
+    "description": "成人 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "ehentai",
+    "key": "ehentai",
+    "version": "1.2.0",
+    "fileName": "ehentai.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@a04e05591f7832f7166d6660546613c114d6738a/ehentai.js",
+    "description": "国际／其他语言 / 成人 / 检查主机代理有响应；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.5.3"
+  },
+  {
+    "name": "Everia Club",
+    "key": "everiaclub",
+    "version": "1.1.0",
+    "fileName": "everiaclub.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/everiaclub.js",
+    "description": "成人 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "H-Comic",
+    "key": "hcomic",
+    "version": "1.0.0",
+    "fileName": "hcomic.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hcomic.js",
+    "description": "中文 / 成人 / 检查主机代理有响应；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "绅士会所",
+    "key": "hentaiclub",
+    "version": "1.0.1",
+    "fileName": "hentaiclub.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/hentaiclub.js",
+    "description": "中文 / 成人；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "HentaiFox 系列",
+    "key": "hentaifox",
+    "version": "1.0.0",
+    "fileName": "hentaifox.js",
+    "url": "https://cdn.jsdmirror.com/gh/hgnbh/sw@4f1cff24024ab591d245d9a8f01a9cb1c60f6803/hentaifox.js",
+    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "hitomi.la",
+    "key": "hitomi",
+    "version": "1.1.2",
+    "fileName": "hitomi.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hitomi.js",
+    "description": "国际／其他语言 / 成人 / 检查主机代理有响应；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.6"
+  },
+  {
+    "name": "jcomic.net",
+    "key": "jcomic",
+    "version": "1.0.0",
+    "fileName": "jcomic.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jcomic.js",
+    "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.6"
+  },
+  {
+    "name": "禁漫天堂",
+    "key": "jm",
+    "version": "1.9.4",
+    "fileName": "jm.js",
+    "url": "https://cdn.jsdmirror.com/gh/BB-CHICKEN/venera-jm@5996229a5b7387c66082b19ba5dc5d4e0f3e1aef/recode-jm.js",
+    "description": "中文 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.16.0"
+  },
+  {
+    "name": "禁漫天堂X",
+    "key": "jmx",
+    "version": "2.1.0",
+    "fileName": "jmx.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@9a82f61848daa18d2bcf4ffbc907e4a19e1a8e29/jmcomic.js",
+    "description": "中文 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Manga18FX",
+    "key": "manga18fx",
+    "version": "1.0.2",
+    "fileName": "manga18fx.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/raw_comic/manga18fx.js",
+    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "MangaForFree",
+    "key": "mangaforfree",
+    "version": "0.7.4",
+    "fileName": "mangaforfree.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/raw_comic/mangaforfree.js",
+    "description": "国际／其他语言 / 成人；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "18漫画",
+    "key": "mh18",
+    "version": "1.0.0",
+    "fileName": "mh18.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/mh18.js",
+    "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "nhentai",
+    "key": "nhentai",
+    "version": "1.1.2",
+    "fileName": "nhentai.js",
+    "url": "https://cdn.jsdmirror.com/gh/maplessovo/venera-configs@e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
+    "description": "国际／其他语言 / 成人 / 检查主机代理有响应；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "鸟鸟韩漫",
+    "key": "nnhanman",
+    "version": "1.1.1",
+    "fileName": "nnhanman.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/translated/nnhanman.js",
+    "description": "中文 / 成人；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Picacg",
+    "key": "picacg",
+    "version": "1.0.6",
+    "fileName": "picacg.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
+    "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "紳士漫畫",
+    "key": "wnacg",
+    "version": "1.0.6",
+    "fileName": "wnacg.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/wnacg.js",
+    "description": "中文 / 成人 / 检查主机代理有响应；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.0.0"
+  }
+]

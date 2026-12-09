@@ -1,0 +1,64 @@
+{
+  "checked_at": "2026-12-09T05:05:37.406100+00:00",
+  "feeds": [
+    {
+      "repository": "Junkrat9527/venera-sources",
+      "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/index.json",
+      "status": "fetched"
+    },
+    {
+      "repository": "diandianmi77/cimoc-sources",
+      "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/index.json",
+      "status": "fetched"
+    },
+    {
+      "repository": "handahao666-boop/venera_comic_source",
+      "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/index.json",
+      "status": "fetched"
+    },
+    {
+      "repository": "laincat/vensrc",
+      "url": "https://github.com/laincat/vensrc/releases/latest/download/index.json",
+      "status": "fetched"
+    },
+    {
+      "repository": "meaninglesslyy/venera-config",
+      "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/index.json",
+      "status": "fetched"
+    },
+    {
+      "repository": "venera-app/venera-configs",
+      "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/index.json",
+      "status": "fetched"
+    }
+  ],
+  "scripts_refreshed": 271,
+  "script_failures": [],
+  "cimoc": [
+    {
+      "feed": "cimoc-miuscapp",
+      "url": "https://miuscapp.com/cimoc/sourceBaseUrl.json",
+      "status": "fetched",
+      "sha256": "66827e23034095a2f5af1dbbe80fe6369348c8dc36f0c8ae06ff48bb1b6b3bed"
+    },
+    {
+      "feed": "cimoc-top",
+      "url": "https://www.cimoc.top/cimoc/sourc/master/raw/sourceBaseUrl.json",
+      "status": "fetched",
+      "sha256": "5016e290e174cabd25a64d476dfff62a019f0dd82ba7a64239e38511c776f744"
+    },
+    {
+      "feed": "cimoc-gitcode",
+      "url": "https://raw.gitcode.com/Haleydutest/cupdate/raw/main/sourceBaseUrl.json",
+      "status": "fetched",
+      "sha256": "3a0b46a3310e8876d1f5bc782ca6273408a495b131e5e43ce61342dcda953129"
+    },
+    {
+      "feed": "cimoc-github",
+      "url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
+      "status": "fetched",
+      "sha256": "f7caf1345f3bba8456d2f32f959e7580b4f1baa3356832f42801161baae548cf"
+    }
+  ],
+  "reading_verified": false
+}

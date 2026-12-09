@@ -1,0 +1,3288 @@
+{
+  "scope": "published Venera and original Cimoc home URLs; HTTP only, no parser or regional verification",
+  "checked_at": "2026-12-09T05:08:21.459124+00:00",
+  "checked": 167,
+  "reachable": 114,
+  "results": [
+    {
+      "url": "http://ac.qq.com/",
+      "checked_at": "2026-12-09T05:07:00.238670+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://ac.qq.com/",
+      "route": "direct",
+      "title": "腾讯动漫官网_漫画在线阅读_免费下拉式看漫画平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://api.dmzj.com/",
+      "checked_at": "2026-12-09T05:07:00.240653+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "not-found",
+      "http_status": 404,
+      "route": "system-proxy",
+      "final_url": "https://webblock.volcengine.com/",
+      "error": "HTTP Error 404: Not Found",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "url": "http://boyjj.cc/",
+      "checked_at": "2026-12-09T05:07:00.241671+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "http://boyjj.cc/",
+      "route": "direct",
+      "title": "Redirecting...",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://dumanwu1.com/",
+      "checked_at": "2026-12-09T05:07:00.242669+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "http://dumanwu1.com/",
+      "route": "direct",
+      "title": "读漫屋 - 好看的热门漫画_最新最全漫画_免费观看",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://images.dmzj.com/",
+      "checked_at": "2026-12-09T05:07:00.243666+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 502,
+      "route": "system-proxy",
+      "final_url": "http://images.dmzj.com/",
+      "error": "HTTP Error 502: Bad Gateway",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 502,
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ]
+    },
+    {
+      "url": "http://imagesold.502215.com/",
+      "checked_at": "2026-12-09T05:07:00.244631+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "http://imagesold.502215.com/",
+      "error": "",
+      "title": "恭喜，站点创建成功！",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "[WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://js.haotuyk.top/",
+      "checked_at": "2026-12-09T05:07:00.246663+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://js.haotuyk.top/",
+      "route": "direct",
+      "title": "恭喜，站点创建成功！",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://m.517mh.net/",
+      "checked_at": "2026-12-09T05:07:00.246663+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 502,
+      "route": "system-proxy",
+      "final_url": "http://m.517mh.net/",
+      "error": "HTTP Error 502: Bad Gateway",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 502,
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ]
+    },
+    {
+      "url": "http://m.ccmh16.com/",
+      "checked_at": "2026-12-09T05:07:00.247638+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 502,
+      "route": "system-proxy",
+      "final_url": "http://m.ccmh16.com/",
+      "error": "HTTP Error 502: Bad Gateway",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 502,
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ]
+    },
+    {
+      "url": "http://m.chuiyao.com/",
+      "checked_at": "2026-12-09T05:07:00.249618+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 502,
+      "route": "system-proxy",
+      "final_url": "http://m.chuiyao.com/",
+      "error": "HTTP Error 502: Bad Gateway",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 502,
+          "error": "HTTP Error 502: Bad Gateway"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 502,
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ]
+    },
+    {
+      "url": "http://m.dmzj.com/",
+      "checked_at": "2026-12-09T05:07:00.425058+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 502,
+      "route": "system-proxy",
+      "final_url": "http://m.dmzj.com/",
+      "error": "HTTP Error 502: Bad Gateway",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 502,
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ]
+    },
+    {
+      "url": "http://m.pufei.cc/",
+      "checked_at": "2026-12-09T05:07:00.578143+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "http://m.pufei.cc/",
+      "route": "direct",
+      "title": "扑飞漫画 - 免费漫画,斗罗大陆漫画,妖神记漫画,土豪漫画,全职法师下拉式漫画大全-官网首页",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://m.remenmanhua.com/",
+      "checked_at": "2026-12-09T05:07:00.747841+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "not-found",
+      "http_status": 404,
+      "route": "system-proxy",
+      "final_url": "http://m.remenmanhua.com/",
+      "error": "HTTP Error 404: Not Found",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "[WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "url": "http://m.rumanhua2.com/",
+      "checked_at": "2026-12-09T05:07:01.013945+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "http://m.rumanhua2.com/",
+      "route": "direct",
+      "title": "如漫画 - 好看的热门漫画_最新最全漫画_免费观看",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://m.tuku.cc/",
+      "checked_at": "2026-12-09T05:07:01.048437+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 502,
+      "route": "system-proxy",
+      "final_url": "http://m.tuku.cc/",
+      "error": "HTTP Error 502: Bad Gateway",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 502,
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ]
+    },
+    {
+      "url": "http://m.wuqimh.net/",
+      "checked_at": "2026-12-09T05:07:01.237091+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "needs-login",
+      "http_status": 401,
+      "route": "system-proxy",
+      "final_url": "http://ww547.wuqimh.net/?tkn=19vnMT3S",
+      "error": "HTTP Error 401: Unauthorized",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "[WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 401,
+          "error": "HTTP Error 401: Unauthorized"
+        }
+      ]
+    },
+    {
+      "url": "http://m.ymgjmh.com/",
+      "checked_at": "2026-12-09T05:07:01.284653+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "http://m.ymgjmh.com/",
+      "route": "direct",
+      "title": "��Ѿͷ����|����Ⱥ�ɴ�|��������|��ҹ���|ɽ�����̹�|��ի��̸|�˼��޳�|ľż������ѿ�",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://qiximh4.com/",
+      "checked_at": "2026-12-09T05:07:01.326652+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "needs-login",
+      "http_status": 401,
+      "route": "system-proxy",
+      "final_url": "http://ww547.qiximh4.com/?tkn=19vnMT3S",
+      "error": "HTTP Error 401: Unauthorized",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 401,
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 401,
+          "error": "HTTP Error 401: Unauthorized"
+        }
+      ]
+    },
+    {
+      "url": "http://res.img.shengda0769.com/",
+      "checked_at": "2026-12-09T05:07:01.344992+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 400,
+      "route": "system-proxy",
+      "final_url": "http://res.img.shengda0769.com/",
+      "error": "HTTP Error 400: Bad Request",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "[WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 400,
+          "error": "HTTP Error 400: Bad Request"
+        }
+      ]
+    },
+    {
+      "url": "http://s.acg.dmzj.com/",
+      "checked_at": "2026-12-09T05:07:01.573386+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "not-found",
+      "http_status": 404,
+      "route": "system-proxy",
+      "final_url": "https://webblock.volcengine.com/",
+      "error": "HTTP Error 404: Not Found",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "url": "http://so.u17.com/",
+      "checked_at": "2026-12-09T05:07:01.927328+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 502,
+      "route": "system-proxy",
+      "final_url": "http://so.u17.com/",
+      "error": "HTTP Error 502: Bad Gateway",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 502,
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ]
+    },
+    {
+      "url": "http://v3api.dmzj.com/",
+      "checked_at": "2026-12-09T05:07:01.981730+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "not-found",
+      "http_status": 404,
+      "route": "system-proxy",
+      "final_url": "https://webblock.volcengine.com/",
+      "error": "HTTP Error 404: Not Found",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "url": "http://www.4399manhua.com/",
+      "checked_at": "2026-12-09T05:07:02.080270+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "http://www.4399manhua.com/",
+      "route": "direct",
+      "title": "4399漫画网 - 国内领先的漫画在线--",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://www.chuixue.net/",
+      "checked_at": "2026-12-09T05:07:02.234730+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "http://www.chuixue.net/",
+      "error": "timed out",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "timed out"
+        }
+      ]
+    },
+    {
+      "url": "http://www.gmanhua.com/",
+      "checked_at": "2026-12-09T05:07:02.284966+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.gmanhua.com/",
+      "route": "direct",
+      "title": "手机漫画 - 手机用户最喜爱的在线漫画网",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://www.jsj66.com/",
+      "checked_at": "2026-12-09T05:07:02.317486+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.jsj66.com/",
+      "route": "direct",
+      "title": "极速软件园 | 软件下载",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://www.kumwu2.com/",
+      "checked_at": "2026-12-09T05:07:02.654838+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "http://www.kumwu2.com/",
+      "route": "direct",
+      "title": "",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://www.mangabz.com/",
+      "checked_at": "2026-12-09T05:07:02.676528+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.mangabz.com/",
+      "error": "",
+      "title": "日本漫畫_在線漫畫閱讀第一站_mangabz",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://www.manhuapi.cc/",
+      "checked_at": "2026-12-09T05:07:03.079246+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.manhuapi.cc/",
+      "route": "direct",
+      "title": "漫画皮在线漫画免费阅读_高清好看的网络漫画尽在漫画皮漫画网",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://www.migudm.cn/",
+      "checked_at": "2026-12-09T05:07:03.123270+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 502,
+      "route": "system-proxy",
+      "final_url": "http://www.migudm.cn/",
+      "error": "HTTP Error 502: Bad Gateway",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 502,
+          "error": "HTTP Error 502: Bad Gateway"
+        }
+      ]
+    },
+    {
+      "url": "http://www.mxqf.com/",
+      "checked_at": "2026-12-09T05:07:04.335766+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "http://www.mxqf.com/",
+      "error": "",
+      "title": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "[WinError 10054] 远程主机强迫关闭了一个现有的连接。"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://www.sumanku.com/",
+      "checked_at": "2026-12-09T05:07:04.343148+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "http://www.sumanku.com/",
+      "route": "direct",
+      "title": "Redirecting...",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://www.u17.com/",
+      "checked_at": "2026-12-09T05:07:04.385119+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://manga.bilibili.com/",
+      "route": "direct",
+      "title": "哔哩哔哩漫画 - bilibili 正版漫画平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://www.vomicmh.com/",
+      "checked_at": "2026-12-09T05:07:04.732329+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.vomicmh.com/",
+      "route": "direct",
+      "title": "首頁-vomic漫 - vomic漫画官网",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "http://www.ziyuanxue.cn/Cimoc/hmx/api/queryHmxComic",
+      "checked_at": "2026-12-09T05:07:04.758873+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "http://www.ziyuanxue.cn/Cimoc/hmx/api/queryHmxComic",
+      "route": "direct",
+      "title": "",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://2cycomic.com/",
+      "checked_at": "2026-12-09T05:07:04.915047+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://2cycomic.com/",
+      "route": "direct",
+      "title": "次元-您的漫画宝藏库-免费在线漫画平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://api.kkmh.com/",
+      "checked_at": "2026-12-09T05:07:05.224567+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "not-found",
+      "http_status": 404,
+      "route": "system-proxy",
+      "final_url": "https://api.kkmh.com/",
+      "error": "HTTP Error 404: Not Found",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "url": "https://bbboy.cc/",
+      "checked_at": "2026-12-09T05:07:05.396887+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://bbboy.cc/",
+      "route": "direct",
+      "title": "啵乐 - 腐味满满",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://bud.iqiyi.com/",
+      "checked_at": "2026-12-09T05:07:05.723885+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "not-found",
+      "http_status": 404,
+      "route": "system-proxy",
+      "final_url": "https://bud.iqiyi.com/",
+      "error": "HTTP Error 404: Not Found",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "url": "https://chuixue2.xiluweb.com/",
+      "checked_at": "2026-12-09T05:07:05.827673+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://chuixue2.xiluweb.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://cn.baozimhcn.com/",
+      "checked_at": "2026-12-09T05:07:05.926900+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 403,
+      "route": "system-proxy",
+      "final_url": "https://www.baozimh.com/",
+      "error": "HTTP Error 403: Forbidden",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "url": "https://cn.godamanga.art/",
+      "checked_at": "2026-12-09T05:07:06.909198+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://gotowww.aipages.dev/8d/?godamanga.art",
+      "error": "",
+      "title": "welcome",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://cn.webmota.com/",
+      "checked_at": "2026-12-09T05:07:08.035806+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://cn.webmota.com/",
+      "route": "direct",
+      "title": "包子漫画 - 免费高清连载漫画在线阅读（国漫/韩漫/日漫）",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://cn.zhuzhumh.com/",
+      "checked_at": "2026-12-09T05:07:08.820076+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://cn.zhuzhumh.com/",
+      "error": "The read operation timed out",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "The read operation timed out"
+        },
+        {
+          "route": "system-proxy",
+          "error": "The read operation timed out"
+        }
+      ]
+    },
+    {
+      "url": "https://comic-walker.com/",
+      "checked_at": "2026-12-09T05:07:09.771386+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comic-walker.com/",
+      "route": "direct",
+      "title": "カドコミ (コミックウォーカー)｜KADOKAWAの無料漫画が読める！",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://comic.bh3.com/",
+      "checked_at": "2026-12-09T05:07:10.707059+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comic.bh3.com/",
+      "route": "direct",
+      "title": "《崩坏3》IP站",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://comic.hypergryph.com/",
+      "checked_at": "2026-12-09T05:07:10.827026+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comic.hypergryph.com/",
+      "route": "direct",
+      "title": "",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://comic.mkzhan.com/",
+      "checked_at": "2026-12-09T05:07:11.087133+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comic.mkzhan.com/",
+      "route": "direct",
+      "title": "",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://comic.naver.com/",
+      "checked_at": "2026-12-09T05:07:11.119058+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comic.naver.com/index",
+      "route": "direct",
+      "title": "네이버웹툰",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://comicfury.com/",
+      "checked_at": "2026-12-09T05:07:11.394242+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://comicfury.com/",
+      "route": "direct",
+      "title": "ComicFury webcomic hosting - We host webcomics, for free (no ads either!) - Get your full-control webcomic hosting here",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://cxc.today/",
+      "checked_at": "2026-12-09T05:07:11.918063+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://cxc.today/",
+      "route": "direct",
+      "title": "",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://d9zfb53b.lstool.xyz/",
+      "checked_at": "2026-12-09T05:07:12.328548+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://d9zfb53b.lstool.xyz/",
+      "route": "direct",
+      "title": "",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://e-hentai.org/",
+      "checked_at": "2026-12-09T05:07:12.720257+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://e-hentai.org/",
+      "error": "",
+      "title": "E-Hentai Galleries - The Free Hentai Doujinshi, Manga and Image Gallery System",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://gfmh.app/",
+      "checked_at": "2026-12-09T05:07:13.303266+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://gfmh.app/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://global.toomics.com/",
+      "checked_at": "2026-12-09T05:07:13.541671+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://global.toomics.com/en",
+      "error": "",
+      "title": "Toomics - Read unlimited VIP comics online",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://globalcomix.com/",
+      "checked_at": "2026-12-09T05:07:13.565690+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://globalcomix.com/",
+      "error": "",
+      "title": "GlobalComix - Read Comics and Manga Online Free",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://godamh.com/",
+      "checked_at": "2026-12-09T05:07:14.019509+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://godamh.com/",
+      "route": "direct",
+      "title": "首頁-G站漫畫",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://h-comic.com/",
+      "checked_at": "2026-12-09T05:07:14.714439+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://h-comic.com/",
+      "error": "",
+      "title": "H-Comic - 免費成人漫畫、全彩中文h漫、過萬本分類漫畫線上閱讀",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://hitomi.la/",
+      "checked_at": "2026-12-09T05:07:15.549502+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://hitomi.la/",
+      "error": "",
+      "title": "| Hitomi.la",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://i.hamreus.com/",
+      "checked_at": "2026-12-09T05:07:16.030086+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://i.hamreus.com/",
+      "error": "",
+      "title": "Welcome to nginx!",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://ikmmh.com/",
+      "checked_at": "2026-12-09T05:07:16.568523+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.ikmmh.com/",
+      "route": "direct",
+      "title": "爱看漫-您的漫画宝藏库-免费在线漫画平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://images.dmzj.com/",
+      "checked_at": "2026-12-09T05:07:18.497106+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://images.dmzj.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://komiic.com/",
+      "checked_at": "2026-12-09T05:07:18.575336+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://komiic.com/",
+      "error": "",
+      "title": "Komiic",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.100fanwo.com/",
+      "checked_at": "2026-12-09T05:07:20.228728+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://m.100fanwo.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://m.2024manga.com/",
+      "checked_at": "2026-12-09T05:07:20.554073+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "not-found",
+      "http_status": 404,
+      "route": "system-proxy",
+      "final_url": "https://m.2024manga.com/",
+      "error": "HTTP Error 404: Not Found",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "url": "https://m.7stary.com/",
+      "checked_at": "2026-12-09T05:07:21.437486+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://m.7stary.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://m.ac.qq.com/",
+      "checked_at": "2026-12-09T05:07:21.895671+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://ac.qq.com/",
+      "route": "direct",
+      "title": "腾讯动漫官网_漫画在线阅读_免费下拉式看漫画平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.baozimh.one/",
+      "checked_at": "2026-12-09T05:07:22.747722+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.baozimh.one/",
+      "route": "direct",
+      "title": "首頁-Bun漫畫",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.bnman.net/",
+      "checked_at": "2026-12-09T05:07:23.147823+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "needs-login",
+      "http_status": 401,
+      "route": "system-proxy",
+      "final_url": "http://ww547.bnman.net/?tkn=19vnMT3S",
+      "error": "HTTP Error 401: Unauthorized",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 401,
+          "error": "HTTP Error 401: Unauthorized"
+        }
+      ]
+    },
+    {
+      "url": "https://m.dm5.com/",
+      "checked_at": "2026-12-09T05:07:24.117183+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.dm5.com/",
+      "route": "direct",
+      "title": "动漫屋_在线漫画_为看漫画的人而生",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.dmzj.com/",
+      "checked_at": "2026-12-09T05:07:25.090318+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://m.dmzj.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://m.g-mh.org/",
+      "checked_at": "2026-12-09T05:07:25.214797+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.g-mh.org/",
+      "route": "direct",
+      "title": "首頁-G社漫畫",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.gufengmanhua.com/",
+      "checked_at": "2026-12-09T05:07:25.985902+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://m.gufengmanhua.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://m.gufengmh.com/",
+      "checked_at": "2026-12-09T05:07:26.344772+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://m.gufengmh.com/",
+      "error": "",
+      "title": "Redirecting...",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.gufengmh9.com/",
+      "checked_at": "2026-12-09T05:07:26.514298+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://m.gufengmh9.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://m.happymh.com/",
+      "checked_at": "2026-12-09T05:07:26.630216+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://m.happymh.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://m.kanman.com/",
+      "checked_at": "2026-12-09T05:07:26.864164+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.kanman.com/",
+      "route": "direct",
+      "title": "穿越西元3000后漫画 斗罗大陆漫画 斗破苍穹漫画 漫画大全 看漫网 看漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.mhkami.com/",
+      "checked_at": "2026-12-09T05:07:26.885679+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.mhkami.com/",
+      "route": "direct",
+      "title": "漫神-您的漫画宝藏库-免费在线漫画平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.sisimanhua.com/",
+      "checked_at": "2026-12-09T05:07:27.246880+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.sisimanhua.com/",
+      "route": "direct",
+      "title": "日月同错漫画-泰拉战纪漫画-掠夺婚姻漫画-思思漫画网",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.webtoons.com/",
+      "checked_at": "2026-12-09T05:07:27.473143+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.webtoons.com/en/",
+      "route": "direct",
+      "title": "WEBTOON - Read Comics, Manga &amp; Manhwa",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.wmh1234.com/",
+      "checked_at": "2026-12-09T05:07:28.061159+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://m.wmh1234.com/",
+      "error": "",
+      "title": "在线漫画、热门排行与最新更新 - 漫画1234网",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "The read operation timed out"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.yimmh.com/",
+      "checked_at": "2026-12-09T05:07:28.569411+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://m.yimmh.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://m.ykmh.net/",
+      "checked_at": "2026-12-09T05:07:28.601626+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.ykmh.net/",
+      "route": "direct",
+      "title": "漫画堆,漫画呗,漫画袋,日本漫画大全,日本漫画,无修漫画,在线日本漫画 - 优酷漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://m.zaimanhua.com/",
+      "checked_at": "2026-12-09T05:07:28.952513+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.zaimanhua.com/",
+      "route": "direct",
+      "title": "再漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://mangadex.org/",
+      "checked_at": "2026-12-09T05:07:29.027456+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://mangadex.org/edge/challenge?src=Lw",
+      "route": "direct",
+      "title": "MangaDex - Browser verification...",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://manhua.sfacg.com/",
+      "checked_at": "2026-12-09T05:07:29.202221+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://manhua.sfacg.com/",
+      "route": "direct",
+      "title": "漫画_在线漫画_日漫_海贼王漫画_彩漫_条漫_妖神记漫画-SF漫画每日更新",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://mhpic5.kingwar.cn/",
+      "checked_at": "2026-12-09T05:07:29.674916+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://mhpic5.kingwar.cn/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11002] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://mhpic6.kingwar.cn/",
+      "checked_at": "2026-12-09T05:07:29.695447+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://mhpic6.kingwar.cn/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11002] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://mikagogo.com/",
+      "checked_at": "2026-12-09T05:07:29.749877+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://mikagogo.com/",
+      "route": "direct",
+      "title": "米卡插画(MIKAGOGO) - 插画壁纸美图享不停~",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://mojoin.com/",
+      "checked_at": "2026-12-09T05:07:30.486335+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://mojoin.com/",
+      "route": "direct",
+      "title": "MOJOIN 線上漫畫、小說平台- 漫畫｜台灣免費原創漫畫線上看！",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://mycomic.com/",
+      "checked_at": "2026-12-09T05:07:30.596273+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 403,
+      "route": "system-proxy",
+      "final_url": "https://mycomic.com/",
+      "error": "HTTP Error 403: Forbidden",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "url": "https://namicomi.com/",
+      "checked_at": "2026-12-09T05:07:30.772222+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://namicomi.com/en",
+      "route": "direct",
+      "title": "NamiComi - Read Comics and Manga Online",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://nhentai.net/",
+      "checked_at": "2026-12-09T05:07:31.511663+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://nhentai.net/",
+      "error": "",
+      "title": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://noymanga.com/",
+      "checked_at": "2026-12-09T05:07:31.797478+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://noymanga.com/",
+      "route": "direct",
+      "title": "NoyAcg - 漫畫&同人誌社區",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://picaapi.picacomic.com/",
+      "checked_at": "2026-12-09T05:07:32.202231+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 400,
+      "route": "system-proxy",
+      "final_url": "https://picaapi.picacomic.com/",
+      "error": "HTTP Error 400: Bad Request",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 400,
+          "error": "HTTP Error 400: Bad Request"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
+      "checked_at": "2026-12-09T05:07:32.544213+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
+      "error": "",
+      "title": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://rawkuma.com/",
+      "checked_at": "2026-12-09T05:07:32.825800+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://rawkuma.com/",
+      "route": "direct",
+      "title": "Rawkuma - Read Raw Manga Online Free | High Quality Japanese Manga",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://res.xiaoqinre.com/",
+      "checked_at": "2026-12-09T05:07:33.589618+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://res.xiaoqinre.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://shonenjumpplus.com/",
+      "checked_at": "2026-12-09T05:07:33.709096+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://shonenjumpplus.com/",
+      "route": "direct",
+      "title": "少年ジャンプ＋｜人気オリジナル連載が全話無料！の最強WEBマンガ誌",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://so.77mh.nl/",
+      "checked_at": "2026-12-09T05:07:34.105946+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://so.77mh.nl/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'so.77mh.nl'. (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'so.77mh.nl'. (_ssl.c:1006)>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'so.77mh.nl'. (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://tw.manhuagui.com/",
+      "checked_at": "2026-12-09T05:07:36.775772+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://tw.manhuagui.com/",
+      "error": "",
+      "title": "在線看漫畫_颯漫樂畫_妃夕妍雪 - 看漫畫繁體版",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://umh5.com/",
+      "checked_at": "2026-12-09T05:07:37.563243+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://umh5.com/",
+      "error": "",
+      "title": "漫画屋-漫画大全-免费漫画在线看-最好看的漫画",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://v3api.idmzj.com/",
+      "checked_at": "2026-12-09T05:07:38.892997+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://v3api.idmzj.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.1kkk.com/",
+      "checked_at": "2026-12-09T05:07:40.435221+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.1kkk.com/",
+      "route": "direct",
+      "title": "极速漫画_在线漫画_为看漫画的人而生",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.2026copy.com/",
+      "checked_at": "2026-12-09T05:07:40.435221+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.2026copy.com/",
+      "error": "",
+      "title": "拷貝漫畫 - 海賊王 海贼王 哥布林殺手 哥布林杀手 漫畫 漫画 FGO FGO 東方 东方 艦娘 舰娘 同人志 本子 更新 全集 在綫漫畫 在线漫画 - 拷貝漫畫 拷贝漫画",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.2animx.com/",
+      "checked_at": "2026-12-09T05:07:41.353497+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.2animx.com/",
+      "error": "The read operation timed out",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "route": "system-proxy",
+          "error": "The read operation timed out"
+        }
+      ]
+    },
+    {
+      "url": "https://www.311s.com/",
+      "checked_at": "2026-12-09T05:07:41.743873+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.311s.com/",
+      "route": "direct",
+      "title": "免费漫画大全 | 更新最快最全的漫画站 | 漫画社",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.36mh.org/",
+      "checked_at": "2026-12-09T05:07:42.865992+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.36mh.org/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.8comic.com/",
+      "checked_at": "2026-12-09T05:07:43.046958+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.8comic.com/",
+      "error": "",
+      "title": "無限動漫 - 最新熱門免費動畫漫畫分享觀看",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.90mh.org/",
+      "checked_at": "2026-12-09T05:07:43.425506+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.90mh.org/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11004] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bilimanga.net/",
+      "checked_at": "2026-12-09T05:07:44.100560+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 403,
+      "route": "system-proxy",
+      "final_url": "https://www.bilimanga.net/",
+      "error": "HTTP Error 403: Forbidden",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 403,
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "url": "https://www.biqu8.xyz/",
+      "checked_at": "2026-12-09T05:07:44.124252+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "http-error",
+      "http_status": 400,
+      "route": "system-proxy",
+      "final_url": "https://www.biqu8.xyz/",
+      "error": "HTTP Error 400: Bad Request",
+      "attempts": [
+        {
+          "route": "direct",
+          "http_status": 400,
+          "error": "HTTP Error 400: Bad Request"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 400,
+          "error": "HTTP Error 400: Bad Request"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bukamh.com/",
+      "checked_at": "2026-12-09T05:07:44.533086+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.bukamh.com/",
+      "error": "<urlopen error _ssl.c:989: The handshake operation timed out>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error _ssl.c:989: The handshake operation timed out>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.bukamh.org/",
+      "checked_at": "2026-12-09T05:07:45.287722+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://2026-10-10.urldance.com/6d/?bukamh.org",
+      "route": "direct",
+      "title": "welcome",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.cartoonmad.com/",
+      "checked_at": "2026-12-09T05:07:46.127351+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.cartoonmad.com/",
+      "error": "",
+      "title": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.cimoc.top/cimoc/sourc/master/raw/sourceBaseUrl.json",
+      "checked_at": "2026-12-09T05:07:47.101252+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.cimoc.top/cimoc/sourc/master/raw/sourceBaseUrl.json",
+      "route": "direct",
+      "title": "",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.colamanga.com/",
+      "checked_at": "2026-12-09T05:07:47.174118+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.manjiemao.com/",
+      "route": "direct",
+      "title": "漫界猫 - 漫画探索",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.copy20.com/",
+      "checked_at": "2026-12-09T05:07:47.354532+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.copy20.com/",
+      "error": "",
+      "title": "拷貝漫畫 - 海賊王 海贼王 哥布林殺手 哥布林杀手 漫畫 漫画 FGO FGO 東方 东方 艦娘 舰娘 同人志 本子 更新 全集 在綫漫畫 在线漫画 - 拷貝漫畫 拷贝漫画",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.copy20.com/api/kb/web/searchbg/comics",
+      "checked_at": "2026-12-09T05:07:48.629309+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "not-found",
+      "http_status": 404,
+      "route": "system-proxy",
+      "final_url": "https://www.copy20.com/api/kb/web/searchbg/comics",
+      "error": "HTTP Error 404: Not Found",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "url": "https://www.creative-comic.tw/",
+      "checked_at": "2026-12-09T05:07:48.739275+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.creative-comic.tw/",
+      "error": "",
+      "title": "CCC追漫台",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.dashumanhua.com/",
+      "checked_at": "2026-12-09T05:07:49.305971+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.dashumanhua.com/",
+      "route": "direct",
+      "title": "大树漫画-优质人气漫画站-看下拉式漫画就在大树漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.dongman.la/",
+      "checked_at": "2026-12-09T05:07:49.555056+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.dongman.la/",
+      "route": "direct",
+      "title": "动漫啦，您最忠诚的漫画朋友",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.dongmanmanhua.cn/",
+      "checked_at": "2026-12-09T05:07:49.642307+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.dongmanmanhua.cn/",
+      "route": "direct",
+      "title": "咚漫漫画官网|咚咚手指 看看漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.dumanwu.org/",
+      "checked_at": "2026-12-09T05:07:49.823703+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.dumanwu.org/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.favcomic.com/",
+      "checked_at": "2026-12-09T05:07:50.135573+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.favcomic.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.feixuemh.com/",
+      "checked_at": "2026-12-09T05:07:50.368413+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.feixuemh.com/",
+      "route": "direct",
+      "title": "",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.haoduoman.com/",
+      "checked_at": "2026-12-09T05:07:50.759615+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.haoduoman.com/",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.haokantxt.com/",
+      "checked_at": "2026-12-09T05:07:50.780555+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.haokantxt.com/",
+      "route": "direct",
+      "title": "好看漫画排行榜｜基于漫友真实推荐的漫画库",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.ikmmh.com/",
+      "checked_at": "2026-12-09T05:07:50.896226+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.ikmmh.com/",
+      "route": "direct",
+      "title": "爱看漫-您的漫画宝藏库-免费在线漫画平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.imitui.com/",
+      "checked_at": "2026-12-09T05:07:51.281375+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.imitui.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.kanman.com/",
+      "checked_at": "2026-12-09T05:07:51.371618+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.kanman.com/",
+      "route": "direct",
+      "title": "穿越西元3000后漫画 斗罗大陆漫画 斗破苍穹漫画 漫画大全 看漫网 看漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.kawazhuyy.com/",
+      "checked_at": "2026-12-09T05:07:51.482148+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://2026-10-10.urldance.com/7d/?kawazhuyy.com",
+      "route": "direct",
+      "title": "welcome",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.kuaikanmanhua.com/",
+      "checked_at": "2026-12-09T05:07:51.520050+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.kuaikanmanhua.com/",
+      "route": "direct",
+      "title": "快看漫画_官方漫画_漫画大全免费在线观看",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.laimanhua88.com/",
+      "checked_at": "2026-12-09T05:07:52.037297+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://m.laimanhua88.com/",
+      "route": "direct",
+      "title": "�������ֻ���-���Ʋ������,���޴�½����,������ս,������,�Ƽ���������������160�ֻ�������������",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.liumanhua.com/",
+      "checked_at": "2026-12-09T05:07:52.228273+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.liumanhua.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [Errno 11001] getaddrinfo failed>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.lofter.com/",
+      "checked_at": "2026-12-09T05:07:52.565615+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.lofter.com/front/login",
+      "route": "direct",
+      "title": "LOFTER（乐乎） - 让兴趣，更有趣",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.manben.com/",
+      "checked_at": "2026-12-09T05:07:52.808449+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.manben.com/",
+      "route": "direct",
+      "title": "漫本_原创漫画发行平台_漫画_在线漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.mangabz.com/",
+      "checked_at": "2026-12-09T05:07:53.080643+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.mangabz.com/",
+      "error": "",
+      "title": "日本漫畫_在線漫畫閱讀第一站_mangabz",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.mangacopy.com/",
+      "checked_at": "2026-12-09T05:07:53.342392+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.mangacopy.com/",
+      "error": "",
+      "title": "拷貝漫畫 - 海賊王 海贼王 哥布林殺手 哥布林杀手 漫畫 漫画 FGO FGO 東方 东方 艦娘 舰娘 同人志 本子 更新 全集 在綫漫畫 在线漫画 - 拷貝漫畫 拷贝漫画",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.manhua666.cc/",
+      "checked_at": "2026-12-09T05:07:53.403593+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.manhua666.cc/",
+      "route": "direct",
+      "title": "安全检查",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.manhuagui.com/",
+      "checked_at": "2026-12-09T05:07:53.779180+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.manhuagui.com/",
+      "error": "",
+      "title": "在线看漫画_飒漫乐画_妃夕妍雪 - 看漫画",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.manhuauo.com/",
+      "checked_at": "2026-12-09T05:07:53.837815+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.manhuauo.com/",
+      "route": "direct",
+      "title": "喵趣漫画 - 喵趣漫画在线观看_专属漫画站_免费下拉式阅读",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.manhuayu88.com/",
+      "checked_at": "2026-12-09T05:07:54.043282+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.manhuayu88.com/",
+      "route": "direct",
+      "title": "漫画鱼 - 在线免费看漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.manmanapp.com/",
+      "checked_at": "2026-12-09T05:07:54.151093+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.manmanapp.com/",
+      "route": "direct",
+      "title": "漫漫漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.manwang.net/",
+      "checked_at": "2026-12-09T05:07:54.244174+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.manwang.net/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.maofly.com/",
+      "checked_at": "2026-12-09T05:07:54.276099+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.maofly.com/",
+      "route": "direct",
+      "title": "Redirecting...",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.mh160mh.com/",
+      "checked_at": "2026-12-09T05:07:54.348228+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.mh160mh.com/",
+      "route": "direct",
+      "title": "漫画160 - 斗破苍穹漫画,斗罗大陆漫画,咒术回战,海贼王,推荐爱漫画者上漫画160在线漫画网",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.mhua5.com/",
+      "checked_at": "2026-12-09T05:07:54.822709+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.mhua5.com/",
+      "route": "direct",
+      "title": "漫画屋-漫画大全-免费漫画在线看-最好看的漫画",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.mkzhan.com/",
+      "checked_at": "2026-12-09T05:07:54.927496+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.mkzhan.com/",
+      "route": "direct",
+      "title": "国内原创在线漫画平台_好看的漫画大全 - 漫客栈",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.pixiv.net/",
+      "checked_at": "2026-12-09T05:07:55.123786+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.pixiv.net/",
+      "error": "",
+      "title": "イラスト・マンガ・小説 作品コミュニケーションサービス [pixiv(ピクシブ)]",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.qimanwu.org/",
+      "checked_at": "2026-12-09T05:07:55.327897+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.qimanwu.org/",
+      "error": "",
+      "title": "澄珺小说_小说专区_全本免费",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.qimiaomh.com/",
+      "checked_at": "2026-12-09T05:07:56.026597+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.qimiaomh.com/",
+      "route": "direct",
+      "title": "Redirecting...",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.sunday-webry.com/",
+      "checked_at": "2026-12-09T05:07:56.828941+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.sunday-webry.com/",
+      "route": "direct",
+      "title": "サンデーうぇぶり",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.ttkmh.com/",
+      "checked_at": "2026-12-09T05:07:56.883178+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "network-error",
+      "http_status": null,
+      "route": "system-proxy",
+      "final_url": "https://www.ttkmh.com/",
+      "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10061] 由于目标计算机积极拒绝，无法连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "error": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)>"
+        }
+      ]
+    },
+    {
+      "url": "https://www.tuho123.com/",
+      "checked_at": "2026-12-09T05:07:58.112117+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://2026-10-10.urldance.com/7d/?tuho123.com",
+      "route": "direct",
+      "title": "welcome",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.tuku.cc/",
+      "checked_at": "2026-12-09T05:07:58.870667+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.tuku.cc/",
+      "route": "direct",
+      "title": "图库漫画-在线漫画-免费日韩漫画在线阅读平台",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.udm123.com/",
+      "checked_at": "2026-12-09T05:08:01.060319+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.udm123.com/",
+      "route": "direct",
+      "title": "Redirecting...",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.webtoons.com/zh-hant/",
+      "checked_at": "2026-12-09T05:08:01.749140+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.webtoons.com/zh-hant/",
+      "route": "direct",
+      "title": "无法显示此网页",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.wmh1234.com/",
+      "checked_at": "2026-12-09T05:08:02.293125+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.wmh1234.com/",
+      "route": "direct",
+      "title": "在线漫画、热门排行与最新更新 - 漫画1234网",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.wnacg.com/",
+      "checked_at": "2026-12-09T05:08:02.678064+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.wnacg.com/",
+      "error": "",
+      "title": "紳士漫畫-專註分享漢化本子&#124;邪惡漫畫",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.xmanhua.com/",
+      "checked_at": "2026-12-09T05:08:03.196576+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.xmanhua.com/",
+      "error": "",
+      "title": "日本漫畫_在線漫畫閱讀第一站_xmanhua",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.yymanhua.com/",
+      "checked_at": "2026-12-09T05:08:03.542199+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://www.yymanhua.com/",
+      "error": "",
+      "title": "日本漫畫_在線漫畫閱讀第一站_yymanhua",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error [WinError 10054] 远程主机强迫关闭了一个现有的连接。>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.zazhimi.net/",
+      "checked_at": "2026-12-09T05:08:05.357888+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.zazhimi.net/",
+      "route": "direct",
+      "title": "我是Zazhimi–潮流娱乐自媒体",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://www.zerobywdlss.com/",
+      "checked_at": "2026-12-09T05:08:05.439542+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://www.zerobywdlss.com/",
+      "route": "direct",
+      "title": "Redirecting...",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://xkcd.tw/",
+      "checked_at": "2026-12-09T05:08:06.254608+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "direct-http-reachable",
+      "http_status": 200,
+      "final_url": "https://xkcd.tw/",
+      "route": "direct",
+      "title": "首頁 - xkcd 中文翻譯",
+      "error": "",
+      "attempts": [
+        {
+          "route": "direct",
+          "status": "direct-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://xmanhua.com/",
+      "checked_at": "2026-12-09T05:08:06.480831+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://xmanhua.com/",
+      "error": "",
+      "title": "日本漫畫_在線漫畫閱讀第一站_xmanhua",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    },
+    {
+      "url": "https://yande.re/",
+      "checked_at": "2026-12-09T05:08:06.504045+00:00",
+      "geography": "execution-host; country-not-independently-verified",
+      "status": "proxy-http-reachable",
+      "http_status": 200,
+      "route": "system-proxy",
+      "final_url": "https://yande.re/post",
+      "error": "",
+      "title": "/ | yande.re",
+      "attempts": [
+        {
+          "route": "direct",
+          "error": "<urlopen error timed out>"
+        },
+        {
+          "route": "system-proxy",
+          "status": "proxy-http-reachable",
+          "http_status": 200
+        }
+      ]
+    }
+  ]
+}

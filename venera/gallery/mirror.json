@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Buon Dua",
+    "key": "buondua",
+    "version": "1.2.0",
+    "fileName": "buondua.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "CosBlay",
+    "key": "cosblay",
+    "version": "1.0.0",
+    "fileName": "cosblay.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosblay.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "CosplayRule34",
+    "key": "cosplayrule34",
+    "version": "1.0.0",
+    "fileName": "cosplayrule34.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplayrule34.js",
+    "description": "成人 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "CosplayTele",
+    "key": "cosplaytele",
+    "version": "1.7.0",
+    "fileName": "cosplaytele.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/cosplaytele.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Everia Club",
+    "key": "everiaclub",
+    "version": "1.1.0",
+    "fileName": "everiaclub.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/everiaclub.js",
+    "description": "成人 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "FoamGirl",
+    "key": "foamgirl",
+    "version": "1.2.2",
+    "fileName": "foamgirl.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/foamgirl.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "4KHD",
+    "key": "fourkhd",
+    "version": "2.0.7",
+    "fileName": "fourkhd.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/4khd.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "4KHD Cosplay",
+    "key": "fourkhd_cosplay",
+    "version": "2.0.0",
+    "fileName": "fourkhd_cosplay.js",
+    "url": "https://cdn.jsdmirror.com/gh/6678670jsy/venera-sources@ec8383dc51c3b13be2dfb9f4576c3edb57629704/4khd_cosplay.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "闺秀网",
+    "key": "guixiu_pic",
+    "version": "1.2.0",
+    "fileName": "guixiu_pic.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/guixiu.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "JJCOS",
+    "key": "jjcos",
+    "version": "1.3.0",
+    "fileName": "jjcos.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/jjcos.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Kiutaku",
+    "key": "kiutaku",
+    "version": "1.1.0",
+    "fileName": "kiutaku.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/kiutaku.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "LOFTER 同人图文",
+    "key": "lofter",
+    "version": "1.0.1",
+    "fileName": "lofter.js",
+    "url": "https://cdn.jsdmirror.com/gh/hgnbh/sw@4f1cff24024ab591d245d9a8f01a9cb1c60f6803/lofter.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 画廊／写真／插画 / 检查主机直连有响应；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "Mitaku",
+    "key": "mitaku",
+    "version": "1.0.0",
+    "fileName": "mitaku.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/mitaku.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Ososedki",
+    "key": "ososedki",
+    "version": "1.1.1",
+    "fileName": "ososedki.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/ososedki.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "美女图库",
+    "key": "pic12345",
+    "version": "1.0.1",
+    "fileName": "pic12345.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/pic12345.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Pixiv",
+    "key": "pixiv",
+    "version": "1.9.0",
+    "fileName": "pixiv.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/pixiv.js",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机代理有响应；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "TWOIMG 美女",
+    "key": "twoimg_people",
+    "version": "1.1.1",
+    "fileName": "twoimg_people.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/twoimg.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "V2PH",
+    "key": "v2ph",
+    "version": "1.2.0",
+    "fileName": "v2ph.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/v2ph.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Xiutaku",
+    "key": "xiutaku",
+    "version": "1.2.0",
+    "fileName": "xiutaku.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/xiutaku.js",
+    "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "yande.re",
+    "key": "yandere",
+    "version": "4.9.3",
+    "fileName": "yandere.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机代理有响应；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.6.0"
+  }
+]

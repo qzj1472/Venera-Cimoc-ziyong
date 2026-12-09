@@ -1,0 +1,11 @@
+[
+  {
+    "name": "NAVER WEBTOON 韩文原文",
+    "key": "naver_webtoon_ko",
+    "version": "1.0.0",
+    "fileName": "naver_webtoon_ko.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/naver_webtoon_ko.js",
+    "description": "国际／其他语言 / 韩文／生肉候选 / 混合分级 / 检查主机直连有响应；来源 qzj1472/Venera-Cimoc-ziyong；阅读未验收",
+    "minAppVersion": "1.6.3"
+  }
+]

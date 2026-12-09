@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Komiic",
+    "key": "Komiic",
+    "version": "1.0.8",
+    "fileName": "Komiic.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/komiic_dual.js",
+    "description": "中文 / 国际／其他语言 / 分级未确认 / 检查主机代理有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Asura Scans",
+    "key": "asura_scans",
+    "version": "1.3.0",
+    "fileName": "asura_scans.js",
+    "url": "https://cdn.jsdmirror.com/gh/Micqiyue/venera-sources@cee408d01603fd2466eefd66bbd2084218862965/asura_scans.js",
+    "description": "国际／其他语言 / 分级未确认；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "CCC追漫台",
+    "key": "ccc",
+    "version": "1.0.1",
+    "fileName": "ccc.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ccc.js",
+    "description": "中文 / 国际／其他语言 / 分级未确认 / 检查主机代理有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "カドコミ",
+    "key": "comic_walker",
+    "version": "1.0.1",
+    "fileName": "comic_walker.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comic_walker.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Comic Fury 中文",
+    "key": "comicfury",
+    "version": "1.0.0",
+    "fileName": "comicfury.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/comicfury.js",
+    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "comick",
+    "key": "comick",
+    "version": "1.2.0",
+    "fileName": "comick.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comick.js",
+    "description": "国际／其他语言 / 混合分级；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "CxC",
+    "key": "cxc",
+    "version": "1.0.3",
+    "fileName": "cxc.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/cxc.js",
+    "description": "中文 / 国际／其他语言 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "ehentai",
+    "key": "ehentai",
+    "version": "1.2.0",
+    "fileName": "ehentai.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@a04e05591f7832f7166d6660546613c114d6738a/ehentai.js",
+    "description": "国际／其他语言 / 成人 / 检查主机代理有响应；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.5.3"
+  },
+  {
+    "name": "GlobalComix 中文",
+    "key": "globalcomix",
+    "version": "1.0.0",
+    "fileName": "globalcomix.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/globalcomix.js",
+    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机代理有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "HentaiFox 系列",
+    "key": "hentaifox",
+    "version": "1.0.0",
+    "fileName": "hentaifox.js",
+    "url": "https://cdn.jsdmirror.com/gh/hgnbh/sw@4f1cff24024ab591d245d9a8f01a9cb1c60f6803/hentaifox.js",
+    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
+    "name": "hitomi.la",
+    "key": "hitomi",
+    "version": "1.1.2",
+    "fileName": "hitomi.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/hitomi.js",
+    "description": "国际／其他语言 / 成人 / 检查主机代理有响应；来源 venera-app/venera-configs；阅读未验收",
+    "minAppVersion": "1.4.6"
+  },
+  {
+    "name": "Manga18FX",
+    "key": "manga18fx",
+    "version": "1.0.2",
+    "fileName": "manga18fx.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/raw_comic/manga18fx.js",
+    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "MangaDex",
+    "key": "manga_dex",
+    "version": "1.1.1",
+    "fileName": "manga_dex.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga_dex.js",
+    "description": "国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "MangaForFree",
+    "key": "mangaforfree",
+    "version": "0.7.4",
+    "fileName": "mangaforfree.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/raw_comic/mangaforfree.js",
+    "description": "国际／其他语言 / 成人；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "MangaRaw",
+    "key": "mangaraw",
+    "version": "1.0.0",
+    "fileName": "mangaraw.js",
+    "url": "https://cdn.jsdmirror.com/gh/LX7kM9/venera-configs@c4cfdc2c6dfdc6961aca03a07b3d3a101076da1b/mangaraw.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 混合分级；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "NamiComi 中文",
+    "key": "namicomi",
+    "version": "1.0.0",
+    "fileName": "namicomi.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/namicomi.js",
+    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "NAVER WEBTOON 韩文原文",
+    "key": "naver_webtoon_ko",
+    "version": "1.0.0",
+    "fileName": "naver_webtoon_ko.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/naver_webtoon_ko.js",
+    "description": "国际／其他语言 / 韩文／生肉候选 / 混合分级 / 检查主机直连有响应；来源 qzj1472/Venera-Cimoc-ziyong；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "nhentai",
+    "key": "nhentai",
+    "version": "1.1.2",
+    "fileName": "nhentai.js",
+    "url": "https://cdn.jsdmirror.com/gh/maplessovo/venera-configs@e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
+    "description": "国际／其他语言 / 成人 / 检查主机代理有响应；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Pixiv",
+    "key": "pixiv",
+    "version": "1.9.0",
+    "fileName": "pixiv.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/pixiv.js",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机代理有响应；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Rawkuma",
+    "key": "rawkuma",
+    "version": "1.1.0",
+    "fileName": "rawkuma.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rawkuma.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "少年ジャンプ＋",
+    "key": "shonen_jump_plus",
+    "version": "1.2.0",
+    "fileName": "shonen_jump_plus.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/shonen_jump_plus.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "サンデーうぇぶり",
+    "key": "sunday_webry",
+    "version": "1.0.0",
+    "fileName": "sunday_webry.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/sunday_webry.js",
+    "description": "国际／其他语言 / 日文／生肉候选 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Toomics 玩漫（繁中）",
+    "key": "toomics",
+    "version": "1.0.0",
+    "fileName": "toomics.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/toomics.js",
+    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机代理有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "LINE WEBTOON",
+    "key": "webtoons_zh_hant",
+    "version": "1.0.0",
+    "fileName": "webtoons_zh_hant.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/webtoons_zh_hant.js",
+    "description": "中文 / 国际／其他语言 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "xkcd 中文",
+    "key": "xkcd",
+    "version": "1.0.2",
+    "fileName": "xkcd.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/xkcd.js",
+    "description": "中文 / 国际／其他语言 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
+    "name": "yande.re",
+    "key": "yandere",
+    "version": "4.9.3",
+    "fileName": "yandere.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机代理有响应；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.6.0"
+  }
+]
