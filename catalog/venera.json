@@ -21,7 +21,7 @@
     "homepage_status": "network-error",
     "homepage_check": {
       "url": "https://gfmh.app/",
-      "checked_at": "2026-12-09T05:15:00.095605+00:00",
+      "checked_at": "2026-12-10T16:54:49.656672+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -67,7 +67,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://komiic.com/",
-      "checked_at": "2026-12-09T05:15:02.173267+00:00",
+      "checked_at": "2026-12-10T16:54:50.527206+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -114,7 +114,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.manhuagui.com/",
-      "checked_at": "2026-12-09T05:15:17.960160+00:00",
+      "checked_at": "2026-12-10T16:55:05.843918+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -254,7 +254,7 @@
     "repository": "handahao666-boop/venera_comic_source",
     "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baihehui.js",
     "upstream_sha256": "ba1520f9cad1d0d960d8c0d5520c5db02d874e809e1e59c7fe41f43c474c7ccf",
-    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baihehui.js",
+    "published_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/baihehui.js",
     "published_sha256": "ba1520f9cad1d0d960d8c0d5520c5db02d874e809e1e59c7fe41f43c474c7ccf",
     "distribution": "upstream-link; no-third-party-code-republication",
     "classification_evidence": "upstream metadata; unknown fields retained"
@@ -281,7 +281,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://cn.webmota.com/",
-      "checked_at": "2026-12-09T05:14:55.904669+00:00",
+      "checked_at": "2026-12-10T16:54:47.904435+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -324,22 +324,24 @@
       "china",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://comic.bh3.com/",
-      "checked_at": "2026-12-09T05:14:56.168965+00:00",
+      "checked_at": "2026-12-10T16:54:48.147356+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "network-error",
-      "http_status": null,
-      "route": "direct",
+      "status": "direct-http-reachable",
+      "http_status": 200,
       "final_url": "https://comic.bh3.com/",
-      "error": "<urlopen error timed out>",
+      "route": "direct",
+      "title": "《崩坏3》IP站",
+      "error": "",
       "attempts": [
         {
           "route": "direct",
-          "error": "<urlopen error timed out>"
+          "status": "direct-http-reachable",
+          "http_status": 200
         }
       ]
     },
@@ -434,7 +436,7 @@
     "homepage_status": "network-error",
     "homepage_check": {
       "url": "https://www.bukamh.com/",
-      "checked_at": "2026-12-09T05:15:12.538029+00:00",
+      "checked_at": "2026-12-10T16:54:59.166611+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -508,7 +510,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.creative-comic.tw/",
-      "checked_at": "2026-12-09T05:15:13.539911+00:00",
+      "checked_at": "2026-12-10T16:55:00.085520+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -556,7 +558,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://comic-walker.com/",
-      "checked_at": "2026-12-09T05:14:55.994183+00:00",
+      "checked_at": "2026-12-10T16:54:48.121515+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -603,7 +605,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.8comic.com/",
-      "checked_at": "2026-12-09T05:15:12.097162+00:00",
+      "checked_at": "2026-12-10T16:54:58.835319+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -651,7 +653,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://comicfury.com/",
-      "checked_at": "2026-12-09T05:14:58.528055+00:00",
+      "checked_at": "2026-12-10T16:54:49.283538+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -728,7 +730,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.mangacopy.com/",
-      "checked_at": "2026-12-09T05:15:17.329192+00:00",
+      "checked_at": "2026-12-10T16:55:05.155106+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -775,7 +777,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.mangacopy.com/",
-      "checked_at": "2026-12-09T05:15:17.329192+00:00",
+      "checked_at": "2026-12-10T16:55:05.155106+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -907,7 +909,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://cxc.today/",
-      "checked_at": "2026-12-09T05:14:59.371616+00:00",
+      "checked_at": "2026-12-10T16:54:49.321115+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -954,7 +956,7 @@
     "homepage_status": "http-error",
     "homepage_check": {
       "url": "https://2cycomic.com/",
-      "checked_at": "2026-12-09T05:14:54.108510+00:00",
+      "checked_at": "2026-12-10T16:54:46.077348+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -1003,7 +1005,7 @@
     "repository": "handahao666-boop/venera_comic_source",
     "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dm5.js",
     "upstream_sha256": "7dee44268278d65e2dd42b886edf3473cfc09bbfbc713ed1348dca39e25ff5dc",
-    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/dm5.js",
+    "published_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/dm5.js",
     "published_sha256": "7dee44268278d65e2dd42b886edf3473cfc09bbfbc713ed1348dca39e25ff5dc",
     "distribution": "upstream-link; no-third-party-code-republication",
     "classification_evidence": "upstream metadata; unknown fields retained"
@@ -1030,7 +1032,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.dongman.la/",
-      "checked_at": "2026-12-09T05:15:13.662095+00:00",
+      "checked_at": "2026-12-10T16:55:00.614186+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1078,7 +1080,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.dongmanmanhua.cn/",
-      "checked_at": "2026-12-09T05:15:13.957172+00:00",
+      "checked_at": "2026-12-10T16:55:00.735608+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1125,7 +1127,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://e-hentai.org/",
-      "checked_at": "2026-12-09T05:15:00.068250+00:00",
+      "checked_at": "2026-12-10T16:54:49.621388+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1200,7 +1202,7 @@
     "homepage_status": "network-error",
     "homepage_check": {
       "url": "https://www.favcomic.com/",
-      "checked_at": "2026-12-09T05:15:14.603317+00:00",
+      "checked_at": "2026-12-10T16:55:01.436573+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1387,7 +1389,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://globalcomix.com/",
-      "checked_at": "2026-12-09T05:15:00.548761+00:00",
+      "checked_at": "2026-12-10T16:54:49.812103+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1522,7 +1524,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.haokantxt.com/",
-      "checked_at": "2026-12-09T05:15:14.848331+00:00",
+      "checked_at": "2026-12-10T16:55:01.688867+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1569,7 +1571,7 @@
     "homepage_status": "network-error",
     "homepage_check": {
       "url": "https://m.happymh.com/",
-      "checked_at": "2026-12-09T05:15:04.525700+00:00",
+      "checked_at": "2026-12-10T16:54:52.181435+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1614,7 +1616,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://h-comic.com/",
-      "checked_at": "2026-12-09T05:15:00.713417+00:00",
+      "checked_at": "2026-12-10T16:54:49.868121+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1751,7 +1753,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://hitomi.la/",
-      "checked_at": "2026-12-09T05:15:01.508581+00:00",
+      "checked_at": "2026-12-10T16:54:50.024613+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1798,7 +1800,7 @@
     "homepage_status": "http-error",
     "homepage_check": {
       "url": "https://www.ikmmh.com/",
-      "checked_at": "2026-12-09T05:15:15.157094+00:00",
+      "checked_at": "2026-12-10T16:55:02.532221+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -1844,7 +1846,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://m.kanman.com/",
-      "checked_at": "2026-12-09T05:15:04.539266+00:00",
+      "checked_at": "2026-12-10T16:54:52.206035+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1921,7 +1923,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.1kkk.com/",
-      "checked_at": "2026-12-09T05:15:10.945872+00:00",
+      "checked_at": "2026-12-10T16:54:57.774254+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2171,7 +2173,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.kuaikanmanhua.com/",
-      "checked_at": "2026-12-09T05:15:15.759150+00:00",
+      "checked_at": "2026-12-10T16:55:03.527517+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2279,7 +2281,7 @@
     "repository": "handahao666-boop/venera_comic_source",
     "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
     "upstream_sha256": "51450326c6bff18d8fde7744aff9d822e2341908c4863fd7c48af28ce42f9ac7",
-    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
+    "published_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/lizimh.js",
     "published_sha256": "51450326c6bff18d8fde7744aff9d822e2341908c4863fd7c48af28ce42f9ac7",
     "distribution": "upstream-link; no-third-party-code-republication",
     "classification_evidence": "upstream metadata; unknown fields retained"
@@ -2308,7 +2310,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.lofter.com/",
-      "checked_at": "2026-12-09T05:15:16.078922+00:00",
+      "checked_at": "2026-12-10T16:55:04.528670+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2355,7 +2357,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.manben.com/",
-      "checked_at": "2026-12-09T05:15:16.727091+00:00",
+      "checked_at": "2026-12-10T16:55:04.981820+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2462,7 +2464,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://mangadex.org/",
-      "checked_at": "2026-12-09T05:15:07.445065+00:00",
+      "checked_at": "2026-12-10T16:54:54.678564+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2509,7 +2511,7 @@
     "repository": "handahao666-boop/venera_comic_source",
     "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mangabz.js",
     "upstream_sha256": "4beecb5beefc38a78944c31ddca95161d235455912b80d3af3bb69f2e59bc418",
-    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mangabz.js",
+    "published_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mangabz.js",
     "published_sha256": "4beecb5beefc38a78944c31ddca95161d235455912b80d3af3bb69f2e59bc418",
     "distribution": "upstream-link; no-third-party-code-republication",
     "classification_evidence": "upstream metadata; unknown fields retained"
@@ -2597,7 +2599,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "http://www.manhuapi.cc/",
-      "checked_at": "2026-12-09T05:14:52.127701+00:00",
+      "checked_at": "2026-12-10T16:54:44.320856+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2674,7 +2676,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.311s.com/",
-      "checked_at": "2026-12-09T05:15:11.322563+00:00",
+      "checked_at": "2026-12-10T16:54:58.582913+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2721,7 +2723,7 @@
     "homepage_status": "http-error",
     "homepage_check": {
       "url": "https://www.manhuauo.com/",
-      "checked_at": "2026-12-09T05:15:18.201409+00:00",
+      "checked_at": "2026-12-10T16:55:05.988345+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -2767,7 +2769,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.mhua5.com/",
-      "checked_at": "2026-12-09T05:15:18.670767+00:00",
+      "checked_at": "2026-12-10T16:55:07.421248+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2847,7 +2849,7 @@
     "repository": "handahao666-boop/venera_comic_source",
     "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwaba_fixed_v113.js",
     "upstream_sha256": "5fc159d25409de31d43af7036b4aad36c4ae2229b423a49cef205fa8f3916eeb",
-    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwaba_fixed_v113.js",
+    "published_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manwaba_fixed_v113.js",
     "published_sha256": "5fc159d25409de31d43af7036b4aad36c4ae2229b423a49cef205fa8f3916eeb",
     "distribution": "upstream-link; no-third-party-code-republication",
     "classification_evidence": "upstream metadata; unknown fields retained"
@@ -2874,7 +2876,7 @@
     "homepage_status": "network-error",
     "homepage_check": {
       "url": "https://www.manwang.net/",
-      "checked_at": "2026-12-09T05:15:18.519580+00:00",
+      "checked_at": "2026-12-10T16:55:06.720832+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -2919,7 +2921,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://m.wmh1234.com/",
-      "checked_at": "2026-12-09T05:15:06.459689+00:00",
+      "checked_at": "2026-12-10T16:54:54.151833+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2966,7 +2968,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.mh160mh.com/",
-      "checked_at": "2026-12-09T05:15:18.618370+00:00",
+      "checked_at": "2026-12-10T16:55:07.001766+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3044,13 +3046,13 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "http://www.4399manhua.com/",
-      "checked_at": "2026-12-09T05:14:51.244899+00:00",
+      "checked_at": "2026-12-10T16:54:42.543636+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
       "final_url": "http://www.4399manhua.com/",
       "route": "direct",
-      "title": "4399漫画网 - 国内领先的漫画在线--",
+      "title": "",
       "error": "",
       "attempts": [
         {
@@ -3091,7 +3093,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://mikagogo.com/",
-      "checked_at": "2026-12-09T05:15:08.689270+00:00",
+      "checked_at": "2026-12-10T16:54:55.468758+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3167,7 +3169,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.mkzhan.com/",
-      "checked_at": "2026-12-09T05:15:18.805204+00:00",
+      "checked_at": "2026-12-10T16:55:07.548654+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3211,7 +3213,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://mojoin.com/",
-      "checked_at": "2026-12-09T05:15:08.973647+00:00",
+      "checked_at": "2026-12-10T16:54:56.251392+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3316,7 +3318,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://namicomi.com/",
-      "checked_at": "2026-12-09T05:15:09.304571+00:00",
+      "checked_at": "2026-12-10T16:54:56.460207+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3364,7 +3366,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://comic.naver.com/",
-      "checked_at": "2026-12-09T05:14:58.329397+00:00",
+      "checked_at": "2026-12-10T16:54:48.899565+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3411,7 +3413,7 @@
     "homepage_status": "http-error",
     "homepage_check": {
       "url": "https://nhentai.net/",
-      "checked_at": "2026-12-09T05:15:09.359151+00:00",
+      "checked_at": "2026-12-10T16:54:56.575996+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -3484,7 +3486,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://noymanga.com/",
-      "checked_at": "2026-12-09T05:15:09.418184+00:00",
+      "checked_at": "2026-12-10T16:54:56.657345+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3587,7 +3589,7 @@
     "homepage_status": "http-error",
     "homepage_check": {
       "url": "https://picaapi.picacomic.com/",
-      "checked_at": "2026-12-09T05:15:09.477654+00:00",
+      "checked_at": "2026-12-10T16:54:56.861225+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 400,
@@ -3632,7 +3634,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.pixiv.net/",
-      "checked_at": "2026-12-09T05:15:18.859122+00:00",
+      "checked_at": "2026-12-10T16:55:07.787825+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3680,7 +3682,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://m.ac.qq.com/",
-      "checked_at": "2026-12-09T05:15:03.047849+00:00",
+      "checked_at": "2026-12-10T16:54:50.793699+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3728,7 +3730,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://rawkuma.com/",
-      "checked_at": "2026-12-09T05:15:09.614420+00:00",
+      "checked_at": "2026-12-10T16:54:56.894929+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3775,7 +3777,7 @@
     "homepage_status": "not-found",
     "homepage_check": {
       "url": "https://m.2024manga.com/",
-      "checked_at": "2026-12-09T05:15:02.821871+00:00",
+      "checked_at": "2026-12-10T16:54:50.719883+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "not-found",
       "http_status": 404,
@@ -3821,7 +3823,7 @@
     "homepage_status": "not-found",
     "homepage_check": {
       "url": "http://m.remenmanhua.com/",
-      "checked_at": "2026-12-09T05:14:50.671433+00:00",
+      "checked_at": "2026-12-10T16:54:41.913143+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "not-found",
       "http_status": 404,
@@ -3898,7 +3900,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://manhua.sfacg.com/",
-      "checked_at": "2026-12-09T05:15:07.454890+00:00",
+      "checked_at": "2026-12-10T16:54:54.870271+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3946,7 +3948,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://shonenjumpplus.com/",
-      "checked_at": "2026-12-09T05:15:10.096028+00:00",
+      "checked_at": "2026-12-10T16:54:57.144515+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -3993,7 +3995,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://m.sisimanhua.com/",
-      "checked_at": "2026-12-09T05:15:06.088463+00:00",
+      "checked_at": "2026-12-10T16:54:53.679322+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -4040,7 +4042,7 @@
     "homepage_status": "network-error",
     "homepage_check": {
       "url": "https://www.liumanhua.com/",
-      "checked_at": "2026-12-09T05:15:16.024358+00:00",
+      "checked_at": "2026-12-10T16:55:04.482597+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -4086,7 +4088,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.sunday-webry.com/",
-      "checked_at": "2026-12-09T05:15:19.844874+00:00",
+      "checked_at": "2026-12-10T16:55:08.211501+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -4134,7 +4136,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://comic.hypergryph.com/",
-      "checked_at": "2026-12-09T05:14:56.738415+00:00",
+      "checked_at": "2026-12-10T16:54:48.312453+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -4182,7 +4184,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://global.toomics.com/",
-      "checked_at": "2026-12-09T05:15:00.149432+00:00",
+      "checked_at": "2026-12-10T16:54:49.737605+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -4229,7 +4231,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.tuku.cc/",
-      "checked_at": "2026-12-09T05:15:20.110817+00:00",
+      "checked_at": "2026-12-10T16:55:08.567797+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -4333,7 +4335,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.webtoons.com/zh-hant/",
-      "checked_at": "2026-12-09T05:15:20.234391+00:00",
+      "checked_at": "2026-12-10T16:55:09.478448+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -4353,7 +4355,7 @@
     "repository": "handahao666-boop/venera_comic_source",
     "upstream_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/webtoons_zh_hant.js",
     "upstream_sha256": "d4bc4b0641af7533e2a7ca1bd358c099ce2844a57721f256b9e8c42a3664bfb6",
-    "published_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/webtoons_zh_hant.js",
+    "published_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/webtoons_zh_hant.js",
     "published_sha256": "d4bc4b0641af7533e2a7ca1bd358c099ce2844a57721f256b9e8c42a3664bfb6",
     "distribution": "upstream-link; no-third-party-code-republication",
     "classification_evidence": "LINE WEBTOON繁体中文区域"
@@ -4410,7 +4412,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.wnacg.com/",
-      "checked_at": "2026-12-09T05:15:21.589153+00:00",
+      "checked_at": "2026-12-10T16:55:10.009705+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -4486,7 +4488,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://xkcd.tw/",
-      "checked_at": "2026-12-09T05:15:22.137144+00:00",
+      "checked_at": "2026-12-10T16:55:11.398262+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -4533,7 +4535,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.xmanhua.com/",
-      "checked_at": "2026-12-09T05:15:21.704381+00:00",
+      "checked_at": "2026-12-10T16:55:10.161832+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -4579,7 +4581,7 @@
     "homepage_status": "network-error",
     "homepage_check": {
       "url": "https://yande.re/",
-      "checked_at": "2026-12-09T05:15:22.813179+00:00",
+      "checked_at": "2026-12-10T16:55:11.511241+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -4714,7 +4716,7 @@
     "homepage_status": "direct-http-reachable",
     "homepage_check": {
       "url": "https://www.zazhimi.net/",
-      "checked_at": "2026-12-09T05:15:21.936143+00:00",
+      "checked_at": "2026-12-10T16:55:10.804389+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,

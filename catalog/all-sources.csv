@@ -77,7 +77,7 @@ a5264363df8a272057c281a2,CxC,Venera,handahao666-boop/venera_comic_source,cxc,htt
 666c04520d713501788d8737,サンデーうぇぶり,Venera,handahao666-boop/venera_comic_source,sunday_webry,https://www.sunday-webry.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 dda61bdccd2a6c1d1bea0d83,栗子漫画,Venera,handahao666-boop/venera_comic_source,lizimh,https://mh.lizimh.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
 07d1efe5b4e7544ffba485be,xkcd 中文,Venera,handahao666-boop/venera_comic_source,xkcd,https://xkcd.tw,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-fca9f387d481624ca8505649,《崩坏3》IP站,Venera,handahao666-boop/venera_comic_source,bh3,https://comic.bh3.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+fca9f387d481624ca8505649,《崩坏3》IP站,Venera,handahao666-boop/venera_comic_source,bh3,https://comic.bh3.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 c25d15890d2517d479b7ce5b,漫画社,Venera,handahao666-boop/venera_comic_source,manhuashe,https://www.311s.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 2f35915f1e4b40a93f99988e,杂志迷,Venera,handahao666-boop/venera_comic_source,zazhimi,https://www.zazhimi.net,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 a89972e6d8f95844f292b0fd,泰拉记事社,Venera,handahao666-boop/venera_comic_source,terrahistoricus,https://comic.hypergryph.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3249,7 +3249,7 @@ e883d0de32dbbdc7ff074659,ACGN,Mihon,keiyoushi/extensions-source,4112040754654708
 644a3b07d636e561a034322d,巴卡漫画,Mihon,keiyoushi/extensions-source,3712194609356981776,https://miwumh.com,"[""zh""]",adult,"[""all"", ""chinese"", ""adult"", ""verification""]",needs-browser-verification,reference-only; not-compatible-with-target-clients
 773fed5c4395b41a45eeec90,包子漫画,Mihon,keiyoushi/extensions-source,5724751873601868259,https://cn.baozimh.com,"[""zh""]",safe,"[""all"", ""chinese"", ""safe"", ""attention""]",http-error,reference-only; not-compatible-with-target-clients
 181a5b299b49f9700ce66bba,GoDa漫画,Mihon,keiyoushi/extensions-source,774030471139699415,https://baozimh.org,"[""zh""]",safe,"[""all"", ""chinese"", ""safe"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
-7c5943781fae282b5b8dbf5b,《崩坏3》IP站,Mihon,keiyoushi/extensions-source,5943234929466346733,https://comic.bh3.com,"[""zh""]",safe,"[""all"", ""chinese"", ""safe"", ""attention""]",network-error,reference-only; not-compatible-with-target-clients
+7c5943781fae282b5b8dbf5b,《崩坏3》IP站,Mihon,keiyoushi/extensions-source,5943234929466346733,https://comic.bh3.com,"[""zh""]",safe,"[""all"", ""chinese"", ""safe"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
 f41225d588c42032313d5c97,哔咔漫画 (unoriginal),Mihon,keiyoushi/extensions-source,8976260719331701966,https://m.bikamanhua.com,"[""zh""]",safe,"[""all"", ""chinese"", ""safe"", ""attention""]",network-error,reference-only; not-compatible-with-target-clients
 89852d963415da2064b790ad,哔哩哔哩漫画,Mihon,keiyoushi/extensions-source,3561131545129718586,https://manga.bilibili.com,"[""zh""]",safe,"[""all"", ""chinese"", ""safe"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
 55d00bf4bf30de01df5026d2,嗶哩漫畫,Mihon,keiyoushi/extensions-source,7289707411592168382,https://www.bilimanga.net,"[""zh""]",mixed,"[""all"", ""chinese"", ""mixed"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
@@ -3337,18 +3337,18 @@ a784b32139a95006a1b0811f,TTKANMANHUA,Cimoc-config,cimoc-miuscapp,TTKANMANHUA,htt
 1411f1674e68f125dc82ec8a,YYMANHUA,Cimoc-config,cimoc-miuscapp,YYMANHUA,https://www.yymanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 6dd9902b6f4c0734769ff9cd,MANHUAYU,Cimoc-config,cimoc-miuscapp,MANHUAYU,https://www.manhuayu88.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 5276b4650536ccc578a15329,RUMANHUA,Cimoc-config,cimoc-miuscapp,RUMANHUA,http://m.rumanhua2.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-2537e424988c285cb02df416,HAODUOMAN,Cimoc-config,cimoc-miuscapp,HAODUOMAN,https://www.haoduoman.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+2537e424988c285cb02df416,HAODUOMAN,Cimoc-config,cimoc-miuscapp,HAODUOMAN,https://www.haoduoman.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 1bab3b8b460d45a8d820bddf,MANHUA36,Cimoc-config,cimoc-miuscapp,MANHUA36,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 a6951cb7624ebbe2ded4b58e,KOMIIC,Cimoc-config,cimoc-miuscapp,KOMIIC,https://komiic.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 82040305ccb051f09e643d33,DASHUMANHUA,Cimoc-config,cimoc-miuscapp,DASHUMANHUA,https://www.dashumanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-7c232053c740dd457a01bb25,YOUMANHUAWU,Cimoc-config,cimoc-miuscapp,YOUMANHUAWU,https://umh5.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+7c232053c740dd457a01bb25,YOUMANHUAWU,Cimoc-config,cimoc-miuscapp,YOUMANHUAWU,https://umh5.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 44262dbeaf639865f93b645b,BIQUGE,Cimoc-config,cimoc-miuscapp,BIQUGE,https://www.biqu8.xyz,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 1353f448e78b5415c2adddb1,MANMANMANHUA,Cimoc-config,cimoc-miuscapp,MANMANMANHUA,https://www.manmanapp.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 8d977eb5a863d6cc2aa66812,KUMANXIONGV2,Cimoc-config,cimoc-miuscapp,KUMANXIONGV2,http://www.ziyuanxue.cn/Cimoc/hmx/api/queryHmxComic,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 86fb58f520469eb43c47ef65,KUMANXIONG,Cimoc-config,cimoc-miuscapp,KUMANXIONG,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 162d7f021be26148763de1d8,MANHUA90,Cimoc-config,cimoc-miuscapp,MANHUA90,https://www.90mh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 f3cf8087b449c10ac1f23f2f,BAOZIV2,Cimoc-config,cimoc-miuscapp,BAOZIV2,https://m.baozimh.one,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-8c3c0296de63c2078d97275d,SUMANKU,Cimoc-config,cimoc-miuscapp,SUMANKU,http://www.sumanku.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+8c3c0296de63c2078d97275d,SUMANKU,Cimoc-config,cimoc-miuscapp,SUMANKU,http://www.sumanku.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 9d722766f6a0c197b29497ad,GODAMH,Cimoc-config,cimoc-miuscapp,GODAMH,https://m.g-mh.org,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 214eeedc53fbf0338c08ca67,GoDaMH,Cimoc-config,cimoc-miuscapp,GoDaMH,https://cn.godamanga.art,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 8f8a920f1ab5475b18cab283,BODONGMH,Cimoc-config,cimoc-miuscapp,BODONGMH,https://ikmmh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
@@ -3373,12 +3373,12 @@ f57844d24916edf07078efdd,HAOMAN8,Cimoc-config,cimoc-miuscapp,HAOMAN8,https://m.z
 a371baea355939fd72140fa2,CHUIXUEMH,Cimoc-config,cimoc-miuscapp,CHUIXUEMH,http://www.chuixue.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 2ea28f16bf70e005ef18662b,QIMIAO,Cimoc-config,cimoc-miuscapp,QIMIAO,https://www.36mh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 8b685f72427e4d686073d40c,PUFEIMH,Cimoc-config,cimoc-miuscapp,PUFEIMH,http://m.pufei.cc,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-1946facf828b173008293df0,BAINIANMH,Cimoc-config,cimoc-miuscapp,BAINIANMH,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+1946facf828b173008293df0,BAINIANMH,Cimoc-config,cimoc-miuscapp,BAINIANMH,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 9670c3cbf2c3cb3ba44b2468,MH360,Cimoc-config,cimoc-miuscapp,MH360,https://m.100fanwo.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 51a76fe039970afe6eafa0d8,QIXIMH,Cimoc-config,cimoc-miuscapp,QIXIMH,http://qiximh4.com,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 a6169864b6e94fd7941cf20d,BMG,Cimoc-config,cimoc-miuscapp,BMG,https://www.liumanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 716328b6775675c48006e8e5,ANIMX2,Cimoc-config,cimoc-miuscapp,ANIMX2,https://www.2animx.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
-9c9d1812713d2448db90b0ed,BAINIAN,Cimoc-config,cimoc-miuscapp,BAINIAN,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+9c9d1812713d2448db90b0ed,BAINIAN,Cimoc-config,cimoc-miuscapp,BAINIAN,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 952e734358af4e04cd59dcb6,BUKA,Cimoc-config,cimoc-miuscapp,BUKA,https://www.bukamh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 c1ee9b00b49bf681845d05e3,CARTOONMAD,Cimoc-config,cimoc-miuscapp,CARTOONMAD,https://www.cartoonmad.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 a76a921a03c612b8044daedc,CCMH,Cimoc-config,cimoc-miuscapp,CCMH,http://m.ccmh16.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
@@ -3390,7 +3390,7 @@ b8ccefbf2ab56a73d09ae81a,COPYMH,Cimoc-config,cimoc-miuscapp,COPYMH,https://www.c
 628b79a37cd53ab84d632a69,COPYMHSERVER,Cimoc-config,cimoc-miuscapp,COPYMHSERVER,https://www.copy20.com/api/kb/web/searchbg/comics,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
 dcb9c104271d4e1e558ec6f6,DM5,Cimoc-config,cimoc-miuscapp,DM5,https://m.dm5.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 cf127f9bb72c36a91d5664e5,DMZJ,Cimoc-config,cimoc-miuscapp,DMZJ,http://m.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
-32ebbe699331a4faa0816fb3,DMZJSEARCH,Cimoc-config,cimoc-miuscapp,DMZJSEARCH,http://s.acg.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
+32ebbe699331a4faa0816fb3,DMZJSEARCH,Cimoc-config,cimoc-miuscapp,DMZJSEARCH,http://s.acg.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 65d96326dc28f6963ceb08ca,DMZJPICTURE,Cimoc-config,cimoc-miuscapp,DMZJPICTURE,http://images.dmzj.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 fbbc012cdbd098794639115f,DMZJSERVER,Cimoc-config,cimoc-miuscapp,DMZJSERVER,http://v3api.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
 2d54cdbc2c8540263377042b,DMZJFIX,Cimoc-config,cimoc-miuscapp,DMZJFIX,https://www.wmh1234.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3433,7 +3433,7 @@ faf17abb83c5425f8c8f1190,MH517,Cimoc-config,cimoc-miuscapp,MH517,http://m.517mh.
 0e7f722e7e13d420dad4fba0,OHMANHUA,Cimoc-config,cimoc-miuscapp,OHMANHUA,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 5aac623dc58e9aa58aad7e7f,OHMANHUARATELIMIT,Cimoc-config,cimoc-miuscapp,OHMANHUARATELIMIT,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 e23f702e6576911813995eb4,PUFEI,Cimoc-config,cimoc-miuscapp,PUFEI,http://m.pufei.cc,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-e60fe911b242a5e9a627fafa,PUFEISERVER,Cimoc-config,cimoc-miuscapp,PUFEISERVER,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+e60fe911b242a5e9a627fafa,PUFEISERVER,Cimoc-config,cimoc-miuscapp,PUFEISERVER,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 63c481082d08732d9ec1efcc,QIMANWU,Cimoc-config,cimoc-miuscapp,QIMANWU,https://cn.zhuzhumh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 4fcf3c89d343b77be8a77c15,QIMIAOMH,Cimoc-config,cimoc-miuscapp,QIMIAOMH,https://www.qimiaomh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 69d6036e7597ec233d296d5d,SIXMH,Cimoc-config,cimoc-miuscapp,SIXMH,http://www.jsj66.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3461,7 +3461,7 @@ d39b16be1d70f5fddac4d77a,FEIXUEMH,Cimoc-config,cimoc-miuscapp,FEIXUEMH,https://w
 b11b7771a1661193c4e173fc,WNACG,Cimoc-config,cimoc-miuscapp,WNACG,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 7c0651e72ff769c6001770b6,ZERO,Cimoc-config,cimoc-miuscapp,ZERO,https://www.zerobywdlss.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 757e062fb1d8f47fd00f1448,BaoziManHua,Cimoc-config,cimoc-miuscapp,BaoziManHua,https://cn.baozimhcn.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
-0cf8ac0e53f06cbc67eeb7f2,CoCoManHua,Cimoc-config,cimoc-miuscapp,CoCoManHua,https://www.colamanga.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+0cf8ac0e53f06cbc67eeb7f2,CoCoManHua,Cimoc-config,cimoc-miuscapp,CoCoManHua,https://www.colamanga.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 a8b9829239d1f87d43dbcfc9,YiManHua,Cimoc-config,cimoc-miuscapp,YiManHua,https://m.yimmh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 acf237a561c4ceaafad21e16,MangaBZManHua,Cimoc-config,cimoc-miuscapp,MangaBZManHua,http://www.mangabz.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 e777fa330befe729f5258443,YouKuManHua,Cimoc-config,cimoc-miuscapp,YouKuManHua,https://m.ykmh.net,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3492,7 +3492,7 @@ cb59b17fd05c6beb28f892c4,BILIMANHUA,Cimoc-config,cimoc-top,BILIMANHUA,https://ww
 1f324561b0f6c16b5b7a549a,YYMANHUA,Cimoc-config,cimoc-top,YYMANHUA,https://www.yymanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 478353e6dc690dc3d1558566,MANHUAYU,Cimoc-config,cimoc-top,MANHUAYU,https://www.manhuayu88.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 5c6c55a97689b4fdbce2b9a4,RUMANHUA,Cimoc-config,cimoc-top,RUMANHUA,http://rumanhua2.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-a4926f68fce15637bd50bf07,HAODUOMAN,Cimoc-config,cimoc-top,HAODUOMAN,https://www.haoduoman.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+a4926f68fce15637bd50bf07,HAODUOMAN,Cimoc-config,cimoc-top,HAODUOMAN,https://www.haoduoman.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 9a7abbb865e77017200567f1,MANHUA36,Cimoc-config,cimoc-top,MANHUA36,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 0931ceaeb96281489302582e,KOMIIC,Cimoc-config,cimoc-top,KOMIIC,https://komiic.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 93106dbcf0fad13738e36466,DASHUMANHUA,Cimoc-config,cimoc-top,DASHUMANHUA,https://www.dashumanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3503,7 +3503,7 @@ a4926f68fce15637bd50bf07,HAODUOMAN,Cimoc-config,cimoc-top,HAODUOMAN,https://www.
 4989009da401961d7db48ab0,KUMANXIONG,Cimoc-config,cimoc-top,KUMANXIONG,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 3ad5f63c520a2b78894b2a30,MANHUA90,Cimoc-config,cimoc-top,MANHUA90,https://www.90mh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 bf7fdeca680486ad0edc207a,BAOZIV2,Cimoc-config,cimoc-top,BAOZIV2,https://m.baozimh.one,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-902bdc084f32e65187559659,SUMANKU,Cimoc-config,cimoc-top,SUMANKU,http://www.sumanku.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+902bdc084f32e65187559659,SUMANKU,Cimoc-config,cimoc-top,SUMANKU,http://www.sumanku.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 7e068e46e359034516d181d8,GODAMH,Cimoc-config,cimoc-top,GODAMH,https://m.g-mh.org,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 674b0a6ba54328fe2c6283d8,GoDaMH,Cimoc-config,cimoc-top,GoDaMH,https://cn.godamanga.art,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 21d087a05ac820d705382cbf,BODONGMH,Cimoc-config,cimoc-top,BODONGMH,https://ymcdnyfqdapp.ikmmh.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-python-http-reachable,native-or-existing-implementation
@@ -3528,12 +3528,12 @@ ccda6a8a6e07ca2b9d683410,HAOMAN6,Cimoc-config,cimoc-top,HAOMAN6,https://www.manb
 0622a5bc3089bd4172352515,CHUIXUEMH,Cimoc-config,cimoc-top,CHUIXUEMH,http://www.chuixue.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 64a26192e24ece2a0ad70e96,QIMIAO,Cimoc-config,cimoc-top,QIMIAO,https://www.36mh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 249c1540b1f5848bc54973d6,PUFEIMH,Cimoc-config,cimoc-top,PUFEIMH,http://m.pufei.cc,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-7ab1aae8b4f2f3c0dc9e5fd9,BAINIANMH,Cimoc-config,cimoc-top,BAINIANMH,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+7ab1aae8b4f2f3c0dc9e5fd9,BAINIANMH,Cimoc-config,cimoc-top,BAINIANMH,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 b450e0512a38d18782034be6,MH360,Cimoc-config,cimoc-top,MH360,https://m.100fanwo.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 417f7d95745f82598019a823,QIXIMH,Cimoc-config,cimoc-top,QIXIMH,http://qiximh4.com,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 2719403743839b20e8b1160e,BMG,Cimoc-config,cimoc-top,BMG,https://www.liumanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 a2976d8688e83c1e04a51b36,ANIMX2,Cimoc-config,cimoc-top,ANIMX2,https://www.2animx.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
-0abf5aba531a07dadd88d907,BAINIAN,Cimoc-config,cimoc-top,BAINIAN,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+0abf5aba531a07dadd88d907,BAINIAN,Cimoc-config,cimoc-top,BAINIAN,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 4c8dc5d3b1b1f84ae8944db5,BUKA,Cimoc-config,cimoc-top,BUKA,https://www.bukamh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 6c2d454911ef56c9b41a8b8e,CARTOONMAD,Cimoc-config,cimoc-top,CARTOONMAD,https://www.cartoonmad.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 285e70e7aa0c094eaa7a2beb,CCMH,Cimoc-config,cimoc-top,CCMH,http://m.ccmh16.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
@@ -3545,7 +3545,7 @@ df79f33ce87a7b7c6b66ef07,CHUIXUESERVER,Cimoc-config,cimoc-top,CHUIXUESERVER,http
 335487b7d4001deeb75cc479,COPYMHSERVER,Cimoc-config,cimoc-top,COPYMHSERVER,https://www.2025copy.com/api/kb/web/searchbg/comics,[],unknown,"[""all"", ""unknown-rating"", ""proxy""]",proxy-http-reachable,native-or-existing-implementation
 92365d102f8981a1dd4d234d,DM5,Cimoc-config,cimoc-top,DM5,https://m.dm5.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 c2fc981bbc9d1d4658b28dae,DMZJ,Cimoc-config,cimoc-top,DMZJ,http://m.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
-8306dc791699260103764198,DMZJSEARCH,Cimoc-config,cimoc-top,DMZJSEARCH,http://s.acg.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
+8306dc791699260103764198,DMZJSEARCH,Cimoc-config,cimoc-top,DMZJSEARCH,http://s.acg.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 7968b2536c876d9a8f40fe3a,DMZJPICTURE,Cimoc-config,cimoc-top,DMZJPICTURE,http://images.dmzj.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 c6f09d045bfb2a8271feda31,DMZJSERVER,Cimoc-config,cimoc-top,DMZJSERVER,http://v3api.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
 64580fc8c303d6c167f6210d,DMZJFIX,Cimoc-config,cimoc-top,DMZJFIX,https://www.wmh1234.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3588,7 +3588,7 @@ b51df713338d823c7bfd77d3,MH160SERVER3,Cimoc-config,cimoc-top,MH160SERVER3,https:
 c462b1bde3c5ccc24aadb780,OHMANHUA,Cimoc-config,cimoc-top,OHMANHUA,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 64571fda5c881a9f1b162b10,OHMANHUARATELIMIT,Cimoc-config,cimoc-top,OHMANHUARATELIMIT,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 b7bde5a4d785fb53a2a3ea45,PUFEI,Cimoc-config,cimoc-top,PUFEI,http://m.pufei.cc,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-9dfa0a1e641d96bf704c6617,PUFEISERVER,Cimoc-config,cimoc-top,PUFEISERVER,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+9dfa0a1e641d96bf704c6617,PUFEISERVER,Cimoc-config,cimoc-top,PUFEISERVER,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 bfa5a067b7b410dbf13c5503,QIMANWU,Cimoc-config,cimoc-top,QIMANWU,https://cn.zhuzhumh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 51093fde4278cbd32c376842,QIMIAOMH,Cimoc-config,cimoc-top,QIMIAOMH,https://www.qimiaomh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 4347ad7c17b57a32249e4f7f,SIXMH,Cimoc-config,cimoc-top,SIXMH,http://www.jsj66.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3616,7 +3616,7 @@ b78d79a9edecb98366ea9120,DUMH,Cimoc-config,cimoc-top,DUMH,https://m.7stary.com,[
 0b9ce31d63682092ae444da0,WNACG,Cimoc-config,cimoc-top,WNACG,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 d6045be1f4649284b86e8675,ZERO,Cimoc-config,cimoc-top,ZERO,https://www.zerobywdlss.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 38acee3cb145fd20bf51019f,BaoziManHua,Cimoc-config,cimoc-top,BaoziManHua,https://cn.baozimhcn.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
-f046c240d33fb0a6c500798f,CoCoManHua,Cimoc-config,cimoc-top,CoCoManHua,https://www.colamanga.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+f046c240d33fb0a6c500798f,CoCoManHua,Cimoc-config,cimoc-top,CoCoManHua,https://www.colamanga.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 f8dfca1bb0620a4bfca7add3,YiManHua,Cimoc-config,cimoc-top,YiManHua,https://m.yimmh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 95082d944408caaf9ad65f5d,MangaBZManHua,Cimoc-config,cimoc-top,MangaBZManHua,http://www.mangabz.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 f8c718a87be2299371c06475,YouKuManHua,Cimoc-config,cimoc-top,YouKuManHua,https://m.ykmh.net,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3647,18 +3647,18 @@ f084a9f5fa3a51dc6a579995,QIMANHUA,Cimoc-config,cimoc-gitcode,QIMANHUA,https://ww
 157f2039af73977fc316b9f7,YYMANHUA,Cimoc-config,cimoc-gitcode,YYMANHUA,https://www.yymanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 c7111a85d69a23a8f7cc2764,MANHUAYU,Cimoc-config,cimoc-gitcode,MANHUAYU,https://www.manhuayu88.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 9c0493025ea3bc10665400b3,RUMANHUA,Cimoc-config,cimoc-gitcode,RUMANHUA,http://rumanhua1.com,[],unknown,"[""all"", ""unknown-rating"", ""proxy""]",proxy-http-reachable,native-or-existing-implementation
-f7dd3ec3636c10b8b81ed29c,HAODUOMAN,Cimoc-config,cimoc-gitcode,HAODUOMAN,https://www.haoduoman.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+f7dd3ec3636c10b8b81ed29c,HAODUOMAN,Cimoc-config,cimoc-gitcode,HAODUOMAN,https://www.haoduoman.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 c3f6bd9833ab3b8c5ae766e9,MANHUA36,Cimoc-config,cimoc-gitcode,MANHUA36,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 93ec25d4032d34b10aec25a0,MANHUA90,Cimoc-config,cimoc-gitcode,MANHUA90,https://www.90mh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 922db287207db77d868868c7,DASHUMANHUA,Cimoc-config,cimoc-gitcode,DASHUMANHUA,https://www.dashumanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-cb6a27f81a816b29eec91928,YOUMANHUAWU,Cimoc-config,cimoc-gitcode,YOUMANHUAWU,https://umh5.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+cb6a27f81a816b29eec91928,YOUMANHUAWU,Cimoc-config,cimoc-gitcode,YOUMANHUAWU,https://umh5.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 6a2ad0cc1d8f8a99bc288ba0,BIQUGE,Cimoc-config,cimoc-gitcode,BIQUGE,https://www.biqu8.xyz,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 219317f90eb7fff586580f6f,MANMANMANHUA,Cimoc-config,cimoc-gitcode,MANMANMANHUA,https://www.manmanapp.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 ecbdca82342ec7ffb8ad7288,KUMANXIONGV2,Cimoc-config,cimoc-gitcode,KUMANXIONGV2,http://www.ziyuanxue.cn/Cimoc/hmx/api/queryHmxComic,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 a8a8dffaa447a5f29d5eeb2a,KUMANXIONG,Cimoc-config,cimoc-gitcode,KUMANXIONG,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 2129675a1bed75f129d79349,KOMIIC,Cimoc-config,cimoc-gitcode,KOMIIC,https://komiic.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 dd155c537ca46bbe85158b58,BAOZIV2,Cimoc-config,cimoc-gitcode,BAOZIV2,https://m.baozimh.one,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-afd7f24736dd8fe2d5744d0f,SUMANKU,Cimoc-config,cimoc-gitcode,SUMANKU,http://www.sumanku.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+afd7f24736dd8fe2d5744d0f,SUMANKU,Cimoc-config,cimoc-gitcode,SUMANKU,http://www.sumanku.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 e325d07115b2258e37b533ad,GODAMH,Cimoc-config,cimoc-gitcode,GODAMH,https://m.g-mh.org,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 7cfcd0621ef77f7d0b095a4a,GoDaMH,Cimoc-config,cimoc-gitcode,GoDaMH,https://cn.godamanga.art,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 21af96e6af268df852d3b8c3,BODONGMH,Cimoc-config,cimoc-gitcode,BODONGMH,https://ymcdnyfqdapp.ikmmh.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-python-http-reachable,native-or-existing-implementation
@@ -3683,12 +3683,12 @@ e630d7c2ebdf7d075d642e66,XINXINMH,Cimoc-config,cimoc-gitcode,XINXINMH,https://so
 ee60dacede1e698cb0219c57,CHUIXUEMH,Cimoc-config,cimoc-gitcode,CHUIXUEMH,http://www.chuixue.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 2df2bd9a86c1d9ef3f6e9430,QIMIAO,Cimoc-config,cimoc-gitcode,QIMIAO,https://www.qimiaomh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 234e185209ee1ec931bed8ec,PUFEIMH,Cimoc-config,cimoc-gitcode,PUFEIMH,http://m.pufei.cc,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-8d1936c8c19c36b851519ac4,BAINIANMH,Cimoc-config,cimoc-gitcode,BAINIANMH,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+8d1936c8c19c36b851519ac4,BAINIANMH,Cimoc-config,cimoc-gitcode,BAINIANMH,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 5897b9bf5a7158f022f69b04,MH360,Cimoc-config,cimoc-gitcode,MH360,https://m.100fanwo.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 d6fbae7312f9043a787c3530,QIXIMH,Cimoc-config,cimoc-gitcode,QIXIMH,http://qiximh4.com,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 aefd0795acd555da2758b506,BMG,Cimoc-config,cimoc-gitcode,BMG,https://www.liumanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 03e7da2ea3b617b4873e3361,ANIMX2,Cimoc-config,cimoc-gitcode,ANIMX2,https://www.2animx.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
-0c16b8523cdf5adbcffa7c11,BAINIAN,Cimoc-config,cimoc-gitcode,BAINIAN,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+0c16b8523cdf5adbcffa7c11,BAINIAN,Cimoc-config,cimoc-gitcode,BAINIAN,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 e1220febf64c659107e235fb,BUKA,Cimoc-config,cimoc-gitcode,BUKA,https://www.bukamh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 1db77244c5052cd85a6ed565,CARTOONMAD,Cimoc-config,cimoc-gitcode,CARTOONMAD,https://www.cartoonmad.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 33ec204345a5c22e88fb8d3c,CCMH,Cimoc-config,cimoc-gitcode,CCMH,http://m.ccmh16.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
@@ -3700,7 +3700,7 @@ a2e00ffde3774226083d2ae0,CHUIXUESERVER,Cimoc-config,cimoc-gitcode,CHUIXUESERVER,
 1163545ab03fb0e752c2d7dc,COPYMHSERVER,Cimoc-config,cimoc-gitcode,COPYMHSERVER,https://www.copy20.com/api/kb/web/searchbg/comics,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
 b2ac190deb7ef07aab389731,DM5,Cimoc-config,cimoc-gitcode,DM5,https://m.dm5.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 a2e8472435a3e3735a58fe72,DMZJ,Cimoc-config,cimoc-gitcode,DMZJ,http://m.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
-de7c46b2760141e1ee249a16,DMZJSEARCH,Cimoc-config,cimoc-gitcode,DMZJSEARCH,http://s.acg.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
+de7c46b2760141e1ee249a16,DMZJSEARCH,Cimoc-config,cimoc-gitcode,DMZJSEARCH,http://s.acg.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 0a96b25970a21336f572daea,DMZJPICTURE,Cimoc-config,cimoc-gitcode,DMZJPICTURE,http://images.dmzj.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 60ba91a41d59829f8bc3b93b,DMZJSERVER,Cimoc-config,cimoc-gitcode,DMZJSERVER,http://v3api.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
 b14b2f2c2ab02e113f47d796,DMZJFIX,Cimoc-config,cimoc-gitcode,DMZJFIX,https://www.wmh1234.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3743,7 +3743,7 @@ c802acc9eea8a04a52b57c51,MIGU,Cimoc-config,cimoc-gitcode,MIGU,http://www.migudm.
 cebbee7b783027e023ed3cff,OHMANHUA,Cimoc-config,cimoc-gitcode,OHMANHUA,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 a55d2e7d2209aef6c8f82fa6,OHMANHUARATELIMIT,Cimoc-config,cimoc-gitcode,OHMANHUARATELIMIT,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 b308e7921233e58c7318713d,PUFEI,Cimoc-config,cimoc-gitcode,PUFEI,http://m.pufei.cc,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-dc818e8d67cc2256018b7490,PUFEISERVER,Cimoc-config,cimoc-gitcode,PUFEISERVER,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+dc818e8d67cc2256018b7490,PUFEISERVER,Cimoc-config,cimoc-gitcode,PUFEISERVER,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 d679dafaa562ae4896c80cda,QIMANWU,Cimoc-config,cimoc-gitcode,QIMANWU,https://cn.zhuzhumh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 94767f8c582fb1f4b2697763,QIMIAOMH,Cimoc-config,cimoc-gitcode,QIMIAOMH,https://www.qimiaomh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 9218c6934ef22aea79376442,SIXMH,Cimoc-config,cimoc-gitcode,SIXMH,http://www.jsj66.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3771,7 +3771,7 @@ d24c442a1cd7c6971f897653,HHAAZZ_SW,Cimoc-config,cimoc-gitcode,HHAAZZ_SW,,[],unkn
 f141e10385b6869b7c62b2c1,WNACG,Cimoc-config,cimoc-gitcode,WNACG,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 7f3b2c9e87e64efa8349a756,ZERO,Cimoc-config,cimoc-gitcode,ZERO,https://www.zerobywdlss.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 142a6418c2c55e04cba97135,BaoziManHua,Cimoc-config,cimoc-gitcode,BaoziManHua,https://cn.baozimhcn.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
-fc7bf5b72496ee4970cfdf34,CoCoManHua,Cimoc-config,cimoc-gitcode,CoCoManHua,https://www.colamanga.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+fc7bf5b72496ee4970cfdf34,CoCoManHua,Cimoc-config,cimoc-gitcode,CoCoManHua,https://www.colamanga.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 9ec2859e9dd26b8f50079226,YiManHua,Cimoc-config,cimoc-gitcode,YiManHua,https://m.yimmh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 c1464a4410b6d961f00e6257,MangaBZManHua,Cimoc-config,cimoc-gitcode,MangaBZManHua,http://www.mangabz.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 d27ca5b42643452ab8c622d9,YouKuManHua,Cimoc-config,cimoc-gitcode,YouKuManHua,https://m.ykmh.net,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3802,10 +3802,10 @@ e8043dc2f2b15f7380461099,TTKANMANHUA,Cimoc-config,cimoc-github,TTKANMANHUA,https
 0b4dd4c8e724e0b30315ee08,YYMANHUA,Cimoc-config,cimoc-github,YYMANHUA,https://www.yymanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 b7d5db2f4c88c0ae93f2674e,MANHUAYU,Cimoc-config,cimoc-github,MANHUAYU,https://www.manhuayu88.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 4be033248d40562063e5a0f9,RUMANHUA,Cimoc-config,cimoc-github,RUMANHUA,http://rumanhua1.com,[],unknown,"[""all"", ""unknown-rating"", ""proxy""]",proxy-http-reachable,native-or-existing-implementation
-5101468a9caadef54bab4c73,HAODUOMAN,Cimoc-config,cimoc-github,HAODUOMAN,https://www.haoduoman.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+5101468a9caadef54bab4c73,HAODUOMAN,Cimoc-config,cimoc-github,HAODUOMAN,https://www.haoduoman.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 6ab0019c22e389e705bf7fe9,MANHUA36,Cimoc-config,cimoc-github,MANHUA36,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 656bc3a38ce94b8ff7cfd8c0,DASHUMANHUA,Cimoc-config,cimoc-github,DASHUMANHUA,https://www.dashumanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-d74de0c39f4c574bbe0eab3d,YOUMANHUAWU,Cimoc-config,cimoc-github,YOUMANHUAWU,https://umh5.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+d74de0c39f4c574bbe0eab3d,YOUMANHUAWU,Cimoc-config,cimoc-github,YOUMANHUAWU,https://umh5.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 dfe7900f4f8b34563d66af39,BIQUGE,Cimoc-config,cimoc-github,BIQUGE,https://www.biqu8.xyz,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 73a96a1b8cff25537287f4a4,MANMANMANHUA,Cimoc-config,cimoc-github,MANMANMANHUA,https://www.manmanapp.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 54d2984e2e66c6c98af65666,KUMANXIONGV2,Cimoc-config,cimoc-github,KUMANXIONGV2,http://www.ziyuanxue.cn/Cimoc/hmx/api/queryHmxComic,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3813,7 +3813,7 @@ dfe7900f4f8b34563d66af39,BIQUGE,Cimoc-config,cimoc-github,BIQUGE,https://www.biq
 ee33457290a309ddfcb4223a,MANHUA90,Cimoc-config,cimoc-github,MANHUA90,https://www.90mh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 c901b840fad51ccc147bd8e4,KOMIIC,Cimoc-config,cimoc-github,KOMIIC,https://komiic.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 8584de6d5ef1c03b634e8384,BAOZIV2,Cimoc-config,cimoc-github,BAOZIV2,https://m.baozimh.one,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-f3fc3d6ce9612f9320154dc7,SUMANKU,Cimoc-config,cimoc-github,SUMANKU,http://www.sumanku.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+f3fc3d6ce9612f9320154dc7,SUMANKU,Cimoc-config,cimoc-github,SUMANKU,http://www.sumanku.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 bcdc2a086a7960aff0bfa758,GODAMH,Cimoc-config,cimoc-github,GODAMH,https://m.g-mh.org,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 be0b6ffdb9021f72a46b838c,GoDaMH,Cimoc-config,cimoc-github,GoDaMH,https://cn.godamanga.art,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 c0472be082f39390af34a02f,WNACG,Cimoc-config,cimoc-github,WNACG,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
@@ -3839,12 +3839,12 @@ fb13ef4062b94d05d3200aed,XINXINMH,Cimoc-config,cimoc-github,XINXINMH,https://so.
 775464bea04385ef9e97b60e,CHUIXUEMH,Cimoc-config,cimoc-github,CHUIXUEMH,http://www.chuixue.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 6e7baab2c2c545380b64f628,QIMIAO,Cimoc-config,cimoc-github,QIMIAO,https://www.qimiaomh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 54385096dd0cecabc153ac9a,PUFEIMH,Cimoc-config,cimoc-github,PUFEIMH,http://m.pufei.cc,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-adc670b1dd87408922737797,BAINIANMH,Cimoc-config,cimoc-github,BAINIANMH,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+adc670b1dd87408922737797,BAINIANMH,Cimoc-config,cimoc-github,BAINIANMH,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 9fb7d1c44cf8490b28f00c0f,MH360,Cimoc-config,cimoc-github,MH360,https://m.100fanwo.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 e0c3012ccc03fae589468dc6,QIXIMH,Cimoc-config,cimoc-github,QIXIMH,http://qiximh4.com,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 d2893bdb2204fbd2dc3d8cc5,BMG,Cimoc-config,cimoc-github,BMG,https://www.liumanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 c1e9f9944e9b79333db3d000,ANIMX2,Cimoc-config,cimoc-github,ANIMX2,https://www.2animx.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
-ffce208d9bdc4b318fc490af,BAINIAN,Cimoc-config,cimoc-github,BAINIAN,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+ffce208d9bdc4b318fc490af,BAINIAN,Cimoc-config,cimoc-github,BAINIAN,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 a1b1414c287d1141ec320f03,BUKA,Cimoc-config,cimoc-github,BUKA,https://www.bukamh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 e7d8471f09bce62ccf210b39,CARTOONMAD,Cimoc-config,cimoc-github,CARTOONMAD,https://www.cartoonmad.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 56cb83747f155075091775d2,CCMH,Cimoc-config,cimoc-github,CCMH,http://m.ccmh16.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
@@ -3856,7 +3856,7 @@ f352b44469abc7530202c054,COPYMH,Cimoc-config,cimoc-github,COPYMH,https://www.cop
 4f2abe2151bb23f72bbe385c,COPYMHSERVER,Cimoc-config,cimoc-github,COPYMHSERVER,https://www.copy20.com/api/kb/web/searchbg/comics,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
 67be8a845b5b6c0b69cc0a50,DM5,Cimoc-config,cimoc-github,DM5,https://m.dm5.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 290764fc9414a8fb42cbcd4d,DMZJ,Cimoc-config,cimoc-github,DMZJ,http://m.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
-961bdaf8836f3d25a1082ae9,DMZJSEARCH,Cimoc-config,cimoc-github,DMZJSEARCH,http://s.acg.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
+961bdaf8836f3d25a1082ae9,DMZJSEARCH,Cimoc-config,cimoc-github,DMZJSEARCH,http://s.acg.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 7c86f86e6af955ae64fc05d8,DMZJPICTURE,Cimoc-config,cimoc-github,DMZJPICTURE,http://images.dmzj.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 66910ba5909e7d46e955c2b0,DMZJSERVER,Cimoc-config,cimoc-github,DMZJSERVER,http://v3api.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
 512560bbe166078b895ddde2,DMZJFIX,Cimoc-config,cimoc-github,DMZJFIX,https://www.wmh1234.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3899,7 +3899,7 @@ b3eb3e80c5255b6ab4772ce3,MH517,Cimoc-config,cimoc-github,MH517,http://m.517mh.ne
 e4424032fbe65871b3a49017,OHMANHUA,Cimoc-config,cimoc-github,OHMANHUA,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 d58575119a41d15004a0302e,OHMANHUARATELIMIT,Cimoc-config,cimoc-github,OHMANHUARATELIMIT,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 fb97f7b41cb78ae91b7d1697,PUFEI,Cimoc-config,cimoc-github,PUFEI,http://m.pufei.cc,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-d1bf347fe25bcd046862ec17,PUFEISERVER,Cimoc-config,cimoc-github,PUFEISERVER,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+d1bf347fe25bcd046862ec17,PUFEISERVER,Cimoc-config,cimoc-github,PUFEISERVER,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 0a2bf5ea03b03d9a6e8309d2,QIMANWU,Cimoc-config,cimoc-github,QIMANWU,https://cn.zhuzhumh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 f66e69257b0621586b7b70e5,QIMIAOMH,Cimoc-config,cimoc-github,QIMIAOMH,https://www.qimiaomh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 b6cd4ae4ec29acb4084c3bf2,SIXMH,Cimoc-config,cimoc-github,SIXMH,http://www.jsj66.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -3926,7 +3926,7 @@ eb751e4a5d1d62326e20b81b,IQIYI,Cimoc-config,cimoc-github,IQIYI,https://bud.iqiyi
 dd80e59bf3ef45804bf5daf1,BOLEFU,Cimoc-config,cimoc-github,BOLEFU,http://www.mxqf.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 a84b588cbeb3d50530b14ab0,ZERO,Cimoc-config,cimoc-github,ZERO,https://www.zerobywdlss.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 b19ada3403b0eea53315419f,BaoziManHua,Cimoc-config,cimoc-github,BaoziManHua,https://cn.baozimhcn.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
-c89c5fae40ba927f8572f282,CoCoManHua,Cimoc-config,cimoc-github,CoCoManHua,https://www.colamanga.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+c89c5fae40ba927f8572f282,CoCoManHua,Cimoc-config,cimoc-github,CoCoManHua,https://www.colamanga.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 ee0052db222f764313ebed6c,YiManHua,Cimoc-config,cimoc-github,YiManHua,https://m.yimmh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 abb509d6d9ee2ec1dc46e692,MangaBZManHua,Cimoc-config,cimoc-github,MangaBZManHua,http://www.mangabz.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 a111ab13a5d4484d72aa8ddc,YouKuManHua,Cimoc-config,cimoc-github,YouKuManHua,https://m.ykmh.net,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -5098,10 +5098,10 @@ eaabc1afe0fb575c7e3fa4fb,MYCOMIC,Cimoc-config,haleydu-test/cimocUpdate,MYCOMIC,h
 a38b4e6440982f045638b457,YYMANHUA,Cimoc-config,haleydu-test/cimocUpdate,YYMANHUA,https://www.yymanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 809d50c34c8e9ce7508e22ce,MANHUAYU,Cimoc-config,haleydu-test/cimocUpdate,MANHUAYU,https://www.manhuayu88.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 f30c3c8310b9fd2203e0aff5,RUMANHUA,Cimoc-config,haleydu-test/cimocUpdate,RUMANHUA,http://rumanhua1.com,[],unknown,"[""all"", ""unknown-rating"", ""proxy""]",proxy-http-reachable,native-or-existing-implementation
-4b3f27e53dfb79078b5fed83,HAODUOMAN,Cimoc-config,haleydu-test/cimocUpdate,HAODUOMAN,https://www.haoduoman.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+4b3f27e53dfb79078b5fed83,HAODUOMAN,Cimoc-config,haleydu-test/cimocUpdate,HAODUOMAN,https://www.haoduoman.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 a7b124124ea12eb087864572,MANHUA36,Cimoc-config,haleydu-test/cimocUpdate,MANHUA36,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 95c8685b061011368aeee52d,DASHUMANHUA,Cimoc-config,haleydu-test/cimocUpdate,DASHUMANHUA,https://www.dashumanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-ab9acaed9f5ea43c0b3fb277,YOUMANHUAWU,Cimoc-config,haleydu-test/cimocUpdate,YOUMANHUAWU,https://umh5.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+ab9acaed9f5ea43c0b3fb277,YOUMANHUAWU,Cimoc-config,haleydu-test/cimocUpdate,YOUMANHUAWU,https://umh5.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 d0f48459f3d635f42a02cc84,BIQUGE,Cimoc-config,haleydu-test/cimocUpdate,BIQUGE,https://www.biqu8.xyz,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 78cadb03946137c565f3cc5a,MANMANMANHUA,Cimoc-config,haleydu-test/cimocUpdate,MANMANMANHUA,https://www.manmanapp.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 badc1f8efee83364774ae9cb,KUMANXIONGV2,Cimoc-config,haleydu-test/cimocUpdate,KUMANXIONGV2,http://www.ziyuanxue.cn/Cimoc/hmx/api/queryHmxComic,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -5109,7 +5109,7 @@ badc1f8efee83364774ae9cb,KUMANXIONGV2,Cimoc-config,haleydu-test/cimocUpdate,KUMA
 4a14824bb5b241a302e6d9e6,MANHUA90,Cimoc-config,haleydu-test/cimocUpdate,MANHUA90,https://www.90mh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 01590afb618398d0715af126,KOMIIC,Cimoc-config,haleydu-test/cimocUpdate,KOMIIC,https://komiic.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 af5057e47cd0ee8c07bcfeb8,BAOZIV2,Cimoc-config,haleydu-test/cimocUpdate,BAOZIV2,https://m.baozimh.one,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-d51bebb560b898fee11cdf64,SUMANKU,Cimoc-config,haleydu-test/cimocUpdate,SUMANKU,http://www.sumanku.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+d51bebb560b898fee11cdf64,SUMANKU,Cimoc-config,haleydu-test/cimocUpdate,SUMANKU,http://www.sumanku.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 af6eeddbef300b65bd9345a3,GODAMH,Cimoc-config,haleydu-test/cimocUpdate,GODAMH,https://m.g-mh.org,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 6e292451727d5a511e21923c,GoDaMH,Cimoc-config,haleydu-test/cimocUpdate,GoDaMH,https://cn.godamanga.art,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 dfc85053ffeace8bfddd6461,WNACG,Cimoc-config,haleydu-test/cimocUpdate,WNACG,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
@@ -5135,12 +5135,12 @@ b9935668e676e869475c3dbf,TUHAOMHV2,Cimoc-config,haleydu-test/cimocUpdate,TUHAOMH
 7d5733820079edf836022f7d,CHUIXUEMH,Cimoc-config,haleydu-test/cimocUpdate,CHUIXUEMH,http://www.chuixue.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 8293cc3d28770873394afd44,QIMIAO,Cimoc-config,haleydu-test/cimocUpdate,QIMIAO,https://www.qimiaomh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 491b8edc467282f92f29ea3a,PUFEIMH,Cimoc-config,haleydu-test/cimocUpdate,PUFEIMH,http://m.pufei.cc,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-b70c40ba958fcb3e902a6dc2,BAINIANMH,Cimoc-config,haleydu-test/cimocUpdate,BAINIANMH,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+b70c40ba958fcb3e902a6dc2,BAINIANMH,Cimoc-config,haleydu-test/cimocUpdate,BAINIANMH,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 0a21f78f40529190d5bb01ac,MH360,Cimoc-config,haleydu-test/cimocUpdate,MH360,https://m.100fanwo.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 24908ff3652d5d0b9b0a0baf,QIXIMH,Cimoc-config,haleydu-test/cimocUpdate,QIXIMH,http://qiximh4.com,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 383b541b92363b86fd71f949,BMG,Cimoc-config,haleydu-test/cimocUpdate,BMG,https://www.liumanhua.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 8530ac8ff17822064d35b3d2,ANIMX2,Cimoc-config,haleydu-test/cimocUpdate,ANIMX2,https://www.2animx.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
-eabb051fe564720e349fb62b,BAINIAN,Cimoc-config,haleydu-test/cimocUpdate,BAINIAN,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
+eabb051fe564720e349fb62b,BAINIAN,Cimoc-config,haleydu-test/cimocUpdate,BAINIAN,https://m.bnman.net,[],unknown,"[""all"", ""unknown-rating"", ""verification""]",needs-login,native-or-existing-implementation
 d74ec3e424fcb29f7583e9da,BUKA,Cimoc-config,haleydu-test/cimocUpdate,BUKA,https://www.bukamh.org,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
 6131c41aa144d5f74d9d468f,CARTOONMAD,Cimoc-config,haleydu-test/cimocUpdate,CARTOONMAD,https://www.cartoonmad.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 6ba88496d335b949fd5c1a4c,CCMH,Cimoc-config,haleydu-test/cimocUpdate,CCMH,http://m.ccmh16.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
@@ -5152,7 +5152,7 @@ b0d512313ef541f014f2b887,CHUIXUESERVER,Cimoc-config,haleydu-test/cimocUpdate,CHU
 c5284c11ff1b5533e837b0d4,COPYMHSERVER,Cimoc-config,haleydu-test/cimocUpdate,COPYMHSERVER,https://www.copy20.com/api/kb/web/searchbg/comics,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
 8b8cf089b26bd0e0fda71c14,DM5,Cimoc-config,haleydu-test/cimocUpdate,DM5,https://m.dm5.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 8ffa7ee12fca3c993e66e14f,DMZJ,Cimoc-config,haleydu-test/cimocUpdate,DMZJ,http://m.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
-5a3646d7c68322b2aaaa3772,DMZJSEARCH,Cimoc-config,haleydu-test/cimocUpdate,DMZJSEARCH,http://s.acg.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
+5a3646d7c68322b2aaaa3772,DMZJSEARCH,Cimoc-config,haleydu-test/cimocUpdate,DMZJSEARCH,http://s.acg.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 102d87b34408731b112fcf0a,DMZJPICTURE,Cimoc-config,haleydu-test/cimocUpdate,DMZJPICTURE,http://images.dmzj.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 fcda307ea399fb9086f91c0e,DMZJSERVER,Cimoc-config,haleydu-test/cimocUpdate,DMZJSERVER,http://v3api.dmzj.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",not-found,native-or-existing-implementation
 8d59d01a0899f44e32a5fb04,DMZJFIX,Cimoc-config,haleydu-test/cimocUpdate,DMZJFIX,https://www.wmh1234.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -5195,7 +5195,7 @@ fb8a5daae390af975bb7040c,MHLOVE,Cimoc-config,haleydu-test/cimocUpdate,MHLOVE,,[]
 ba14c902e1353de3c2ce2b46,OHMANHUA,Cimoc-config,haleydu-test/cimocUpdate,OHMANHUA,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 0dff853216650c196805f8ba,OHMANHUARATELIMIT,Cimoc-config,haleydu-test/cimocUpdate,OHMANHUARATELIMIT,,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",unverified,native-or-existing-implementation
 aeec3a411687839730ef47da,PUFEI,Cimoc-config,haleydu-test/cimocUpdate,PUFEI,http://m.pufei.cc,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
-10674bcd4b1249b73297d8b9,PUFEISERVER,Cimoc-config,haleydu-test/cimocUpdate,PUFEISERVER,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+10674bcd4b1249b73297d8b9,PUFEISERVER,Cimoc-config,haleydu-test/cimocUpdate,PUFEISERVER,http://res.img.shengda0769.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 c993d35f3cca3cc4d8500e68,QIMANWU,Cimoc-config,haleydu-test/cimocUpdate,QIMANWU,https://cn.zhuzhumh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 5f275dccd7c3414f37684910,QIMIAOMH,Cimoc-config,haleydu-test/cimocUpdate,QIMIAOMH,https://www.qimiaomh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 bc9f807854e0518c159fb6da,SIXMH,Cimoc-config,haleydu-test/cimocUpdate,SIXMH,http://www.jsj66.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -5222,7 +5222,7 @@ f30f278bf041909a96f680c2,FEIXUEMH,Cimoc-config,haleydu-test/cimocUpdate,FEIXUEMH
 9181473dd01edd5d8a243c2f,BOLEFU,Cimoc-config,haleydu-test/cimocUpdate,BOLEFU,http://www.mxqf.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 2b7cc19967a45f174e2a7001,ZERO,Cimoc-config,haleydu-test/cimocUpdate,ZERO,https://www.zerobywdlss.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 c37059d820bee1346feca002,BaoziManHua,Cimoc-config,haleydu-test/cimocUpdate,BaoziManHua,https://cn.baozimhcn.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,native-or-existing-implementation
-ad1eab5cef77dc86b4ee50c9,CoCoManHua,Cimoc-config,haleydu-test/cimocUpdate,CoCoManHua,https://www.colamanga.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
+ad1eab5cef77dc86b4ee50c9,CoCoManHua,Cimoc-config,haleydu-test/cimocUpdate,CoCoManHua,https://www.colamanga.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 17bb34fbcd33f0607be676c2,YiManHua,Cimoc-config,haleydu-test/cimocUpdate,YiManHua,https://m.yimmh.com,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,native-or-existing-implementation
 8e103b105daba0c19ccad9bc,MangaBZManHua,Cimoc-config,haleydu-test/cimocUpdate,MangaBZManHua,http://www.mangabz.com,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
 db3829349b15b8b2a46a8452,YouKuManHua,Cimoc-config,haleydu-test/cimocUpdate,YouKuManHua,https://m.ykmh.net,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,native-or-existing-implementation
@@ -6518,7 +6518,7 @@ fc4e56a0eabe0dfeff0c54fe,☄️ 最次元,Yiciyuan,lin686/legado-comic-sources,h
 5fa104232085e1ab3d9346d2,MangaHasu,Yiciyuan,lin686/legado-comic-sources,http://mangahasu.se,http://mangahasu.se,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
 df6dab5194ac87d6672928a6,x漫画-M,Yiciyuan,lin686/legado-comic-sources,https://www.xmanhua.com,https://www.xmanhua.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
 90e25e14529ead115eb2f2f3,x漫画,Yiciyuan,lin686/legado-comic-sources,https://xmanhua.com,https://xmanhua.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
-b61b851257252f12404984f3,崩坏3漫画,Yiciyuan,lin686/legado-comic-sources,https://comic.bh3.com,https://comic.bh3.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""attention""]",network-error,reference-only; not-compatible-with-target-clients
+b61b851257252f12404984f3,崩坏3漫画,Yiciyuan,lin686/legado-comic-sources,https://comic.bh3.com,https://comic.bh3.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
 f79b60d4d8b8d99e5befd1fc,90漫画,Yiciyuan,lin686/legado-comic-sources,http://www.90mh.org,http://www.90mh.org,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
 e2e39a3eaffa068e139c73a4,山立漫画,Yiciyuan,lin686/legado-comic-sources,https://www.setnmh.com,https://www.setnmh.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""attention""]",network-error,reference-only; not-compatible-with-target-clients
 a1e4988bc85a4cba82a3cf46,漫畫櫃,Yiciyuan,lin686/legado-comic-sources,https://tw.manhuagui.com,https://tw.manhuagui.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
@@ -6609,7 +6609,7 @@ f5737fc0eea1320f477caf4b,147漫画网-M,Yiciyuan,lin686/legado-comic-sources,htt
 d6d6215409e64a55d8745515,搜动漫-M,Yiciyuan,lin686/legado-comic-sources,http://m.soudongman.com,http://m.soudongman.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""attention""]",http-error,reference-only; not-compatible-with-target-clients
 0e83901d963ba80f02f90406,亲亲漫画-M,Yiciyuan,lin686/legado-comic-sources,https://m.acgqd.com,https://m.acgqd.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""attention""]",network-error,reference-only; not-compatible-with-target-clients
 bb82c57694bfb270e21d5849,来漫画,Yiciyuan,lin686/legado-comic-sources,https://www.laimanhua.net,https://www.laimanhua.net,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""attention""]",network-error,reference-only; not-compatible-with-target-clients
-bda73e28e33a99bd6995a7a5,崩坏3漫画,Yiciyuan,lin686/legado-comic-sources,https://comic.bh3.com,https://comic.bh3.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""attention""]",network-error,reference-only; not-compatible-with-target-clients
+bda73e28e33a99bd6995a7a5,崩坏3漫画,Yiciyuan,lin686/legado-comic-sources,https://comic.bh3.com,https://comic.bh3.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
 1138432423680a3507935b86,爱飒漫画-M,Yiciyuan,lin686/legado-comic-sources,https://m.isamanhua.com,https://m.isamanhua.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""attention""]",network-error,reference-only; not-compatible-with-target-clients
 ae5235e6165adb96d909615e,漫外音-M,Yiciyuan,lin686/legado-comic-sources,http://m.manwaiyin.com,http://m.manwaiyin.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients
 028f598302536ab6920df6d0,土豪漫画网-M,Yiciyuan,lin686/legado-comic-sources,https://m.kawazhuyy.com,https://m.kawazhuyy.com,"[""zh""]",unknown,"[""all"", ""chinese"", ""unknown-rating"", ""direct""]",direct-http-reachable,reference-only; not-compatible-with-target-clients

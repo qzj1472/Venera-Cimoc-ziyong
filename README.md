@@ -31,10 +31,10 @@ Cimoc：源更新／导入入口粘贴完整 sourceBaseUrl.json URL，使用你�
 | 分级未确认 | 96 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/unknown-rating/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/unknown-rating/mirror.json) |
 | 画廊／写真／插画 | 20 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/gallery/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/gallery/mirror.json) |
 | 自建服务 | 3 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/self-hosted/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/self-hosted/mirror.json) |
-| 检查主机直连有响应 | 50 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/direct/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/direct/mirror.json) |
+| 检查主机直连有响应 | 51 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/direct/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/direct/mirror.json) |
 | 检查主机代理有响应 | 0 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/proxy/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/proxy/mirror.json) |
 | 需要验证／登录 | 0 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/verification/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/verification/mirror.json) |
-| 访问失败／待复核 | 74 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/attention/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/attention/mirror.json) |
+| 访问失败／待复核 | 73 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/attention/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/attention/mirror.json) |
 
 分类可交叉：中文语言不代表中国大陆站点；日文／韩文标签仅为原文候选，不按站名断定生肉。没有确认分级的保留未知，不能当全年龄。空分类表示尚无可发布的目标客户端实现，其他生态参考项仍保留在完整目录。
 

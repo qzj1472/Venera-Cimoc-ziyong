@@ -1,5 +1,23 @@
 [
   {
+    "key": "BAINIANMH",
+    "role": "source-or-parser-config",
+    "home_url": "https://m.bnman.net/",
+    "homepage_status": "needs-login",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "verification"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": true,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "QIXIMH",
     "role": "source-or-parser-config",
     "home_url": "http://qiximh4.com/",
@@ -14,6 +32,24 @@
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "BAINIAN",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://m.bnman.net/",
+    "homepage_status": "needs-login",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "verification"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },

@@ -2440,12 +2440,12 @@
     "local_record_id": "fca9f387d481624ca8505649",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -96006,13 +96006,13 @@
     "local_record_id": "7c5943781fae282b5b8dbf5b",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "safe",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -98628,12 +98628,12 @@
     "local_record_id": "2537e424988c285cb02df416",
     "normalized_home_url": "https://www.haoduoman.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -98740,12 +98740,12 @@
     "local_record_id": "7c232053c740dd457a01bb25",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -98936,12 +98936,12 @@
     "local_record_id": "8c3c0296de63c2078d97275d",
     "normalized_home_url": "http://www.sumanku.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99636,12 +99636,12 @@
     "local_record_id": "1946facf828b173008293df0",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "needs-login",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "verification"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99776,12 +99776,12 @@
     "local_record_id": "9c9d1812713d2448db90b0ed",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "needs-login",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "verification"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -100112,7 +100112,7 @@
     "local_record_id": "32ebbe699331a4faa0816fb3",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -101316,12 +101316,12 @@
     "local_record_id": "e60fe911b242a5e9a627fafa",
     "normalized_home_url": "http://res.img.shengda0769.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -102100,12 +102100,12 @@
     "local_record_id": "0cf8ac0e53f06cbc67eeb7f2",
     "normalized_home_url": "https://www.colamanga.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -102968,12 +102968,12 @@
     "local_record_id": "a4926f68fce15637bd50bf07",
     "normalized_home_url": "https://www.haoduoman.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103276,12 +103276,12 @@
     "local_record_id": "902bdc084f32e65187559659",
     "normalized_home_url": "http://www.sumanku.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103976,12 +103976,12 @@
     "local_record_id": "7ab1aae8b4f2f3c0dc9e5fd9",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "needs-login",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "verification"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -104116,12 +104116,12 @@
     "local_record_id": "0abf5aba531a07dadd88d907",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "needs-login",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "verification"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -104452,7 +104452,7 @@
     "local_record_id": "8306dc791699260103764198",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -105656,12 +105656,12 @@
     "local_record_id": "9dfa0a1e641d96bf704c6617",
     "normalized_home_url": "http://res.img.shengda0769.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -106440,12 +106440,12 @@
     "local_record_id": "f046c240d33fb0a6c500798f",
     "normalized_home_url": "https://www.colamanga.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107308,12 +107308,12 @@
     "local_record_id": "f7dd3ec3636c10b8b81ed29c",
     "normalized_home_url": "https://www.haoduoman.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107420,12 +107420,12 @@
     "local_record_id": "cb6a27f81a816b29eec91928",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107616,12 +107616,12 @@
     "local_record_id": "afd7f24736dd8fe2d5744d0f",
     "normalized_home_url": "http://www.sumanku.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108316,12 +108316,12 @@
     "local_record_id": "8d1936c8c19c36b851519ac4",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "needs-login",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "verification"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108456,12 +108456,12 @@
     "local_record_id": "0c16b8523cdf5adbcffa7c11",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "needs-login",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "verification"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108792,7 +108792,7 @@
     "local_record_id": "de7c46b2760141e1ee249a16",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -109996,12 +109996,12 @@
     "local_record_id": "dc818e8d67cc2256018b7490",
     "normalized_home_url": "http://res.img.shengda0769.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -110780,12 +110780,12 @@
     "local_record_id": "fc7bf5b72496ee4970cfdf34",
     "normalized_home_url": "https://www.colamanga.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -111648,12 +111648,12 @@
     "local_record_id": "5101468a9caadef54bab4c73",
     "normalized_home_url": "https://www.haoduoman.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -111732,12 +111732,12 @@
     "local_record_id": "d74de0c39f4c574bbe0eab3d",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -111956,12 +111956,12 @@
     "local_record_id": "f3fc3d6ce9612f9320154dc7",
     "normalized_home_url": "http://www.sumanku.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112684,12 +112684,12 @@
     "local_record_id": "adc670b1dd87408922737797",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "needs-login",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "verification"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112824,12 +112824,12 @@
     "local_record_id": "ffce208d9bdc4b318fc490af",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "needs-login",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "verification"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -113160,7 +113160,7 @@
     "local_record_id": "961bdaf8836f3d25a1082ae9",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -114364,12 +114364,12 @@
     "local_record_id": "d1bf347fe25bcd046862ec17",
     "normalized_home_url": "http://res.img.shengda0769.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -115120,12 +115120,12 @@
     "local_record_id": "c89c5fae40ba927f8572f282",
     "normalized_home_url": "https://www.colamanga.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -150640,12 +150640,12 @@
     "local_record_id": "4b3f27e53dfb79078b5fed83",
     "normalized_home_url": "https://www.haoduoman.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -150751,12 +150751,12 @@
     "local_record_id": "ab9acaed9f5ea43c0b3fb277",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -151047,12 +151047,12 @@
     "local_record_id": "d51bebb560b898fee11cdf64",
     "normalized_home_url": "http://www.sumanku.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152009,12 +152009,12 @@
     "local_record_id": "b70c40ba958fcb3e902a6dc2",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "needs-login",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "verification"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152194,12 +152194,12 @@
     "local_record_id": "eabb051fe564720e349fb62b",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "needs-login",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "verification"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152638,7 +152638,7 @@
     "local_record_id": "5a3646d7c68322b2aaaa3772",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -154229,12 +154229,12 @@
     "local_record_id": "10674bcd4b1249b73297d8b9",
     "normalized_home_url": "http://res.img.shengda0769.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -155228,12 +155228,12 @@
     "local_record_id": "ad1eab5cef77dc86b4ee50c9",
     "normalized_home_url": "https://www.colamanga.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -205712,13 +205712,13 @@
     "local_record_id": "b61b851257252f12404984f3",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -209261,13 +209261,13 @@
     "local_record_id": "bda73e28e33a99bd6995a7a5",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },

@@ -54,10 +54,10 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "HAODUOMAN",
+    "key": "MANHUA36",
     "role": "source-or-parser-config",
-    "home_url": "https://www.haoduoman.com/",
-    "homepage_status": "network-error",
+    "home_url": "",
+    "homepage_status": "unverified",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -72,10 +72,10 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "MANHUA36",
+    "key": "YOUMANHUAWU",
     "role": "source-or-parser-config",
-    "home_url": "",
-    "homepage_status": "unverified",
+    "home_url": "https://umh5.com/",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -129,6 +129,24 @@
     "key": "MANHUA90",
     "role": "source-or-parser-config",
     "home_url": "https://www.90mh.org/",
+    "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "SUMANKU",
+    "role": "source-or-parser-config",
+    "home_url": "http://www.sumanku.com/",
     "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
@@ -324,24 +342,6 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "BAINIANMH",
-    "role": "source-or-parser-config",
-    "home_url": "https://m.bnman.net/",
-    "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": true,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "MH360",
     "role": "source-or-parser-config",
     "home_url": "https://m.100fanwo.com/",
@@ -382,24 +382,6 @@
     "role": "url-or-server-or-alias",
     "home_url": "https://www.2animx.com/",
     "homepage_status": "http-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "BAINIAN",
-    "role": "url-or-server-or-alias",
-    "home_url": "https://m.bnman.net/",
-    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -564,7 +546,7 @@
     "key": "DMZJSEARCH",
     "role": "url-or-server-or-alias",
     "home_url": "http://s.acg.dmzj.com/",
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1141,6 +1123,24 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "PUFEISERVER",
+    "role": "url-or-server-or-alias",
+    "home_url": "http://res.img.shengda0769.com/",
+    "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "QIMANWU",
     "role": "url-or-server-or-alias",
     "home_url": "https://cn.zhuzhumh.com/",
@@ -1478,6 +1478,24 @@
     ],
     "classification_evidence": "包子漫画中文别名解析器",
     "has_selectors": true,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "CoCoManHua",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.colamanga.com/",
+    "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
