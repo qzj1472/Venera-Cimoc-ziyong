@@ -448,12 +448,12 @@
     "local_record_id": "79fb988c931395fb8068605d",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2196,12 +2196,12 @@
     "local_record_id": "2264995a5037c40ee4285766",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -98740,12 +98740,12 @@
     "local_record_id": "7c232053c740dd457a01bb25",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -98936,12 +98936,12 @@
     "local_record_id": "8c3c0296de63c2078d97275d",
     "normalized_home_url": "http://www.sumanku.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99636,12 +99636,12 @@
     "local_record_id": "1946facf828b173008293df0",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99776,12 +99776,12 @@
     "local_record_id": "9c9d1812713d2448db90b0ed",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -100112,7 +100112,7 @@
     "local_record_id": "32ebbe699331a4faa0816fb3",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "not-found",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -101316,7 +101316,7 @@
     "local_record_id": "e60fe911b242a5e9a627fafa",
     "normalized_home_url": "http://res.img.shengda0769.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -101624,12 +101624,12 @@
     "local_record_id": "2e15e133933ccd6d1c6a7fe6",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -101652,12 +101652,12 @@
     "local_record_id": "3d4e77c8de9e186aa28b0a15",
     "normalized_home_url": "http://js.haotuyk.top/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -102184,12 +102184,12 @@
     "local_record_id": "e777fa330befe729f5258443",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103276,12 +103276,12 @@
     "local_record_id": "902bdc084f32e65187559659",
     "normalized_home_url": "http://www.sumanku.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103976,12 +103976,12 @@
     "local_record_id": "7ab1aae8b4f2f3c0dc9e5fd9",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -104116,12 +104116,12 @@
     "local_record_id": "0abf5aba531a07dadd88d907",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -104452,7 +104452,7 @@
     "local_record_id": "8306dc791699260103764198",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "not-found",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -105656,7 +105656,7 @@
     "local_record_id": "9dfa0a1e641d96bf704c6617",
     "normalized_home_url": "http://res.img.shengda0769.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -105964,12 +105964,12 @@
     "local_record_id": "3553a6033437262f8e18c0d1",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -105992,12 +105992,12 @@
     "local_record_id": "bed05d5f2b01841e507b2da0",
     "normalized_home_url": "http://js.haotuyk.top/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -106524,12 +106524,12 @@
     "local_record_id": "f8c718a87be2299371c06475",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107420,12 +107420,12 @@
     "local_record_id": "cb6a27f81a816b29eec91928",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107616,12 +107616,12 @@
     "local_record_id": "afd7f24736dd8fe2d5744d0f",
     "normalized_home_url": "http://www.sumanku.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108316,12 +108316,12 @@
     "local_record_id": "8d1936c8c19c36b851519ac4",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108456,12 +108456,12 @@
     "local_record_id": "0c16b8523cdf5adbcffa7c11",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108792,7 +108792,7 @@
     "local_record_id": "de7c46b2760141e1ee249a16",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "not-found",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -109996,7 +109996,7 @@
     "local_record_id": "dc818e8d67cc2256018b7490",
     "normalized_home_url": "http://res.img.shengda0769.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -110304,12 +110304,12 @@
     "local_record_id": "32a6717bb3db18b5ce6dcb96",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -110332,12 +110332,12 @@
     "local_record_id": "0770beb73860d40268006b28",
     "normalized_home_url": "http://js.haotuyk.top/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -110864,12 +110864,12 @@
     "local_record_id": "d27ca5b42643452ab8c622d9",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -111732,12 +111732,12 @@
     "local_record_id": "d74de0c39f4c574bbe0eab3d",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -111956,12 +111956,12 @@
     "local_record_id": "f3fc3d6ce9612f9320154dc7",
     "normalized_home_url": "http://www.sumanku.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112684,12 +112684,12 @@
     "local_record_id": "adc670b1dd87408922737797",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112824,12 +112824,12 @@
     "local_record_id": "ffce208d9bdc4b318fc490af",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -113160,7 +113160,7 @@
     "local_record_id": "961bdaf8836f3d25a1082ae9",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "not-found",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -114364,7 +114364,7 @@
     "local_record_id": "d1bf347fe25bcd046862ec17",
     "normalized_home_url": "http://res.img.shengda0769.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -114672,12 +114672,12 @@
     "local_record_id": "7fd16327b719aaa759a696f9",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -114700,12 +114700,12 @@
     "local_record_id": "7fdc9bdb302f19bf3c71980b",
     "normalized_home_url": "http://js.haotuyk.top/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -115204,12 +115204,12 @@
     "local_record_id": "a111ab13a5d4484d72aa8ddc",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -150751,12 +150751,12 @@
     "local_record_id": "ab9acaed9f5ea43c0b3fb277",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -151047,12 +151047,12 @@
     "local_record_id": "d51bebb560b898fee11cdf64",
     "normalized_home_url": "http://www.sumanku.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152009,12 +152009,12 @@
     "local_record_id": "b70c40ba958fcb3e902a6dc2",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152194,12 +152194,12 @@
     "local_record_id": "eabb051fe564720e349fb62b",
     "normalized_home_url": "https://m.bnman.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152638,7 +152638,7 @@
     "local_record_id": "5a3646d7c68322b2aaaa3772",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "not-found",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -154229,7 +154229,7 @@
     "local_record_id": "10674bcd4b1249b73297d8b9",
     "normalized_home_url": "http://res.img.shengda0769.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -154636,12 +154636,12 @@
     "local_record_id": "61907ba8e40afbed358cbfed",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -154673,12 +154673,12 @@
     "local_record_id": "4088d3727f7b541bc32be948",
     "normalized_home_url": "http://js.haotuyk.top/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -155339,12 +155339,12 @@
     "local_record_id": "db3829349b15b8b2a46a8452",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },

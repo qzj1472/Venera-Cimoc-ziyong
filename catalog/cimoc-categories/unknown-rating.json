@@ -258,14 +258,14 @@
     "key": "YOUMANHUAWU",
     "role": "source-or-parser-config",
     "home_url": "https://umh5.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -391,14 +391,14 @@
     "key": "SUMANKU",
     "role": "source-or-parser-config",
     "home_url": "http://www.sumanku.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -845,14 +845,14 @@
     "key": "BAINIANMH",
     "role": "source-or-parser-config",
     "home_url": "https://m.bnman.net/",
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -935,14 +935,14 @@
     "key": "BAINIAN",
     "role": "url-or-server-or-alias",
     "home_url": "https://m.bnman.net/",
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -1160,7 +1160,7 @@
     "key": "DMZJSEARCH",
     "role": "url-or-server-or-alias",
     "home_url": "http://s.acg.dmzj.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "not-found",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1881,7 +1881,7 @@
     "key": "PUFEISERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://res.img.shengda0769.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -2098,14 +2098,14 @@
     "key": "YKMH",
     "role": "url-or-server-or-alias",
     "home_url": "https://m.ykmh.net/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2116,14 +2116,14 @@
     "key": "YKMH_SERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://js.haotuyk.top/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2400,14 +2400,14 @@
     "key": "YouKuManHua",
     "role": "source-or-parser-config",
     "home_url": "https://m.ykmh.net/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,

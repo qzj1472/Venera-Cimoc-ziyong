@@ -72,24 +72,6 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "YOUMANHUAWU",
-    "role": "source-or-parser-config",
-    "home_url": "https://umh5.com/",
-    "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "BIQUGE",
     "role": "source-or-parser-config",
     "home_url": "https://www.biqu8.xyz/",
@@ -129,24 +111,6 @@
     "key": "MANHUA90",
     "role": "source-or-parser-config",
     "home_url": "https://www.90mh.org/",
-    "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "SUMANKU",
-    "role": "source-or-parser-config",
-    "home_url": "http://www.sumanku.com/",
     "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
@@ -342,6 +306,24 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "BAINIANMH",
+    "role": "source-or-parser-config",
+    "home_url": "https://m.bnman.net/",
+    "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": true,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "MH360",
     "role": "source-or-parser-config",
     "home_url": "https://m.100fanwo.com/",
@@ -382,6 +364,24 @@
     "role": "url-or-server-or-alias",
     "home_url": "https://www.2animx.com/",
     "homepage_status": "http-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "BAINIAN",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://m.bnman.net/",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -546,7 +546,7 @@
     "key": "DMZJSEARCH",
     "role": "url-or-server-or-alias",
     "home_url": "http://s.acg.dmzj.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "not-found",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1126,7 +1126,7 @@
     "key": "PUFEISERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://res.img.shengda0769.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1199,6 +1199,42 @@
     "role": "url-or-server-or-alias",
     "home_url": "http://so.u17.com/",
     "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "YKMH",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://m.ykmh.net/",
+    "homepage_status": "http-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "YKMH_SERVER",
+    "role": "url-or-server-or-alias",
+    "home_url": "http://js.haotuyk.top/",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1504,6 +1540,24 @@
     "role": "source-or-parser-config",
     "home_url": "https://m.yimmh.com/",
     "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "YouKuManHua",
+    "role": "source-or-parser-config",
+    "home_url": "https://m.ykmh.net/",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",

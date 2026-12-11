@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T16:54:39.416800+00:00",
+  "checked_at": "2026-12-11T18:15:29.135164+00:00",
   "feeds": [
     {
       "repository": "Junkrat9527/venera-sources",
@@ -24,8 +24,7 @@
     {
       "repository": "meaninglesslyy/venera-config",
       "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/index.json",
-      "status": "failed-retain-previous",
-      "error": "HTTP Error 421: Misdirected Request"
+      "status": "fetched"
     },
     {
       "repository": "venera-app/venera-configs",
@@ -33,7 +32,7 @@
       "status": "fetched"
     }
   ],
-  "scripts_refreshed": 244,
+  "scripts_refreshed": 270,
   "script_failures": [],
   "cimoc": [
     {

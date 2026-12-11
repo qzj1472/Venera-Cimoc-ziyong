@@ -1739,6 +1739,12 @@
       },
       {
         "key": "wnacg",
+        "repository": "meaninglesslyy/venera-config",
+        "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/fixed&enhanced/wnacg-fixed.js",
+        "sha256": "ddde67aa7f0d0506dcede78835627e26a6ad35468fc557471bfdf66667137f63"
+      },
+      {
+        "key": "wnacg",
         "repository": "venera-app/venera-configs",
         "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/wnacg.js",
         "sha256": "545a6d818d012c1e5799d6aaf7ecd09798969acb840166ee7c56de6d02201df0"
