@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T18:15:29.135164+00:00",
+  "checked_at": "2026-12-12T16:57:07.074586+00:00",
   "feeds": [
     {
       "repository": "Junkrat9527/venera-sources",
@@ -32,7 +32,7 @@
       "status": "fetched"
     }
   ],
-  "scripts_refreshed": 270,
+  "scripts_refreshed": 269,
   "script_failures": [],
   "cimoc": [
     {
@@ -50,8 +50,8 @@
     {
       "feed": "cimoc-gitcode",
       "url": "https://raw.gitcode.com/Haleydutest/cupdate/raw/main/sourceBaseUrl.json",
-      "status": "fetched",
-      "sha256": "3a0b46a3310e8876d1f5bc782ca6273408a495b131e5e43ce61342dcda953129"
+      "status": "failed-retain-previous",
+      "error": "HTTP Error 418: "
     },
     {
       "feed": "cimoc-github",

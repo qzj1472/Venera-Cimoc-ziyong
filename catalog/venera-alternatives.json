@@ -175,7 +175,7 @@
         "key": "bilimanga",
         "repository": "handahao666-boop/venera_comic_source",
         "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bilimanga.js",
-        "sha256": "4304ce11e947b6a9f5d0caebe43ed5b2c21711c4bc68c0f6799a62ca76927d3d"
+        "sha256": "86db063c9a3756273718b26eead8678737592920be14a4381d4878de6faae41b"
       },
       {
         "key": "bilimanga",
@@ -1572,12 +1572,6 @@
         "repository": "handahao666-boop/venera_comic_source",
         "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rumanhua_fixed_v16.js",
         "sha256": "3727590e9d05ea769173ba7a1d9ae4169d7460cb2f3d7c38f71220d42e2a0512"
-      },
-      {
-        "key": "rumanhua",
-        "repository": "meaninglesslyy/venera-config",
-        "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/rumanhua.js",
-        "sha256": "017847c6901f8e491c28e6cb7b3da2a3475e6512b88374ecd41b7922dcca38a7"
       }
     ]
   },

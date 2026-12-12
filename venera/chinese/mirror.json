@@ -74,7 +74,7 @@
   {
     "name": "嗶哩漫畫",
     "key": "bilimanga",
-    "version": "1.2.7",
+    "version": "1.2.9",
     "fileName": "bilimanga.js",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bilimanga.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
@@ -437,7 +437,7 @@
     "version": "1.0.1",
     "fileName": "manhuawu.js",
     "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
@@ -591,6 +591,15 @@
     "fileName": "rumanhua_fixed_v15.js",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rumanhua_fixed_v16.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "如漫画",
+    "key": "rumanhua2",
+    "version": "2.0.0",
+    "fileName": "rumanhua2.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/rumanhua.js",
+    "description": "中文 / 分级未确认；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.0.0"
   },
   {

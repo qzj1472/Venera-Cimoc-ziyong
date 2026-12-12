@@ -19,22 +19,22 @@ Cimoc：源更新／导入入口粘贴完整 sourceBaseUrl.json URL，使用你�
 
 | 分类 | 条目数 | 原始入口 | 镜像入口 |
 | --- | ---: | --- | --- |
-| 全部 | 124 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/all/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/all/mirror.json) |
+| 全部 | 125 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/all/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/all/mirror.json) |
 | 国内平台 | 9 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/china/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/china/mirror.json) |
-| 中文 | 82 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/chinese/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/chinese/mirror.json) |
+| 中文 | 83 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/chinese/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/chinese/mirror.json) |
 | 国际／其他语言 | 26 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/international/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/international/mirror.json) |
 | 日文／生肉候选 | 5 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/japanese/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/japanese/mirror.json) |
 | 韩文／生肉候选 | 1 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/korean/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/korean/mirror.json) |
 | 成人 | 17 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/adult/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/adult/mirror.json) |
 | 混合分级 | 11 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/mixed/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/mixed/mirror.json) |
 | 上游标注全年龄 | 0 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/safe/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/safe/mirror.json) |
-| 分级未确认 | 96 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/unknown-rating/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/unknown-rating/mirror.json) |
+| 分级未确认 | 97 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/unknown-rating/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/unknown-rating/mirror.json) |
 | 画廊／写真／插画 | 20 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/gallery/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/gallery/mirror.json) |
 | 自建服务 | 3 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/self-hosted/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/self-hosted/mirror.json) |
-| 检查主机直连有响应 | 51 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/direct/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/direct/mirror.json) |
+| 检查主机直连有响应 | 50 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/direct/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/direct/mirror.json) |
 | 检查主机代理有响应 | 0 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/proxy/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/proxy/mirror.json) |
 | 需要验证／登录 | 0 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/verification/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/verification/mirror.json) |
-| 访问失败／待复核 | 73 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/attention/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/attention/mirror.json) |
+| 访问失败／待复核 | 75 | [导入](https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/attention/index.json) | [镜像](https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/attention/mirror.json) |
 
 分类可交叉：中文语言不代表中国大陆站点；日文／韩文标签仅为原文候选，不按站名断定生肉。没有确认分级的保留未知，不能当全年龄。空分类表示尚无可发布的目标客户端实现，其他生态参考项仍保留在完整目录。
 
@@ -42,7 +42,7 @@ Cimoc 使用完整配置；[Cimoc 分类表](catalog/cimoc.csv)用于查看 key�
 
 ## 当前覆盖与状态
 
-- Venera：124 个去重后的实现；1 个本项目新增源、20 个 Apache-2.0 转换源随仓库提供，103 个通过上游脚本 URL 导入。
+- Venera：125 个去重后的实现；1 个本项目新增源、20 个 Apache-2.0 转换源随仓库提供，104 个通过上游脚本 URL 导入。
 - Cimoc：155 项兼容配置。基线为 miuscapp 公开配置；保留原站点地址，仅将两个更新回退字段指回本仓库。
 - 跨生态参考目录：8542 条记录；格式不兼容的条目标记 reference-only，不混入客户端索引。
 - 访问成功只证明当时取得响应；搜索、详情、章节、图片和实际宿主阅读分别验收。当前实际 APK read-verified 数量为 0；适配环境的搜索到图片抽测见 [运行记录](docs/runtime-smoke.json)。
