@@ -191,7 +191,7 @@
   {
     "name": "GalleryEpic",
     "key": "galleryepic",
-    "version": "1.0.0",
+    "version": "1.1.1",
     "fileName": "galleryepic.js",
     "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/galleryepic.js",
     "description": "分级未确认；来源 meaninglesslyy/venera-config；阅读未验收",
@@ -627,15 +627,6 @@
     "fileName": "xiutaku.js",
     "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/xiutaku.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
-    "minAppVersion": "1.6.0"
-  },
-  {
-    "name": "yande.re",
-    "key": "yandere",
-    "version": "4.9.3",
-    "fileName": "yandere.js",
-    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
-    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   },
   {
