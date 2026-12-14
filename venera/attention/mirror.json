@@ -432,15 +432,6 @@
     "minAppVersion": "1.0.0"
   },
   {
-    "name": "漫画屋",
-    "key": "manhuawu",
-    "version": "1.0.1",
-    "fileName": "manhuawu.js",
-    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "漫蛙",
     "key": "manwa",
     "version": "1.1.6",
@@ -502,15 +493,6 @@
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mycomic.js",
     "description": "分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.6"
-  },
-  {
-    "name": "nhentai",
-    "key": "nhentai",
-    "version": "1.1.2",
-    "fileName": "nhentai.js",
-    "url": "https://cdn.jsdmirror.com/gh/maplessovo/venera-configs@e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
-    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
-    "minAppVersion": "1.0.0"
   },
   {
     "name": "鸟鸟韩漫",

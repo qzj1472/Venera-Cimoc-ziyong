@@ -157,7 +157,7 @@
     "key": "ffppt",
     "version": "1.0.8",
     "fileName": "ffppt.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ffppt.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/ffppt.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -355,7 +355,7 @@
     "key": "lanraragi",
     "version": "1.2.0",
     "fileName": "lanraragi.js",
-    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/lanraragi.js",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/lanraragi.js",
     "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -382,7 +382,7 @@
     "key": "manga51",
     "version": "1.2.0",
     "fileName": "manga51.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga51.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manga51.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -432,20 +432,11 @@
     "minAppVersion": "1.0.0"
   },
   {
-    "name": "漫画屋",
-    "key": "manhuawu",
-    "version": "1.0.1",
-    "fileName": "manhuawu.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "漫蛙",
     "key": "manwa",
     "version": "1.1.6",
     "fileName": "manwa.js",
-    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwa.js",
+    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/manwa.js",
     "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -502,15 +493,6 @@
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mycomic.js",
     "description": "分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.6"
-  },
-  {
-    "name": "nhentai",
-    "key": "nhentai",
-    "version": "1.1.2",
-    "fileName": "nhentai.js",
-    "url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
-    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
-    "minAppVersion": "1.0.0"
   },
   {
     "name": "鸟鸟韩漫",
