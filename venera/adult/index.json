@@ -139,7 +139,7 @@
     "key": "picacg",
     "version": "1.0.6",
     "fileName": "picacg.js",
-    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/picacg.js",
     "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.0.0"
   },

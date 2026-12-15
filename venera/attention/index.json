@@ -157,7 +157,7 @@
     "key": "ffppt",
     "version": "1.0.8",
     "fileName": "ffppt.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/ffppt.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ffppt.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -319,7 +319,7 @@
     "key": "kavita",
     "version": "1.0.0",
     "fileName": "kavita.js",
-    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/kavita.js",
     "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -355,7 +355,7 @@
     "key": "lanraragi",
     "version": "1.2.0",
     "fileName": "lanraragi.js",
-    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/lanraragi.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/lanraragi.js",
     "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -432,11 +432,20 @@
     "minAppVersion": "1.0.0"
   },
   {
+    "name": "漫画屋",
+    "key": "manhuawu",
+    "version": "1.0.1",
+    "fileName": "manhuawu.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "漫蛙",
     "key": "manwa",
     "version": "1.1.6",
     "fileName": "manwa.js",
-    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/manwa.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manwa.js",
     "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -526,7 +535,7 @@
     "key": "picacg",
     "version": "1.0.6",
     "fileName": "picacg.js",
-    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/picacg.js",
     "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.0.0"
   },

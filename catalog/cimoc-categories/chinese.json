@@ -323,7 +323,7 @@
     "key": "U17",
     "role": "url-or-server-or-alias",
     "home_url": "http://www.u17.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -334,7 +334,7 @@
       "china",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "有妖气中文漫画平台",
     "has_selectors": false,

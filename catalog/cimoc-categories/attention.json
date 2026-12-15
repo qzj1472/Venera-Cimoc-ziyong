@@ -1,5 +1,23 @@
 [
   {
+    "key": "BILIMANHUA",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.bilimanga.net/",
+    "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "MYCOMIC",
     "role": "source-or-parser-config",
     "home_url": "https://mycomic.com/",
@@ -180,6 +198,24 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "MANHUAWU",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.mhua5.com/",
+    "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": true,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "VOMIC",
     "role": "source-or-parser-config",
     "home_url": "",
@@ -202,24 +238,6 @@
     "role": "source-or-parser-config",
     "home_url": "https://www.tuho123.com/",
     "homepage_status": "http-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "YOUDM",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.udm123.com/",
-    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1213,68 +1231,10 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "U17",
-    "role": "url-or-server-or-alias",
-    "home_url": "http://www.u17.com/",
-    "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [
-      "zh"
-    ],
-    "region": "china",
-    "categories": [
-      "all",
-      "china",
-      "chinese",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "有妖气中文漫画平台",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "U17_SO",
     "role": "url-or-server-or-alias",
     "home_url": "http://so.u17.com/",
     "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "YKMH",
-    "role": "url-or-server-or-alias",
-    "home_url": "https://m.ykmh.net/",
-    "homepage_status": "http-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "YKMH_SERVER",
-    "role": "url-or-server-or-alias",
-    "home_url": "http://js.haotuyk.top/",
-    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1580,24 +1540,6 @@
     "role": "source-or-parser-config",
     "home_url": "https://m.yimmh.com/",
     "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "YouKuManHua",
-    "role": "source-or-parser-config",
-    "home_url": "https://m.ykmh.net/",
-    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",

@@ -432,6 +432,15 @@
     "minAppVersion": "1.0.0"
   },
   {
+    "name": "漫画屋",
+    "key": "manhuawu",
+    "version": "1.0.1",
+    "fileName": "manhuawu.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/manhuawu.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "漫蛙",
     "key": "manwa",
     "version": "1.1.6",
