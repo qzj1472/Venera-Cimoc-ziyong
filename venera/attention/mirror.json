@@ -45,6 +45,15 @@
     "minAppVersion": "1.4.0"
   },
   {
+    "name": "《崩坏3》IP站",
+    "key": "bh3",
+    "version": "1.0.2",
+    "fileName": "bh3.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/bh3.js",
+    "description": "国内平台 / 中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "嗶哩漫畫",
     "key": "bilimanga",
     "version": "1.2.9",
@@ -423,6 +432,15 @@
     "minAppVersion": "1.6.0"
   },
   {
+    "name": "漫画社",
+    "key": "manhuashe",
+    "version": "1.0.2",
+    "fileName": "manhuashe.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/manhuashe.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "香蕉漫画",
     "key": "manhuauo_banana_v2",
     "version": "1.0.3",
@@ -430,15 +448,6 @@
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuauo_fixed_v2.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
-  },
-  {
-    "name": "漫画屋",
-    "key": "manhuawu",
-    "version": "1.0.1",
-    "fileName": "manhuawu.js",
-    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
   },
   {
     "name": "漫蛙",
@@ -502,6 +511,15 @@
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mycomic.js",
     "description": "分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.6"
+  },
+  {
+    "name": "nhentai",
+    "key": "nhentai",
+    "version": "1.1.2",
+    "fileName": "nhentai.js",
+    "url": "https://cdn.jsdmirror.com/gh/maplessovo/venera-configs@e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
+    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.0.0"
   },
   {
     "name": "鸟鸟韩漫",
@@ -618,6 +636,15 @@
     "fileName": "xiutaku.js",
     "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/xiutaku.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "yande.re",
+    "key": "yandere",
+    "version": "4.9.3",
+    "fileName": "yandere.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   },
   {

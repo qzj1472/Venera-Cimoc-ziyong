@@ -174,12 +174,12 @@
     "local_record_id": "845843f5ec3cee60e79386ff",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -1000,12 +1000,12 @@
     "local_record_id": "0202b19dbb4c666920e7b318",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -1090,12 +1090,12 @@
     "local_record_id": "b6e19462ed6bd719f765b5c8",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -1876,12 +1876,12 @@
     "local_record_id": "d99aeacb0c7c89580cc510b6",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2440,12 +2440,12 @@
     "local_record_id": "fca9f387d481624ca8505649",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2470,12 +2470,12 @@
     "local_record_id": "c25d15890d2517d479b7ce5b",
     "normalized_home_url": "https://www.311s.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2560,12 +2560,12 @@
     "local_record_id": "5e2924b8fc13700cb98ac250",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -3640,12 +3640,12 @@
     "local_record_id": "f95026a94d5c88fa8ff79b0b",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -4038,12 +4038,12 @@
     "local_record_id": "ce25c5a06083a3f7d254942a",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -6366,12 +6366,12 @@
     "local_record_id": "46e0595626e02a16fd5dd871",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -6400,12 +6400,12 @@
     "local_record_id": "f320a18a4a71bb0502b5aad3",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -7158,12 +7158,12 @@
     "local_record_id": "86b6d623cac138d7ede46d74",
     "normalized_home_url": "https://yande.re/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -8068,12 +8068,12 @@
     "local_record_id": "b4b62437962c8576254e2d2b",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -12794,7 +12794,7 @@
     "local_record_id": "6841f1331bb5763204a38cd0",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -12802,7 +12802,7 @@
       "international",
       "japanese",
       "adult",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -13762,13 +13762,13 @@
     "local_record_id": "28e3428f3512f5b3ce59898c",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -14070,13 +14070,13 @@
     "local_record_id": "d9b50cfc6f9128e1f639eba0",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -96006,13 +96006,13 @@
     "local_record_id": "7c5943781fae282b5b8dbf5b",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "safe",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -96093,13 +96093,13 @@
     "local_record_id": "55d00bf4bf30de01df5026d2",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -97285,13 +97285,13 @@
     "local_record_id": "0fc62c5debb37ad06216db3d",
     "normalized_home_url": "https://www.311s.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -97314,13 +97314,13 @@
     "local_record_id": "8c46ca5e6b52625b5cd0f0f1",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "safe",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -97583,13 +97583,13 @@
     "local_record_id": "abfa39a8e1aa45d79600426b",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -98376,12 +98376,12 @@
     "local_record_id": "0dbe57d8c5fc7b86749055ad",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -98404,12 +98404,12 @@
     "local_record_id": "dce89f5923c6c8d2cbdb0bfb",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99076,12 +99076,12 @@
     "local_record_id": "ca71a3b8f00e72f320815824",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -102716,12 +102716,12 @@
     "local_record_id": "cb59b17fd05c6beb28f892c4",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -102744,12 +102744,12 @@
     "local_record_id": "913e86781d8805d31c5b4e1f",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103416,12 +103416,12 @@
     "local_record_id": "14fa2210ad02481e675b6e3d",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107056,12 +107056,12 @@
     "local_record_id": "f8f08e6b7fed351749ac6736",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107084,12 +107084,12 @@
     "local_record_id": "d89592577f25fbe2999cc8d4",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107756,12 +107756,12 @@
     "local_record_id": "4a4c75c65d39e91fdd5edb55",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -111396,12 +111396,12 @@
     "local_record_id": "a57cd54b72ff8968ff807173",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -111424,12 +111424,12 @@
     "local_record_id": "dea16490e024307b66dcf6e2",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112124,12 +112124,12 @@
     "local_record_id": "ad09fc26353b3bc3ad33dc3e",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -117050,12 +117050,12 @@
     "local_record_id": "750f8267a6925cbda509250d",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "adult",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -149272,13 +149272,13 @@
     "local_record_id": "6eaf0cbfa368121d0288617d",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -150307,12 +150307,12 @@
     "local_record_id": "5141c13da9c8eee5909b2b40",
     "normalized_home_url": "https://www.bilimanga.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -150344,12 +150344,12 @@
     "local_record_id": "eaabc1afe0fb575c7e3fa4fb",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -151269,12 +151269,12 @@
     "local_record_id": "5e1d844ad9e341de2ec085e4",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -205712,13 +205712,13 @@
     "local_record_id": "b61b851257252f12404984f3",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -206375,13 +206375,13 @@
     "local_record_id": "83e78d8975c8a3be6f5c8525",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -209261,13 +209261,13 @@
     "local_record_id": "bda73e28e33a99bd6995a7a5",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -212069,13 +212069,13 @@
     "local_record_id": "1d2db1bdb2347731246ef9c3",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -213489,12 +213489,12 @@
     "local_record_id": "7ef11928eda610f6e7e9e3fc",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },

@@ -1,7 +1,7 @@
 ﻿key,role,home_url,languages,region,categories,homepage_status,content_rating,classification_evidence,has_selectors,reading_status,upstream
 GUILUOLIMANHUA,source-or-parser-config,http://m.ymgjmh.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
-BILIMANHUA,source-or-parser-config,https://www.bilimanga.net/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
-MYCOMIC,source-or-parser-config,https://mycomic.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
+BILIMANHUA,source-or-parser-config,https://www.bilimanga.net/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
+MYCOMIC,source-or-parser-config,https://mycomic.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 DUMANWU,source-or-parser-config,http://dumanwu1.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 DUMANWUORG,source-or-parser-config,https://www.dumanwu.org/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 QIMANHUA,source-or-parser-config,https://www.qimanwu.org/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
@@ -25,7 +25,7 @@ GODAMH,source-or-parser-config,https://m.g-mh.org/,[],unknown,"[""all"", ""unkno
 GoDaMH,source-or-parser-config,https://cn.godamanga.art/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 BODONGMH,source-or-parser-config,https://ikmmh.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",http-error,unknown,未确认站点地区及语言，保留未知,True,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 MH160CC,source-or-parser-config,https://www.mh160mh.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
-MANHUAWU,source-or-parser-config,https://www.mhua5.com/,[],unknown,"[""all"", ""unknown-rating"", ""attention""]",network-error,unknown,未确认站点地区及语言，保留未知,True,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
+MANHUAWU,source-or-parser-config,https://www.mhua5.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,True,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 BOLEMH,source-or-parser-config,https://bbboy.cc/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 MKZHAN,source-or-parser-config,https://comic.mkzhan.com/,"[""zh""]",china,"[""all"", ""china"", ""chinese"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,漫客栈官方中文平台,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json
 XMANHUA,source-or-parser-config,https://xmanhua.com/,[],unknown,"[""all"", ""unknown-rating"", ""direct""]",direct-http-reachable,unknown,未确认站点地区及语言，保留未知,False,unverified,https://miuscapp.com/cimoc/sourceBaseUrl.json

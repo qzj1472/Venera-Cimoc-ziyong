@@ -2,7 +2,7 @@
   {
     "repository": "Junkrat9527/venera-sources",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/311.js",
-    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/311.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/311.js",
     "sha256": "ec1cc9c7c3fe451b574848c44ffccf1827978ee62aa5690e1c811045e9b2731c",
     "metadata": {
       "className": "S311",
@@ -82,7 +82,7 @@
   {
     "repository": "Junkrat9527/venera-sources",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/banana.js",
-    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/banana.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/banana.js",
     "sha256": "8ed30b390d9c74c696d045f6067336a0a46e607764a4c7d76357c46585595515",
     "metadata": {
       "className": "XiangJiaoManHua",
@@ -690,7 +690,7 @@
   {
     "repository": "Junkrat9527/venera-sources",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/kavita.js",
-    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/kavita.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/kavita.js",
     "sha256": "65173ae4eb4a57f33f867a67f9030078b49b7386b8a02ab5829e1966f4d47763",
     "metadata": {
       "className": "Kavita",
@@ -706,7 +706,7 @@
   {
     "repository": "Junkrat9527/venera-sources",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/komga.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/komga.js",
+    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/komga.js",
     "sha256": "2aa5b4e7d4b32bf282f86168b22af091d7436f4e3ad603defb7b6df738a36908",
     "metadata": {
       "className": "Komga",
@@ -818,7 +818,7 @@
   {
     "repository": "Junkrat9527/venera-sources",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manga51.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manga51.js",
+    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/manga51.js",
     "sha256": "c6fba1ceade91d1913cfd2a1bfcb143e9df8d8679f7dc6d54ab4be0fddff19ab",
     "metadata": {
       "className": "Manga51",
@@ -1054,7 +1054,7 @@
   {
     "repository": "Junkrat9527/venera-sources",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mh4399.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mh4399.js",
+    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/mh4399.js",
     "sha256": "4e25bc428ac5284288bc680eadcb810216b00c2e0df6840550eb198bc04647de",
     "metadata": {
       "className": "Mh4399",
@@ -1158,7 +1158,7 @@
   {
     "repository": "Junkrat9527/venera-sources",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mycomic.js",
-    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/mycomic.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/mycomic.js",
     "sha256": "0d1ee97148833716ff4b667872e28d14c751a17720c6518edcff1fd91c116448",
     "metadata": {
       "className": "MyComic",
@@ -1344,7 +1344,7 @@
   {
     "repository": "Junkrat9527/venera-sources",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/rumanhua_fixed_v16.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/rumanhua_fixed_v16.js",
+    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/rumanhua_fixed_v16.js",
     "sha256": "3727590e9d05ea769173ba7a1d9ae4169d7460cb2f3d7c38f71220d42e2a0512",
     "metadata": {
       "className": "RuManHua",
@@ -1360,7 +1360,7 @@
   {
     "repository": "Junkrat9527/venera-sources",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sfacg_manhua.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sfacg_manhua.js",
+    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/sfacg_manhua.js",
     "sha256": "5d9d9c36ea32e270f1aeaea09b69476d3c1cf78f9597d4e67889c660bf2fffa1",
     "metadata": {
       "className": "SfacgManhua",
@@ -1492,7 +1492,7 @@
   {
     "repository": "Junkrat9527/venera-sources",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/dm5.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/dm5.js",
+    "download_url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/sources/dm5.js",
     "sha256": "0adf399b0eab25937f07a9b6b23c044b7ebee8b75f1d30dcd55a1a8a4a5a400a",
     "metadata": {
       "className": "Dm5Source",
@@ -2529,7 +2529,7 @@
   {
     "repository": "handahao666-boop/venera_comic_source",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
+    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/lizimh.js",
     "sha256": "51450326c6bff18d8fde7744aff9d822e2341908c4863fd7c48af28ce42f9ac7",
     "metadata": {
       "className": "Lizimh",
@@ -2564,7 +2564,7 @@
   {
     "repository": "handahao666-boop/venera_comic_source",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga51.js",
-    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manga51.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga51.js",
     "sha256": "c6fba1ceade91d1913cfd2a1bfcb143e9df8d8679f7dc6d54ab4be0fddff19ab",
     "metadata": {
       "className": "Manga51",
@@ -2755,7 +2755,7 @@
   {
     "repository": "handahao666-boop/venera_comic_source",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh160.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/mh160.js",
+    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mh160.js",
     "sha256": "128fa2bafac08ee8765d55409562823e1c3995a6dad396707c8f2802ecf6f6dc",
     "metadata": {
       "className": "Mh160Source",
@@ -2898,7 +2898,7 @@
   {
     "repository": "handahao666-boop/venera_comic_source",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/relamanhua.js",
-    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/relamanhua.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/relamanhua.js",
     "sha256": "02e74b777aa3e51bc06a0bb6550c73a785be98e0bb79f55baa83bce5e9106e59",
     "metadata": {
       "className": "RelaManhuaSource",
@@ -3041,7 +3041,7 @@
   {
     "repository": "handahao666-boop/venera_comic_source",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/toomics.js",
-    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/toomics.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/toomics.js",
     "sha256": "3151796678a25b83f3f1e52222f89b2c1d28af85c52f093e9750db013270c5ee",
     "metadata": {
       "className": "ToomicsChineseSource",
@@ -3129,7 +3129,7 @@
   {
     "repository": "handahao666-boop/venera_comic_source",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/youku.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/youku.js",
+    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/youku.js",
     "sha256": "ae5fba5713b3398d6d40b9dc3a016050078d692af10d4f99d7d786c05a4d0d40",
     "metadata": {
       "className": "YKMHSource",
@@ -3650,7 +3650,7 @@
   {
     "repository": "meaninglesslyy/venera-config",
     "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/zerobyw33.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/normal_comic/zerobyw33.js",
+    "download_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/normal_comic/zerobyw33.js",
     "sha256": "17b9a4ae12100e367b54c116d5ee9810a9520eacbf7ab46cf930fe6485dd2fe7",
     "metadata": {
       "className": "ZeroByW33",
@@ -3762,7 +3762,7 @@
   {
     "repository": "meaninglesslyy/venera-config",
     "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplaytele.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosplaytele.js",
+    "download_url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/cosplaytele.js",
     "sha256": "dd6e35d1a5b603cb21b615c2c0d97b92ff26515bbe52b2fdbe950a528f4a56e2",
     "metadata": {
       "className": "CosplayTele",
@@ -4002,7 +4002,7 @@
   {
     "repository": "venera-app/venera-configs",
     "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/baozi.js",
-    "download_url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/baozi.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/baozi.js",
     "sha256": "6ccb52e7734e54c6dfcfcb9729adb46409f1e5c9d83bbda54313b066013e4255",
     "metadata": {
       "className": "Baozi",
@@ -4232,7 +4232,7 @@
   {
     "repository": "venera-app/venera-configs",
     "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jm.js",
-    "download_url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/jm.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jm.js",
     "sha256": "a91bc8cc8b1a69eda20cdf2a04deea3fe0522baf2de84caa0c851211cb5f78ad",
     "metadata": {
       "className": "JM",
@@ -4248,7 +4248,7 @@
   {
     "repository": "venera-app/venera-configs",
     "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
-    "download_url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/kavita.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
     "sha256": "65173ae4eb4a57f33f867a67f9030078b49b7386b8a02ab5829e1966f4d47763",
     "metadata": {
       "className": "Kavita",
@@ -4460,7 +4460,7 @@
   {
     "repository": "venera-app/venera-configs",
     "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
-    "download_url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/picacg.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
     "sha256": "a404719b7f3f338911dd0a8a77a73fc50c6aa22048cf6458413f7b5a5a9d152b",
     "metadata": {
       "className": "Picacg",
@@ -4508,7 +4508,7 @@
   {
     "repository": "venera-app/venera-configs",
     "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/ykmh.js",
-    "download_url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/ykmh.js",
+    "download_url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/ykmh.js",
     "sha256": "c03ea3696420c3e71b0a638c9d8a3a3666d20ce0d0095e6b13970a27186fea4b",
     "metadata": {
       "className": "YKMHSource",

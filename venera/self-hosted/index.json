@@ -4,7 +4,7 @@
     "key": "kavita",
     "version": "1.0.0",
     "fileName": "kavita.js",
-    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/kavita.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
     "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.4.0"
   },

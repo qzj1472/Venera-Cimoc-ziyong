@@ -1,41 +1,5 @@
 [
   {
-    "key": "BILIMANHUA",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.bilimanga.net/",
-    "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "MYCOMIC",
-    "role": "source-or-parser-config",
-    "home_url": "https://mycomic.com/",
-    "homepage_status": "http-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "DUMANWUORG",
     "role": "source-or-parser-config",
     "home_url": "https://www.dumanwu.org/",
@@ -184,24 +148,6 @@
     "role": "source-or-parser-config",
     "home_url": "https://ikmmh.com/",
     "homepage_status": "http-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": true,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "MANHUAWU",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.mhua5.com/",
-    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",

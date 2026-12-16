@@ -45,6 +45,15 @@
     "minAppVersion": "1.4.0"
   },
   {
+    "name": "《崩坏3》IP站",
+    "key": "bh3",
+    "version": "1.0.2",
+    "fileName": "bh3.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/bh3.js",
+    "description": "国内平台 / 中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "嗶哩漫畫",
     "key": "bilimanga",
     "version": "1.2.9",
@@ -319,7 +328,7 @@
     "key": "kavita",
     "version": "1.0.0",
     "fileName": "kavita.js",
-    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/kavita.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/kavita.js",
     "description": "分级未确认 / 自建服务；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -364,7 +373,7 @@
     "key": "lizimh",
     "version": "1.2.4",
     "fileName": "lizimh.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/lizimh.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.2.2"
   },
@@ -382,7 +391,7 @@
     "key": "manga51",
     "version": "1.2.0",
     "fileName": "manga51.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manga51.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga51.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -423,6 +432,15 @@
     "minAppVersion": "1.6.0"
   },
   {
+    "name": "漫画社",
+    "key": "manhuashe",
+    "version": "1.0.2",
+    "fileName": "manhuashe.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuashe.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "香蕉漫画",
     "key": "manhuauo_banana_v2",
     "version": "1.0.3",
@@ -430,15 +448,6 @@
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuauo_fixed_v2.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
-  },
-  {
-    "name": "漫画屋",
-    "key": "manhuawu",
-    "version": "1.0.1",
-    "fileName": "manhuawu.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
   },
   {
     "name": "漫蛙",
@@ -504,6 +513,15 @@
     "minAppVersion": "1.4.6"
   },
   {
+    "name": "nhentai",
+    "key": "nhentai",
+    "version": "1.1.2",
+    "fileName": "nhentai.js",
+    "url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
+    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
     "name": "鸟鸟韩漫",
     "key": "nnhanman",
     "version": "1.1.1",
@@ -535,7 +553,7 @@
     "key": "picacg",
     "version": "1.0.6",
     "fileName": "picacg.js",
-    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/picacg.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
     "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -621,6 +639,15 @@
     "minAppVersion": "1.6.0"
   },
   {
+    "name": "yande.re",
+    "key": "yandere",
+    "version": "4.9.3",
+    "fileName": "yandere.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画；来源 Junkrat9527/venera-sources；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
     "name": "野蛮漫画",
     "key": "yemancomic",
     "version": "0.1.2",
@@ -634,7 +661,7 @@
     "key": "ykmh",
     "version": "1.0.7",
     "fileName": "ykmh.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/youku.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/youku.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.0"
   },
