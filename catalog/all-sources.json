@@ -1000,12 +1000,12 @@
     "local_record_id": "0202b19dbb4c666920e7b318",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -1556,12 +1556,12 @@
     "local_record_id": "b5c07808544d523a9d9ea7a8",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -1876,12 +1876,12 @@
     "local_record_id": "d99aeacb0c7c89580cc510b6",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2440,12 +2440,12 @@
     "local_record_id": "fca9f387d481624ca8505649",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2470,12 +2470,12 @@
     "local_record_id": "c25d15890d2517d479b7ce5b",
     "normalized_home_url": "https://www.311s.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -5396,12 +5396,12 @@
     "local_record_id": "ed9f7667b3248c28955cc2c4",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -5426,12 +5426,12 @@
     "local_record_id": "42daef24cb968429921b589c",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -6366,12 +6366,12 @@
     "local_record_id": "46e0595626e02a16fd5dd871",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -7158,12 +7158,12 @@
     "local_record_id": "86b6d623cac138d7ede46d74",
     "normalized_home_url": "https://yande.re/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -14070,13 +14070,13 @@
     "local_record_id": "d9b50cfc6f9128e1f639eba0",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -96006,13 +96006,13 @@
     "local_record_id": "7c5943781fae282b5b8dbf5b",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "safe",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -97285,13 +97285,13 @@
     "local_record_id": "0fc62c5debb37ad06216db3d",
     "normalized_home_url": "https://www.311s.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -97583,13 +97583,13 @@
     "local_record_id": "abfa39a8e1aa45d79600426b",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -98404,12 +98404,12 @@
     "local_record_id": "dce89f5923c6c8d2cbdb0bfb",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99272,12 +99272,12 @@
     "local_record_id": "65715a589543b3f04619e305",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -102744,12 +102744,12 @@
     "local_record_id": "913e86781d8805d31c5b4e1f",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103612,12 +103612,12 @@
     "local_record_id": "a6915b33c0bc1505a75f6bea",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107084,12 +107084,12 @@
     "local_record_id": "d89592577f25fbe2999cc8d4",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107952,12 +107952,12 @@
     "local_record_id": "b6090015203e31bb805fbaca",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -111424,12 +111424,12 @@
     "local_record_id": "dea16490e024307b66dcf6e2",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112320,12 +112320,12 @@
     "local_record_id": "37f4eb5bca1d67d4cca6299f",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -150344,12 +150344,12 @@
     "local_record_id": "eaabc1afe0fb575c7e3fa4fb",
     "normalized_home_url": "https://mycomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -151528,12 +151528,12 @@
     "local_record_id": "5deaa1420419b69821803c65",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -205712,13 +205712,13 @@
     "local_record_id": "b61b851257252f12404984f3",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -209261,13 +209261,13 @@
     "local_record_id": "bda73e28e33a99bd6995a7a5",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },

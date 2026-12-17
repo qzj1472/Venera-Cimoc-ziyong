@@ -39,14 +39,14 @@
     "key": "MYCOMIC",
     "role": "source-or-parser-config",
     "home_url": "https://mycomic.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -611,14 +611,14 @@
     "key": "LAIMH",
     "role": "source-or-parser-config",
     "home_url": "https://www.laimanhua88.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
