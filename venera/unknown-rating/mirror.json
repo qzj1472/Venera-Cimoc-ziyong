@@ -77,13 +77,13 @@
     "version": "1.0.2",
     "fileName": "bh3.js",
     "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/bh3.js",
-    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "国内平台 / 中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
     "name": "嗶哩漫畫",
     "key": "bilimanga",
-    "version": "1.2.9",
+    "version": "1.3.1",
     "fileName": "bilimanga.js",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/bilimanga.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
@@ -230,7 +230,7 @@
     "version": "1.0.0",
     "fileName": "favcomic.js",
     "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/favcomic.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {

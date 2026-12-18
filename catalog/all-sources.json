@@ -174,12 +174,12 @@
     "local_record_id": "845843f5ec3cee60e79386ff",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -1556,12 +1556,12 @@
     "local_record_id": "b5c07808544d523a9d9ea7a8",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2440,12 +2440,12 @@
     "local_record_id": "fca9f387d481624ca8505649",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2890,12 +2890,12 @@
     "local_record_id": "35c0e8ca6de4b03ceb217911",
     "normalized_home_url": "https://www.favcomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -5396,12 +5396,12 @@
     "local_record_id": "ed9f7667b3248c28955cc2c4",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -5426,12 +5426,12 @@
     "local_record_id": "42daef24cb968429921b589c",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -6400,12 +6400,12 @@
     "local_record_id": "f320a18a4a71bb0502b5aad3",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -8068,12 +8068,12 @@
     "local_record_id": "b4b62437962c8576254e2d2b",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -12794,7 +12794,7 @@
     "local_record_id": "6841f1331bb5763204a38cd0",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -12802,7 +12802,7 @@
       "international",
       "japanese",
       "adult",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -14490,13 +14490,13 @@
     "local_record_id": "417bcf6f43d9013d032bb371",
     "normalized_home_url": "https://www.favcomic.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "adult",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -96006,13 +96006,13 @@
     "local_record_id": "7c5943781fae282b5b8dbf5b",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "safe",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -98740,12 +98740,12 @@
     "local_record_id": "7c232053c740dd457a01bb25",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99272,12 +99272,12 @@
     "local_record_id": "65715a589543b3f04619e305",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -101512,12 +101512,12 @@
     "local_record_id": "1857fe089b526673c6767ddf",
     "normalized_home_url": "http://www.u17.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103612,12 +103612,12 @@
     "local_record_id": "a6915b33c0bc1505a75f6bea",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -105852,12 +105852,12 @@
     "local_record_id": "792bcdfa031c51c7626984d7",
     "normalized_home_url": "http://www.u17.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107420,12 +107420,12 @@
     "local_record_id": "cb6a27f81a816b29eec91928",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107952,12 +107952,12 @@
     "local_record_id": "b6090015203e31bb805fbaca",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -110192,12 +110192,12 @@
     "local_record_id": "a65d028933bcdee98bdcbf29",
     "normalized_home_url": "http://www.u17.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -111732,12 +111732,12 @@
     "local_record_id": "d74de0c39f4c574bbe0eab3d",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112320,12 +112320,12 @@
     "local_record_id": "37f4eb5bca1d67d4cca6299f",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -114560,12 +114560,12 @@
     "local_record_id": "ba3362922d8afa6eb385514d",
     "normalized_home_url": "http://www.u17.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -117050,12 +117050,12 @@
     "local_record_id": "750f8267a6925cbda509250d",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "adult",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -150751,12 +150751,12 @@
     "local_record_id": "ab9acaed9f5ea43c0b3fb277",
     "normalized_home_url": "https://umh5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -151528,12 +151528,12 @@
     "local_record_id": "5deaa1420419b69821803c65",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -154488,12 +154488,12 @@
     "local_record_id": "3ab977cfcfea43875a7f2b58",
     "normalized_home_url": "http://www.u17.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -205712,13 +205712,13 @@
     "local_record_id": "b61b851257252f12404984f3",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -209261,13 +209261,13 @@
     "local_record_id": "bda73e28e33a99bd6995a7a5",
     "normalized_home_url": "https://comic.bh3.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -212069,13 +212069,13 @@
     "local_record_id": "1d2db1bdb2347731246ef9c3",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -213489,12 +213489,12 @@
     "local_record_id": "7ef11928eda610f6e7e9e3fc",
     "normalized_home_url": "https://nhentai.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
