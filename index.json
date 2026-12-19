@@ -4,7 +4,7 @@
     "key": "GfmhApp",
     "version": "1.3.0",
     "fileName": "GfmhApp.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/gfmh.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/gfmh.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -67,7 +67,7 @@
     "key": "baozi",
     "version": "1.2.2",
     "fileName": "baozi.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/baozi.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baozi.js",
     "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -265,7 +265,7 @@
     "key": "everiaclub",
     "version": "1.1.0",
     "fileName": "everiaclub.js",
-    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/everiaclub.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/everiaclub.js",
     "description": "成人 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -355,7 +355,7 @@
     "key": "guixiu_pic",
     "version": "1.2.0",
     "fileName": "guixiu_pic.js",
-    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/guixiu.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/guixiu.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -598,7 +598,7 @@
     "key": "manga_dex",
     "version": "1.1.1",
     "fileName": "manga_dex.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga_dex.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manga_dex.js",
     "description": "国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -815,7 +815,7 @@
     "version": "1.1.2",
     "fileName": "nhentai.js",
     "url": "https://raw.githubusercontent.com/maplessovo/venera-configs/e5fdb81f64e05beb5d25e98a43a05e2011d81569/nhentai.js",
-    "description": "国际／其他语言 / 成人 / 检查主机直连有响应；来源 laincat/vensrc；阅读未验收",
+    "description": "国际／其他语言 / 成人；来源 laincat/vensrc；阅读未验收",
     "minAppVersion": "1.0.0"
   },
   {
@@ -877,7 +877,7 @@
     "key": "qq_comic_official_v1",
     "version": "1.0.3",
     "fileName": "qq_comic_official_v1.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tencent_comic_official.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/tencent_comic_official.js",
     "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -940,7 +940,7 @@
     "key": "shonen_jump_plus",
     "version": "1.2.0",
     "fileName": "shonen_jump_plus.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/shonen_jump_plus.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/shonen_jump_plus.js",
     "description": "国际／其他语言 / 日文／生肉候选 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
