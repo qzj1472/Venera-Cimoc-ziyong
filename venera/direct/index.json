@@ -9,15 +9,6 @@
     "minAppVersion": "1.0.0"
   },
   {
-    "name": "漫画柜",
-    "key": "ManHuaGui",
-    "version": "1.2.1",
-    "fileName": "ManHuaGui.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuagui.js",
-    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.4.0"
-  },
-  {
     "name": "包子漫画",
     "key": "baozi",
     "version": "1.2.2",
@@ -25,6 +16,15 @@
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baozi.js",
     "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "《崩坏3》IP站",
+    "key": "bh3",
+    "version": "1.0.2",
+    "fileName": "bh3.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/bh3.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
   },
   {
     "name": "CCC追漫台",
@@ -40,7 +40,7 @@
     "key": "comic_walker",
     "version": "1.0.1",
     "fileName": "comic_walker.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comic_walker.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/comic_walker.js",
     "description": "国际／其他语言 / 日文／生肉候选 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -211,7 +211,7 @@
     "key": "manga_dex",
     "version": "1.1.1",
     "fileName": "manga_dex.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manga_dex.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manga_dex.js",
     "description": "国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -283,7 +283,7 @@
     "key": "mkzhan",
     "version": "1.0.0",
     "fileName": "mkzhan.js",
-    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
+    "url": "https://raw.githubusercontent.com/diandianmi77/cimoc-sources/main/mkzhan.js",
     "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 diandianmi77/cimoc-sources；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -337,7 +337,7 @@
     "key": "qq_comic_official_v1",
     "version": "1.0.3",
     "fileName": "qq_comic_official_v1.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/tencent_comic_official.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tencent_comic_official.js",
     "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -448,15 +448,6 @@
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/xmanhua.js",
     "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.0.0"
-  },
-  {
-    "name": "yande.re",
-    "key": "yandere",
-    "version": "4.9.3",
-    "fileName": "yandere.js",
-    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
-    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机直连有响应；来源 Junkrat9527/venera-sources；阅读未验收",
-    "minAppVersion": "1.6.0"
   },
   {
     "name": "杂志迷",

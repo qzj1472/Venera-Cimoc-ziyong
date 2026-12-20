@@ -39,14 +39,14 @@
     "key": "MYCOMIC",
     "role": "source-or-parser-config",
     "home_url": "https://mycomic.com/",
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -611,14 +611,14 @@
     "key": "LAIMH",
     "role": "source-or-parser-config",
     "home_url": "https://www.laimanhua88.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -665,14 +665,14 @@
     "key": "YOUDM",
     "role": "source-or-parser-config",
     "home_url": "https://www.udm123.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -1490,7 +1490,7 @@
     "key": "IKANMAN",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.manhuagui.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -1500,7 +1500,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "漫画柜中文阅读",
     "has_selectors": false,
@@ -1511,7 +1511,7 @@
     "key": "IKANMANTW",
     "role": "url-or-server-or-alias",
     "home_url": "https://tw.manhuagui.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh-Hant"
@@ -1521,7 +1521,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "漫画柜繁体分区，不据域名前缀推定运营地区",
     "has_selectors": false,
@@ -1532,14 +1532,14 @@
     "key": "IKANMANSERVER",
     "role": "url-or-server-or-alias",
     "home_url": "https://i.hamreus.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2366,14 +2366,14 @@
     "key": "DUMH",
     "role": "source-or-parser-config",
     "home_url": "https://m.7stary.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -2721,14 +2721,14 @@
     "key": "DuManHua",
     "role": "source-or-parser-config",
     "home_url": "https://m.7stary.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
