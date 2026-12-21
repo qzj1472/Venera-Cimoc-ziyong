@@ -668,24 +668,6 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "MANHUATAI",
-    "role": "url-or-server-or-alias",
-    "home_url": "https://www.kanman.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "MANHUATAIPIC",
     "role": "url-or-server-or-alias",
     "home_url": "https://m.kanman.com/",
@@ -885,6 +867,24 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "YKMH",
+    "role": "url-or-server-or-alias",
+    "home_url": "https://m.ykmh.net/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "YKMH_SERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://js.haotuyk.top/",
@@ -939,9 +939,45 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "CoCoManHua",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.colamanga.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "MangaBZManHua",
     "role": "source-or-parser-config",
     "home_url": "http://www.mangabz.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "YouKuManHua",
+    "role": "source-or-parser-config",
+    "home_url": "https://m.ykmh.net/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -996,24 +1032,6 @@
     "key": "BoLeFu",
     "role": "source-or-parser-config",
     "home_url": "http://boyjj.cc/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "ManHuaTai",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.kanman.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],

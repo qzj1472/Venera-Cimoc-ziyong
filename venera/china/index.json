@@ -49,7 +49,7 @@
     "key": "mkzhan",
     "version": "1.0.0",
     "fileName": "mkzhan.js",
-    "url": "https://raw.githubusercontent.com/diandianmi77/cimoc-sources/main/mkzhan.js",
+    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
     "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 diandianmi77/cimoc-sources；阅读未验收",
     "minAppVersion": "1.4.0"
   },

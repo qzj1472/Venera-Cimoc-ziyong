@@ -31,7 +31,7 @@
     "key": "comic_walker",
     "version": "1.0.1",
     "fileName": "comic_walker.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/comic_walker.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comic_walker.js",
     "description": "国际／其他语言 / 日文／生肉候选 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -49,7 +49,7 @@
     "key": "comick",
     "version": "1.2.0",
     "fileName": "comick.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/comick.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comick.js",
     "description": "国际／其他语言 / 混合分级；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.0"
   },

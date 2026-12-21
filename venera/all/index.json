@@ -58,7 +58,7 @@
     "key": "baihehui",
     "version": "1.0.0",
     "fileName": "baihehui.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/baihehui.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baihehui.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -130,7 +130,7 @@
     "key": "comic_walker",
     "version": "1.0.1",
     "fileName": "comic_walker.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/comic_walker.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comic_walker.js",
     "description": "国际／其他语言 / 日文／生肉候选 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -157,7 +157,7 @@
     "key": "comick",
     "version": "1.2.0",
     "fileName": "comick.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/comick.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comick.js",
     "description": "国际／其他语言 / 混合分级；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -184,7 +184,7 @@
     "key": "cosblay",
     "version": "1.0.0",
     "fileName": "cosblay.js",
-    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/cosblay.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/cosblay.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -292,7 +292,7 @@
     "key": "foamgirl",
     "version": "1.2.3",
     "fileName": "foamgirl.js",
-    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/foamgirl.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/foamgirl.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -535,7 +535,7 @@
     "key": "laimanhua_split",
     "version": "1.2.1",
     "fileName": "laimanhua_split.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/laimanhua_split_hosts_v1.2.1_configurable.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/laimanhua_split_hosts_v1.2.1_configurable.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -760,7 +760,7 @@
     "key": "mkzhan",
     "version": "1.0.0",
     "fileName": "mkzhan.js",
-    "url": "https://raw.githubusercontent.com/diandianmi77/cimoc-sources/main/mkzhan.js",
+    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
     "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 diandianmi77/cimoc-sources；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -859,7 +859,7 @@
     "key": "picacg",
     "version": "1.0.6",
     "fileName": "picacg.js",
-    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/picacg.js",
     "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -1003,7 +1003,7 @@
     "key": "twoimg_people",
     "version": "1.1.1",
     "fileName": "twoimg_people.js",
-    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/twoimg.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/twoimg.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -1012,7 +1012,7 @@
     "key": "v2ph",
     "version": "1.2.0",
     "fileName": "v2ph.js",
-    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/v2ph.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/v2ph.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },

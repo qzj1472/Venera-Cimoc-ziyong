@@ -1688,14 +1688,14 @@
     "key": "MANHUATAI",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.kanman.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2179,14 +2179,14 @@
     "key": "YKMH",
     "role": "url-or-server-or-alias",
     "home_url": "https://m.ykmh.net/",
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2502,14 +2502,14 @@
     "key": "CoCoManHua",
     "role": "source-or-parser-config",
     "home_url": "https://www.colamanga.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2556,14 +2556,14 @@
     "key": "YouKuManHua",
     "role": "source-or-parser-config",
     "home_url": "https://m.ykmh.net/",
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2703,14 +2703,14 @@
     "key": "ManHuaTai",
     "role": "source-or-parser-config",
     "home_url": "https://www.kanman.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
