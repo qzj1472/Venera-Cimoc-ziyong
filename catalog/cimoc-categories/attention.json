@@ -162,6 +162,24 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "MANHUAWU",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.mhua5.com/",
+    "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": true,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "VOMIC",
     "role": "source-or-parser-config",
     "home_url": "",
@@ -219,6 +237,24 @@
     "key": "XINXINMH",
     "role": "source-or-parser-config",
     "home_url": "https://so.77mh.nl/",
+    "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": true,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "HAOMAN8",
+    "role": "source-or-parser-config",
+    "home_url": "https://m.zaimanhua.com/",
     "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
@@ -564,7 +600,7 @@
     "key": "DMZJSERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://v3api.dmzj.com/",
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1186,7 +1222,7 @@
     "key": "PUFEISERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://res.img.shengda0769.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1250,6 +1286,28 @@
       "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "U17",
+    "role": "url-or-server-or-alias",
+    "home_url": "http://www.u17.com/",
+    "homepage_status": "network-error",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "attention"
+    ],
+    "classification_evidence": "有妖气中文漫画平台",
     "has_selectors": false,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"

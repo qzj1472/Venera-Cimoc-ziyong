@@ -362,7 +362,7 @@
   {
     "name": "栗子漫画",
     "key": "lizimh",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "fileName": "lizimh.js",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
@@ -437,7 +437,7 @@
     "version": "1.0.1",
     "fileName": "manhuawu.js",
     "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {

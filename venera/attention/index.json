@@ -31,7 +31,7 @@
     "key": "aman8",
     "version": "1.0.0",
     "fileName": "aman8.js",
-    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/aman.js",
+    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/aman.js",
     "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -274,7 +274,7 @@
     "key": "jcomic",
     "version": "1.0.0",
     "fileName": "jcomic.js",
-    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jcomic.js",
+    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/jcomic.js",
     "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.4.6"
   },
@@ -346,7 +346,7 @@
     "key": "laimanhua_split",
     "version": "1.2.1",
     "fileName": "laimanhua_split.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/laimanhua_split_hosts_v1.2.1_configurable.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/laimanhua_split_hosts_v1.2.1_configurable.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -362,7 +362,7 @@
   {
     "name": "栗子漫画",
     "key": "lizimh",
-    "version": "1.2.4",
+    "version": "1.2.5",
     "fileName": "lizimh.js",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/lizimh.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
@@ -430,6 +430,15 @@
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuauo_fixed_v2.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "漫画屋",
+    "key": "manhuawu",
+    "version": "1.0.1",
+    "fileName": "manhuawu.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
   },
   {
     "name": "漫蛙",
@@ -535,7 +544,7 @@
     "key": "picacg",
     "version": "1.0.6",
     "fileName": "picacg.js",
-    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/picacg.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
     "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -589,7 +598,7 @@
     "key": "twoimg_people",
     "version": "1.1.1",
     "fileName": "twoimg_people.js",
-    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/twoimg.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/twoimg.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -598,7 +607,7 @@
     "key": "v2ph",
     "version": "1.2.0",
     "fileName": "v2ph.js",
-    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/v2ph.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/v2ph.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },

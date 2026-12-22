@@ -316,24 +316,6 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "MANHUAWU",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.mhua5.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": true,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "BOLEMH",
     "role": "source-or-parser-config",
     "home_url": "https://bbboy.cc/",
@@ -496,24 +478,6 @@
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "HAOMAN8",
-    "role": "source-or-parser-config",
-    "home_url": "https://m.zaimanhua.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": true,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
@@ -797,28 +761,6 @@
       "direct"
     ],
     "classification_evidence": "腾讯动漫移动站",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "U17",
-    "role": "url-or-server-or-alias",
-    "home_url": "http://www.u17.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [
-      "zh"
-    ],
-    "region": "china",
-    "categories": [
-      "all",
-      "china",
-      "chinese",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "有妖气中文漫画平台",
     "has_selectors": false,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
