@@ -1,10 +1,10 @@
 {
-  "venera_sources": 125,
+  "venera_sources": 126,
   "venera_vendored_apache": 20,
   "venera_native": 1,
-  "venera_upstream_links": 104,
+  "venera_upstream_links": 105,
   "venera_categories": {
-    "all": 125,
+    "all": 126,
     "china": 9,
     "chinese": 83,
     "international": 26,
@@ -13,10 +13,10 @@
     "adult": 17,
     "mixed": 11,
     "safe": 0,
-    "unknown-rating": 97,
+    "unknown-rating": 98,
     "gallery": 20,
     "self-hosted": 3,
-    "direct": 50,
+    "direct": 51,
     "proxy": 0,
     "verification": 0,
     "attention": 75

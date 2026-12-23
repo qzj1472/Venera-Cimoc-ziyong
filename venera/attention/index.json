@@ -31,7 +31,7 @@
     "key": "aman8",
     "version": "1.0.0",
     "fileName": "aman8.js",
-    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/aman.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/aman.js",
     "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -43,6 +43,15 @@
     "url": "https://raw.githubusercontent.com/Micqiyue/venera-sources/cee408d01603fd2466eefd66bbd2084218862965/asura_scans.js",
     "description": "国际／其他语言 / 分级未确认；来源 laincat/vensrc；阅读未验收",
     "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "Asuratoons",
+    "key": "asuratoons",
+    "version": "1.1.0",
+    "fileName": "asuratoons.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/raw_comic/asuratoons.js",
+    "description": "分级未确认；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
   },
   {
     "name": "百合会",
@@ -166,7 +175,7 @@
     "key": "foamgirl",
     "version": "1.2.3",
     "fileName": "foamgirl.js",
-    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/foamgirl.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/foamgirl.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -346,7 +355,7 @@
     "key": "laimanhua_split",
     "version": "1.2.1",
     "fileName": "laimanhua_split.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/laimanhua_split_hosts_v1.2.1_configurable.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/laimanhua_split_hosts_v1.2.1_configurable.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -432,15 +441,6 @@
     "minAppVersion": "1.0.0"
   },
   {
-    "name": "漫画屋",
-    "key": "manhuawu",
-    "version": "1.0.1",
-    "fileName": "manhuawu.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "漫蛙",
     "key": "manwa",
     "version": "1.1.6",
@@ -463,7 +463,7 @@
     "key": "manwang",
     "version": "1.2.0",
     "fileName": "manwang.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwang_fixed_v120.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manwang_fixed_v120.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -643,7 +643,7 @@
     "key": "yemancomic",
     "version": "0.1.2",
     "fileName": "yemancomic.js",
-    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/yemancomic.js",
+    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/sources/yemancomic.js",
     "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   },

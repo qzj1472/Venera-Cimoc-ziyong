@@ -316,6 +316,24 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "MANHUAWU",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.mhua5.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": true,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "BOLEMH",
     "role": "source-or-parser-config",
     "home_url": "https://bbboy.cc/",
@@ -359,24 +377,6 @@
     "key": "XMANHUA",
     "role": "source-or-parser-config",
     "home_url": "https://xmanhua.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "VOMIC2",
-    "role": "source-or-parser-config",
-    "home_url": "http://www.vomicmh.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -446,9 +446,9 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "YOUDM",
+    "key": "SHOUJIMH",
     "role": "source-or-parser-config",
-    "home_url": "https://www.udm123.com/",
+    "home_url": "http://www.gmanhua.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -464,9 +464,9 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "SHOUJIMH",
+    "key": "HAOMAN8",
     "role": "source-or-parser-config",
-    "home_url": "http://www.gmanhua.com/",
+    "home_url": "https://m.zaimanhua.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -477,7 +477,7 @@
       "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
+    "has_selectors": true,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
@@ -766,6 +766,28 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "U17",
+    "role": "url-or-server-or-alias",
+    "home_url": "http://www.u17.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [
+      "zh"
+    ],
+    "region": "china",
+    "categories": [
+      "all",
+      "china",
+      "chinese",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "有妖气中文漫画平台",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "WEBTOON",
     "role": "url-or-server-or-alias",
     "home_url": "https://m.webtoons.com/",
@@ -877,24 +899,6 @@
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "CoCoManHua",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.colamanga.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
