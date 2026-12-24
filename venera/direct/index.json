@@ -54,15 +54,6 @@
     "minAppVersion": "1.6.3"
   },
   {
-    "name": "Comic Fury 中文",
-    "key": "comicfury",
-    "version": "1.0.0",
-    "fileName": "comicfury.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/comicfury.js",
-    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "拷贝漫画",
     "key": "copy_manga",
     "version": "1.7.2",
@@ -225,24 +216,6 @@
     "minAppVersion": "1.0.0"
   },
   {
-    "name": "漫画社",
-    "key": "manhuashe",
-    "version": "1.0.2",
-    "fileName": "manhuashe.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuashe.js",
-    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
-    "name": "漫画屋",
-    "key": "manhuawu",
-    "version": "1.0.1",
-    "fileName": "manhuawu.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "漫画1234",
     "key": "mh1234",
     "version": "1.0.0",
@@ -337,7 +310,7 @@
     "key": "qq_comic_official_v1",
     "version": "1.0.3",
     "fileName": "qq_comic_official_v1.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tencent_comic_official.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/tencent_comic_official.js",
     "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -346,7 +319,7 @@
     "key": "rawkuma",
     "version": "1.1.0",
     "fileName": "rawkuma.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rawkuma.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/rawkuma.js",
     "description": "国际／其他语言 / 日文／生肉候选 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },

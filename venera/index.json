@@ -158,7 +158,7 @@
     "version": "1.0.0",
     "fileName": "comicfury.js",
     "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/comicfury.js",
-    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 国际／其他语言 / 混合分级；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
@@ -454,7 +454,7 @@
     "key": "jcomic",
     "version": "1.0.0",
     "fileName": "jcomic.js",
-    "url": "https://raw.githubusercontent.com/venera-app/venera-configs/main/jcomic.js",
+    "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/jcomic.js",
     "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.4.6"
   },
@@ -662,7 +662,7 @@
     "version": "1.0.2",
     "fileName": "manhuashe.js",
     "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuashe.js",
-    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
@@ -680,7 +680,7 @@
     "version": "1.0.1",
     "fileName": "manhuawu.js",
     "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
@@ -706,7 +706,7 @@
     "key": "manwang",
     "version": "1.2.0",
     "fileName": "manwang.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manwang_fixed_v120.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwang_fixed_v120.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.0"
   },
@@ -859,7 +859,7 @@
     "key": "pic12345",
     "version": "1.0.1",
     "fileName": "pic12345.js",
-    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/pic12345.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/pic12345.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -886,7 +886,7 @@
     "key": "qq_comic_official_v1",
     "version": "1.0.3",
     "fileName": "qq_comic_official_v1.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tencent_comic_official.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/tencent_comic_official.js",
     "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -895,7 +895,7 @@
     "key": "rawkuma",
     "version": "1.1.0",
     "fileName": "rawkuma.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/rawkuma.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/rawkuma.js",
     "description": "国际／其他语言 / 日文／生肉候选 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -1093,7 +1093,7 @@
     "key": "yemancomic",
     "version": "0.1.2",
     "fileName": "yemancomic.js",
-    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/sources/yemancomic.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sources/yemancomic.js",
     "description": "中文 / 分级未确认；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -1102,7 +1102,7 @@
     "key": "ykmh",
     "version": "1.0.7",
     "fileName": "ykmh.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/youku.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/youku.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.0"
   },

@@ -162,10 +162,10 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "VOMIC",
+    "key": "MANHUAWU",
     "role": "source-or-parser-config",
-    "home_url": "",
-    "homepage_status": "unverified",
+    "home_url": "https://www.mhua5.com/",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -175,15 +175,15 @@
       "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
+    "has_selectors": true,
     "reading_status": "unverified",
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "VOMIC2",
+    "key": "VOMIC",
     "role": "source-or-parser-config",
-    "home_url": "http://www.vomicmh.com/",
-    "homepage_status": "network-error",
+    "home_url": "",
+    "homepage_status": "unverified",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -216,9 +216,9 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "YOUDM",
+    "key": "LAIMH",
     "role": "source-or-parser-config",
-    "home_url": "https://www.udm123.com/",
+    "home_url": "https://www.laimanhua88.com/",
     "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
@@ -490,24 +490,6 @@
     "role": "url-or-server-or-alias",
     "home_url": "https://chuixue2.xiluweb.com/",
     "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "CHUIYAO",
-    "role": "url-or-server-or-alias",
-    "home_url": "http://m.chuiyao.com/",
-    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",

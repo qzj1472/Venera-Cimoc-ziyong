@@ -1556,12 +1556,12 @@
     "local_record_id": "b5c07808544d523a9d9ea7a8",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2470,12 +2470,12 @@
     "local_record_id": "c25d15890d2517d479b7ce5b",
     "normalized_home_url": "https://www.311s.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2560,12 +2560,12 @@
     "local_record_id": "5e2924b8fc13700cb98ac250",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2830,12 +2830,12 @@
     "local_record_id": "4aceb16af6f752b2bda5a726",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -5396,12 +5396,12 @@
     "local_record_id": "ed9f7667b3248c28955cc2c4",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -5426,12 +5426,12 @@
     "local_record_id": "42daef24cb968429921b589c",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -16730,12 +16730,12 @@
     "local_record_id": "5df5ca7cfb879e4a6ea1cda3",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16758,13 +16758,13 @@
     "local_record_id": "f4245443cc08ddc4da8667b5",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16787,13 +16787,13 @@
     "local_record_id": "b056aebedb1c2ba571b637af",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16816,13 +16816,13 @@
     "local_record_id": "d08cdb343c38c96ca9418354",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16845,13 +16845,13 @@
     "local_record_id": "5e363187a29e8e42d723e9c5",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16874,13 +16874,13 @@
     "local_record_id": "11a416be412e970e04a0bdc4",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16903,13 +16903,13 @@
     "local_record_id": "ce3500fbda0f53affa9783b3",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16932,13 +16932,13 @@
     "local_record_id": "55e93ae2a5500f26b4fde2cb",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16961,14 +16961,14 @@
     "local_record_id": "2b26c3b4b7b621bea179cdd6",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "japanese",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16991,13 +16991,13 @@
     "local_record_id": "3de92a3f55453c1edfb5ae95",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -17020,13 +17020,13 @@
     "local_record_id": "cb89d7f20e6d2ffac440fd73",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -17049,13 +17049,13 @@
     "local_record_id": "5878bc62531f0861051cb7a9",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -17078,13 +17078,13 @@
     "local_record_id": "2fbb61d1b117f58df2f398d7",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -17107,13 +17107,13 @@
     "local_record_id": "a822e4b67345c658c13f7464",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -97285,13 +97285,13 @@
     "local_record_id": "0fc62c5debb37ad06216db3d",
     "normalized_home_url": "https://www.311s.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -97314,13 +97314,13 @@
     "local_record_id": "8c46ca5e6b52625b5cd0f0f1",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "safe",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -99076,12 +99076,12 @@
     "local_record_id": "ca71a3b8f00e72f320815824",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99216,12 +99216,12 @@
     "local_record_id": "d0a3b48887c77bf4b6dbc6de",
     "normalized_home_url": "http://www.vomicmh.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99272,12 +99272,12 @@
     "local_record_id": "65715a589543b3f04619e305",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99356,12 +99356,12 @@
     "local_record_id": "2405fef73b16683301e0ffbe",
     "normalized_home_url": "https://www.udm123.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99972,12 +99972,12 @@
     "local_record_id": "608e1c62f79203969c888471",
     "normalized_home_url": "http://m.chuiyao.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103416,12 +103416,12 @@
     "local_record_id": "14fa2210ad02481e675b6e3d",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103556,12 +103556,12 @@
     "local_record_id": "c79395f484e1d29318bd6dbc",
     "normalized_home_url": "http://www.vomicmh.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103612,12 +103612,12 @@
     "local_record_id": "a6915b33c0bc1505a75f6bea",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103696,12 +103696,12 @@
     "local_record_id": "4c6440999d14bc33b8750d94",
     "normalized_home_url": "https://www.udm123.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -104312,12 +104312,12 @@
     "local_record_id": "9c84ab63e422b08f75b66080",
     "normalized_home_url": "http://m.chuiyao.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107756,12 +107756,12 @@
     "local_record_id": "4a4c75c65d39e91fdd5edb55",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107896,12 +107896,12 @@
     "local_record_id": "d948043a6e557cd9b5ada42c",
     "normalized_home_url": "http://www.vomicmh.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107952,12 +107952,12 @@
     "local_record_id": "b6090015203e31bb805fbaca",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108036,12 +108036,12 @@
     "local_record_id": "6271310b68504afd3dfb4a03",
     "normalized_home_url": "https://www.udm123.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108652,12 +108652,12 @@
     "local_record_id": "7a6ad34ae3e75b0a0dc91088",
     "normalized_home_url": "http://m.chuiyao.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112124,12 +112124,12 @@
     "local_record_id": "ad09fc26353b3bc3ad33dc3e",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112264,12 +112264,12 @@
     "local_record_id": "c3d07c0526835d309ece4742",
     "normalized_home_url": "http://www.vomicmh.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112320,12 +112320,12 @@
     "local_record_id": "37f4eb5bca1d67d4cca6299f",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112404,12 +112404,12 @@
     "local_record_id": "026a132eea3a3cbf2a57f689",
     "normalized_home_url": "https://www.udm123.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -113020,12 +113020,12 @@
     "local_record_id": "8a31aa2466505d6fe110e531",
     "normalized_home_url": "http://m.chuiyao.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -150032,13 +150032,13 @@
     "local_record_id": "0fdaa068d2a2d4d8e661a62e",
     "normalized_home_url": "http://www.vomicmh.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -151269,12 +151269,12 @@
     "local_record_id": "5e1d844ad9e341de2ec085e4",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -151454,12 +151454,12 @@
     "local_record_id": "356f99a19733ded4c2b483d7",
     "normalized_home_url": "http://www.vomicmh.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -151528,12 +151528,12 @@
     "local_record_id": "5deaa1420419b69821803c65",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -151639,12 +151639,12 @@
     "local_record_id": "56300a6a0931a6a707449933",
     "normalized_home_url": "https://www.udm123.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152453,12 +152453,12 @@
     "local_record_id": "8cbc13a709a23b337b268515",
     "normalized_home_url": "http://m.chuiyao.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -206375,13 +206375,13 @@
     "local_record_id": "83e78d8975c8a3be6f5c8525",
     "normalized_home_url": "https://www.mhua5.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },

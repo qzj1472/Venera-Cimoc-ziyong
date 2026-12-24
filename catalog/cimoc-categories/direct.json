@@ -316,24 +316,6 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "MANHUAWU",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.mhua5.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": true,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "BOLEMH",
     "role": "source-or-parser-config",
     "home_url": "https://bbboy.cc/",
@@ -392,9 +374,9 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "LAIMH",
+    "key": "VOMIC2",
     "role": "source-or-parser-config",
-    "home_url": "https://www.laimanhua88.com/",
+    "home_url": "http://www.vomicmh.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -431,6 +413,24 @@
     "key": "KUMANWU",
     "role": "source-or-parser-config",
     "home_url": "http://www.kumwu2.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "YOUDM",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.udm123.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
@@ -521,6 +521,24 @@
     "key": "CARTOONMAD",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.cartoonmad.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
+    "key": "CHUIYAO",
+    "role": "url-or-server-or-alias",
+    "home_url": "http://m.chuiyao.com/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
