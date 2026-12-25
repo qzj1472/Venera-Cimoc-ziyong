@@ -392,6 +392,24 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
+    "key": "LAIMH",
+    "role": "source-or-parser-config",
+    "home_url": "https://www.laimanhua88.com/",
+    "homepage_status": "direct-http-reachable",
+    "content_rating": "unknown",
+    "languages": [],
+    "region": "unknown",
+    "categories": [
+      "all",
+      "unknown-rating",
+      "direct"
+    ],
+    "classification_evidence": "未确认站点地区及语言，保留未知",
+    "has_selectors": false,
+    "reading_status": "unverified",
+    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
+  },
+  {
     "key": "GUOGUOMH",
     "role": "source-or-parser-config",
     "home_url": "https://d9zfb53b.lstool.xyz/",
@@ -849,24 +867,6 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "YKMH",
-    "role": "url-or-server-or-alias",
-    "home_url": "https://m.ykmh.net/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "YKMH_SERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://js.haotuyk.top/",
@@ -924,24 +924,6 @@
     "key": "MangaBZManHua",
     "role": "source-or-parser-config",
     "home_url": "http://www.mangabz.com/",
-    "homepage_status": "direct-http-reachable",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "direct"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "YouKuManHua",
-    "role": "source-or-parser-config",
-    "home_url": "https://m.ykmh.net/",
     "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],

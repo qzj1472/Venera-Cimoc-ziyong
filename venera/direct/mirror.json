@@ -54,6 +54,15 @@
     "minAppVersion": "1.6.3"
   },
   {
+    "name": "Comic Fury 中文",
+    "key": "comicfury",
+    "version": "1.0.0",
+    "fileName": "comicfury.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/comicfury.js",
+    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "拷贝漫画",
     "key": "copy_manga",
     "version": "1.7.2",
@@ -214,6 +223,15 @@
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuapi.js",
     "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.0.0"
+  },
+  {
+    "name": "漫画社",
+    "key": "manhuashe",
+    "version": "1.0.2",
+    "fileName": "manhuashe.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/manhuashe.js",
+    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
   },
   {
     "name": "漫画1234",

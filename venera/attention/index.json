@@ -99,15 +99,6 @@
     "minAppVersion": "1.6.0"
   },
   {
-    "name": "Comic Fury 中文",
-    "key": "comicfury",
-    "version": "1.0.0",
-    "fileName": "comicfury.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/comicfury.js",
-    "description": "中文 / 国际／其他语言 / 混合分级；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "comick",
     "key": "comick",
     "version": "1.2.0",
@@ -175,7 +166,7 @@
     "key": "ffppt",
     "version": "1.0.8",
     "fileName": "ffppt.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ffppt.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/ffppt.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -441,15 +432,6 @@
     "minAppVersion": "1.6.0"
   },
   {
-    "name": "漫画社",
-    "key": "manhuashe",
-    "version": "1.0.2",
-    "fileName": "manhuashe.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuashe.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "香蕉漫画",
     "key": "manhuauo_banana_v2",
     "version": "1.0.3",
@@ -553,7 +535,7 @@
     "key": "ososedki",
     "version": "1.1.1",
     "fileName": "ososedki.js",
-    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/ososedki.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/ososedki.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -562,7 +544,7 @@
     "key": "pic12345",
     "version": "1.0.1",
     "fileName": "pic12345.js",
-    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/pic12345.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/pic12345.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -679,7 +661,7 @@
     "key": "ykmh",
     "version": "1.0.7",
     "fileName": "ykmh.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/youku.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/youku.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.0"
   },

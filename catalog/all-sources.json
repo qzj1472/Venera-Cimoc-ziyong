@@ -448,12 +448,12 @@
     "local_record_id": "79fb988c931395fb8068605d",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -1556,12 +1556,12 @@
     "local_record_id": "b5c07808544d523a9d9ea7a8",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2196,12 +2196,12 @@
     "local_record_id": "2264995a5037c40ee4285766",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2470,12 +2470,12 @@
     "local_record_id": "c25d15890d2517d479b7ce5b",
     "normalized_home_url": "https://www.311s.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -2830,12 +2830,12 @@
     "local_record_id": "4aceb16af6f752b2bda5a726",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -5396,12 +5396,12 @@
     "local_record_id": "ed9f7667b3248c28955cc2c4",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -5426,12 +5426,12 @@
     "local_record_id": "42daef24cb968429921b589c",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -16730,12 +16730,12 @@
     "local_record_id": "5df5ca7cfb879e4a6ea1cda3",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16758,13 +16758,13 @@
     "local_record_id": "f4245443cc08ddc4da8667b5",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16787,13 +16787,13 @@
     "local_record_id": "b056aebedb1c2ba571b637af",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16816,13 +16816,13 @@
     "local_record_id": "d08cdb343c38c96ca9418354",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16845,13 +16845,13 @@
     "local_record_id": "5e363187a29e8e42d723e9c5",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16874,13 +16874,13 @@
     "local_record_id": "11a416be412e970e04a0bdc4",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16903,13 +16903,13 @@
     "local_record_id": "ce3500fbda0f53affa9783b3",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16932,13 +16932,13 @@
     "local_record_id": "55e93ae2a5500f26b4fde2cb",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16961,14 +16961,14 @@
     "local_record_id": "2b26c3b4b7b621bea179cdd6",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "japanese",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -16991,13 +16991,13 @@
     "local_record_id": "3de92a3f55453c1edfb5ae95",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -17020,13 +17020,13 @@
     "local_record_id": "cb89d7f20e6d2ffac440fd73",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -17049,13 +17049,13 @@
     "local_record_id": "5878bc62531f0861051cb7a9",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -17078,13 +17078,13 @@
     "local_record_id": "2fbb61d1b117f58df2f398d7",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -17107,13 +17107,13 @@
     "local_record_id": "a822e4b67345c658c13f7464",
     "normalized_home_url": "https://comicfury.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "international",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -97285,13 +97285,13 @@
     "local_record_id": "0fc62c5debb37ad06216db3d",
     "normalized_home_url": "https://www.311s.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -98992,7 +98992,7 @@
     "local_record_id": "214eeedc53fbf0338c08ca67",
     "normalized_home_url": "https://cn.godamanga.art/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -99244,7 +99244,7 @@
     "local_record_id": "fd6b6ee7a98af22a6ac64530",
     "normalized_home_url": "https://www.tuho123.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -99272,12 +99272,12 @@
     "local_record_id": "65715a589543b3f04619e305",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -99804,7 +99804,7 @@
     "local_record_id": "952e734358af4e04cd59dcb6",
     "normalized_home_url": "https://www.bukamh.org/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -101484,7 +101484,7 @@
     "local_record_id": "5fee13477c5ed25ad9f26a2c",
     "normalized_home_url": "https://www.kawazhuyy.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -101624,12 +101624,12 @@
     "local_record_id": "2e15e133933ccd6d1c6a7fe6",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -102184,12 +102184,12 @@
     "local_record_id": "e777fa330befe729f5258443",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -103332,7 +103332,7 @@
     "local_record_id": "674b0a6ba54328fe2c6283d8",
     "normalized_home_url": "https://cn.godamanga.art/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -103584,7 +103584,7 @@
     "local_record_id": "8e2f69f34356e23ecca8d3a7",
     "normalized_home_url": "https://www.tuho123.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -103612,12 +103612,12 @@
     "local_record_id": "a6915b33c0bc1505a75f6bea",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -104144,7 +104144,7 @@
     "local_record_id": "4c8dc5d3b1b1f84ae8944db5",
     "normalized_home_url": "https://www.bukamh.org/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -105824,7 +105824,7 @@
     "local_record_id": "bc9580774dbf1d28c9baa435",
     "normalized_home_url": "https://www.kawazhuyy.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -105964,12 +105964,12 @@
     "local_record_id": "3553a6033437262f8e18c0d1",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -106524,12 +106524,12 @@
     "local_record_id": "f8c718a87be2299371c06475",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -107672,7 +107672,7 @@
     "local_record_id": "7cfcd0621ef77f7d0b095a4a",
     "normalized_home_url": "https://cn.godamanga.art/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -107924,7 +107924,7 @@
     "local_record_id": "d543e59addbecc9f1576b391",
     "normalized_home_url": "https://www.tuho123.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -107952,12 +107952,12 @@
     "local_record_id": "b6090015203e31bb805fbaca",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108484,7 +108484,7 @@
     "local_record_id": "e1220febf64c659107e235fb",
     "normalized_home_url": "https://www.bukamh.org/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -110164,7 +110164,7 @@
     "local_record_id": "70dbe1d5edebbca5696bdeb0",
     "normalized_home_url": "https://www.kawazhuyy.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -110304,12 +110304,12 @@
     "local_record_id": "32a6717bb3db18b5ce6dcb96",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -110864,12 +110864,12 @@
     "local_record_id": "d27ca5b42643452ab8c622d9",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112012,7 +112012,7 @@
     "local_record_id": "be0b6ffdb9021f72a46b838c",
     "normalized_home_url": "https://cn.godamanga.art/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -112320,12 +112320,12 @@
     "local_record_id": "37f4eb5bca1d67d4cca6299f",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112852,7 +112852,7 @@
     "local_record_id": "a1b1414c287d1141ec320f03",
     "normalized_home_url": "https://www.bukamh.org/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -114532,7 +114532,7 @@
     "local_record_id": "e8fcb50f3126299dd8574f18",
     "normalized_home_url": "https://www.kawazhuyy.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -114672,12 +114672,12 @@
     "local_record_id": "7fd16327b719aaa759a696f9",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -115204,12 +115204,12 @@
     "local_record_id": "a111ab13a5d4484d72aa8ddc",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -151121,7 +151121,7 @@
     "local_record_id": "6e292451727d5a511e21923c",
     "normalized_home_url": "https://cn.godamanga.art/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -151528,12 +151528,12 @@
     "local_record_id": "5deaa1420419b69821803c65",
     "normalized_home_url": "https://www.laimanhua88.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152231,7 +152231,7 @@
     "local_record_id": "d74ec3e424fcb29f7583e9da",
     "normalized_home_url": "https://www.bukamh.org/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -154451,7 +154451,7 @@
     "local_record_id": "1c0c709b212eae5777572f6e",
     "normalized_home_url": "https://www.kawazhuyy.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "http-error",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -154636,12 +154636,12 @@
     "local_record_id": "61907ba8e40afbed358cbfed",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -155339,12 +155339,12 @@
     "local_record_id": "db3829349b15b8b2a46a8452",
     "normalized_home_url": "https://m.ykmh.net/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
