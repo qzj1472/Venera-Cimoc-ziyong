@@ -39,14 +39,14 @@
     "key": "MYCOMIC",
     "role": "source-or-parser-config",
     "home_url": "https://mycomic.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -93,14 +93,14 @@
     "key": "QIMANHUA",
     "role": "source-or-parser-config",
     "home_url": "https://www.qimanwu.org/",
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -427,14 +427,14 @@
     "key": "GoDaMH",
     "role": "source-or-parser-config",
     "home_url": "https://cn.godamanga.art/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -481,14 +481,14 @@
     "key": "MANHUAWU",
     "role": "source-or-parser-config",
     "home_url": "https://www.mhua5.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -593,14 +593,14 @@
     "key": "TUHAOMHV2",
     "role": "source-or-parser-config",
     "home_url": "https://www.tuho123.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -953,14 +953,14 @@
     "key": "BUKA",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.bukamh.org/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -1997,14 +1997,14 @@
     "key": "TUHAO",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.kawazhuyy.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2098,14 +2098,14 @@
     "key": "YKMH",
     "role": "url-or-server-or-alias",
     "home_url": "https://m.ykmh.net/",
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2400,14 +2400,14 @@
     "key": "YouKuManHua",
     "role": "source-or-parser-config",
     "home_url": "https://m.ykmh.net/",
-    "homepage_status": "http-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,

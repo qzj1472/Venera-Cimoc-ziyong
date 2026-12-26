@@ -76,7 +76,7 @@
     "key": "baozi",
     "version": "1.2.2",
     "fileName": "baozi.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baozi.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/baozi.js",
     "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -292,7 +292,7 @@
     "key": "ffppt",
     "version": "1.0.8",
     "fileName": "ffppt.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/ffppt.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/ffppt.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -338,7 +338,7 @@
     "version": "1.0.0",
     "fileName": "globalcomix.js",
     "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/globalcomix.js",
-    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 国际／其他语言 / 混合分级；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
@@ -643,7 +643,7 @@
     "key": "manhuapi",
     "version": "1.4.2",
     "fileName": "manhuapi.js",
-    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/manhuapi.js",
+    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/manhuapi.js",
     "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -680,7 +680,7 @@
     "version": "1.0.1",
     "fileName": "manhuawu.js",
     "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
@@ -841,7 +841,7 @@
     "key": "noymanga",
     "version": "1.1.5",
     "fileName": "noymanga.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/noymanga.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/noymanga.js",
     "description": "分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -850,7 +850,7 @@
     "key": "ososedki",
     "version": "1.1.1",
     "fileName": "ososedki.js",
-    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/ososedki.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/ososedki.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -886,7 +886,7 @@
     "key": "qq_comic_official_v1",
     "version": "1.0.3",
     "fileName": "qq_comic_official_v1.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/tencent_comic_official.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/tencent_comic_official.js",
     "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -958,7 +958,7 @@
     "key": "sisimanhua",
     "version": "1.0.0",
     "fileName": "sisimanhua.js",
-    "url": "https://raw.githubusercontent.com/Junkrat9527/venera-sources/main/sisimanhua.js",
+    "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/sisimanhua.js",
     "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.0.0"
   },
@@ -1085,7 +1085,7 @@
     "version": "4.9.3",
     "fileName": "yandere.js",
     "url": "https://cdn.jsdmirror.com/gh/Junkrat9527/venera-sources@main/yandere.js",
-    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画；来源 Junkrat9527/venera-sources；阅读未验收",
+    "description": "国际／其他语言 / 混合分级 / 画廊／写真／插画 / 检查主机直连有响应；来源 Junkrat9527/venera-sources；阅读未验收",
     "minAppVersion": "1.6.0"
   },
   {

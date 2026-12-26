@@ -1,9 +1,9 @@
 [
   {
-    "key": "DUMANWUORG",
+    "key": "MYCOMIC",
     "role": "source-or-parser-config",
-    "home_url": "https://www.dumanwu.org/",
-    "homepage_status": "network-error",
+    "home_url": "https://mycomic.com/",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -18,10 +18,10 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "QIMANHUA",
+    "key": "DUMANWUORG",
     "role": "source-or-parser-config",
-    "home_url": "https://www.qimanwu.org/",
-    "homepage_status": "http-error",
+    "home_url": "https://www.dumanwu.org/",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -126,24 +126,6 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "GoDaMH",
-    "role": "source-or-parser-config",
-    "home_url": "https://cn.godamanga.art/",
-    "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "BODONGMH",
     "role": "source-or-parser-config",
     "home_url": "https://ikmmh.com/",
@@ -162,46 +144,10 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "MANHUAWU",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.mhua5.com/",
-    "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": true,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "VOMIC",
     "role": "source-or-parser-config",
     "home_url": "",
     "homepage_status": "unverified",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "TUHAOMHV2",
-    "role": "source-or-parser-config",
-    "home_url": "https://www.tuho123.com/",
-    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -381,24 +327,6 @@
     "key": "BAINIAN",
     "role": "url-or-server-or-alias",
     "home_url": "https://m.bnman.net/",
-    "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "BUKA",
-    "role": "url-or-server-or-alias",
-    "home_url": "https://www.bukamh.org/",
     "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
@@ -1237,46 +1165,10 @@
     "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
   },
   {
-    "key": "TUHAO",
-    "role": "url-or-server-or-alias",
-    "home_url": "https://www.kawazhuyy.com/",
-    "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
     "key": "U17_SO",
     "role": "url-or-server-or-alias",
     "home_url": "http://so.u17.com/",
     "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "YKMH",
-    "role": "url-or-server-or-alias",
-    "home_url": "https://m.ykmh.net/",
-    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1564,24 +1456,6 @@
     "role": "source-or-parser-config",
     "home_url": "https://m.yimmh.com/",
     "homepage_status": "network-error",
-    "content_rating": "unknown",
-    "languages": [],
-    "region": "unknown",
-    "categories": [
-      "all",
-      "unknown-rating",
-      "attention"
-    ],
-    "classification_evidence": "未确认站点地区及语言，保留未知",
-    "has_selectors": false,
-    "reading_status": "unverified",
-    "upstream": "https://miuscapp.com/cimoc/sourceBaseUrl.json"
-  },
-  {
-    "key": "YouKuManHua",
-    "role": "source-or-parser-config",
-    "home_url": "https://m.ykmh.net/",
-    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
