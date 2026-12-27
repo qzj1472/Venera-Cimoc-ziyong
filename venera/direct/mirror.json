@@ -9,6 +9,15 @@
     "minAppVersion": "1.0.0"
   },
   {
+    "name": "漫画柜",
+    "key": "ManHuaGui",
+    "version": "1.2.1",
+    "fileName": "ManHuaGui.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuagui.js",
+    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
     "name": "包子漫画",
     "key": "baozi",
     "version": "1.2.2",
@@ -126,6 +135,15 @@
     "minAppVersion": "1.6.3"
   },
   {
+    "name": "GlobalComix 中文",
+    "key": "globalcomix",
+    "version": "1.0.0",
+    "fileName": "globalcomix.js",
+    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/globalcomix.js",
+    "description": "中文 / 国际／其他语言 / 混合分级 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "好看漫画",
     "key": "haokan_txt",
     "version": "1.0.4",
@@ -225,15 +243,6 @@
     "minAppVersion": "1.6.3"
   },
   {
-    "name": "漫画屋",
-    "key": "manhuawu",
-    "version": "1.0.1",
-    "fileName": "manhuawu.js",
-    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "漫画1234",
     "key": "mh1234",
     "version": "1.0.0",
@@ -268,15 +277,6 @@
     "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/mikagogo.js",
     "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
-  },
-  {
-    "name": "漫客栈",
-    "key": "mkzhan",
-    "version": "1.0.0",
-    "fileName": "mkzhan.js",
-    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
-    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 diandianmi77/cimoc-sources；阅读未验收",
-    "minAppVersion": "1.4.0"
   },
   {
     "name": "MOJOIN",

@@ -93,14 +93,14 @@
     "key": "QIMANHUA",
     "role": "source-or-parser-config",
     "home_url": "https://www.qimanwu.org/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -481,14 +481,14 @@
     "key": "MANHUAWU",
     "role": "source-or-parser-config",
     "home_url": "https://www.mhua5.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -517,7 +517,7 @@
     "key": "MKZHAN",
     "role": "source-or-parser-config",
     "home_url": "https://comic.mkzhan.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -528,7 +528,7 @@
       "china",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "漫客栈官方中文平台",
     "has_selectors": false,
@@ -845,14 +845,14 @@
     "key": "BAINIANMH",
     "role": "source-or-parser-config",
     "home_url": "https://m.bnman.net/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -935,14 +935,14 @@
     "key": "BAINIAN",
     "role": "url-or-server-or-alias",
     "home_url": "https://m.bnman.net/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -1490,7 +1490,7 @@
     "key": "IKANMAN",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.manhuagui.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -1500,7 +1500,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "漫画柜中文阅读",
     "has_selectors": false,
@@ -1511,7 +1511,7 @@
     "key": "IKANMANTW",
     "role": "url-or-server-or-alias",
     "home_url": "https://tw.manhuagui.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh-Hant"
@@ -1521,7 +1521,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "漫画柜繁体分区，不据域名前缀推定运营地区",
     "has_selectors": false,
@@ -1532,14 +1532,14 @@
     "key": "IKANMANSERVER",
     "role": "url-or-server-or-alias",
     "home_url": "https://i.hamreus.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2016,14 +2016,14 @@
     "key": "SIXMH",
     "role": "url-or-server-or-alias",
     "home_url": "http://www.jsj66.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2179,14 +2179,14 @@
     "key": "YKMH",
     "role": "url-or-server-or-alias",
     "home_url": "https://m.ykmh.net/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -2556,14 +2556,14 @@
     "key": "YouKuManHua",
     "role": "source-or-parser-config",
     "home_url": "https://m.ykmh.net/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,

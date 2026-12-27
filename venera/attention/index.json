@@ -9,15 +9,6 @@
     "minAppVersion": "1.6.0"
   },
   {
-    "name": "漫画柜",
-    "key": "ManHuaGui",
-    "version": "1.2.1",
-    "fileName": "ManHuaGui.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuagui.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.4.0"
-  },
-  {
     "name": "爱漫岛",
     "key": "aiman",
     "version": "2.3.6",
@@ -207,15 +198,6 @@
     "minAppVersion": "1.6.0"
   },
   {
-    "name": "GlobalComix 中文",
-    "key": "globalcomix",
-    "version": "1.0.0",
-    "fileName": "globalcomix.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/globalcomix.js",
-    "description": "中文 / 国际／其他语言 / 混合分级；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "GoDa漫画",
     "key": "goda",
     "version": "1.2.1",
@@ -256,7 +238,7 @@
     "key": "hentaiclub",
     "version": "1.0.1",
     "fileName": "hentaiclub.js",
-    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/hentaiclub.js",
+    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/hentaiclub.js",
     "description": "中文 / 成人；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -450,6 +432,15 @@
     "minAppVersion": "1.0.0"
   },
   {
+    "name": "漫画屋",
+    "key": "manhuawu",
+    "version": "1.0.1",
+    "fileName": "manhuawu.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "漫蛙",
     "key": "manwa",
     "version": "1.1.6",
@@ -463,7 +454,7 @@
     "key": "manwaba",
     "version": "1.1.3",
     "fileName": "manwaba.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwaba_fixed_v113.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manwaba_fixed_v113.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -493,6 +484,15 @@
     "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/mitaku.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "漫客栈",
+    "key": "mkzhan",
+    "version": "1.0.0",
+    "fileName": "mkzhan.js",
+    "url": "https://raw.githubusercontent.com/diandianmi77/cimoc-sources/main/mkzhan.js",
+    "description": "国内平台 / 中文 / 分级未确认；来源 diandianmi77/cimoc-sources；阅读未验收",
+    "minAppVersion": "1.4.0"
   },
   {
     "name": "漫小肆",
@@ -625,7 +625,7 @@
     "key": "wmanhua",
     "version": "1.0.3",
     "fileName": "wmanhua.js",
-    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/wmanhua.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/wmanhua.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.0"
   },

@@ -25,7 +25,7 @@
     "key": "MKZHAN",
     "role": "source-or-parser-config",
     "home_url": "https://comic.mkzhan.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -36,7 +36,7 @@
       "china",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "漫客栈官方中文平台",
     "has_selectors": false,
