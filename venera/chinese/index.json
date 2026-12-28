@@ -68,7 +68,7 @@
     "version": "1.0.2",
     "fileName": "bh3.js",
     "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/bh3.js",
-    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "国内平台 / 中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
@@ -265,7 +265,7 @@
     "key": "hentaiclub",
     "version": "1.0.1",
     "fileName": "hentaiclub.js",
-    "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/main/real_person_photo_book/hentaiclub.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/real_person_photo_book/hentaiclub.js",
     "description": "中文 / 成人；来源 meaninglesslyy/venera-config；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -437,7 +437,7 @@
     "version": "1.0.1",
     "fileName": "manhuawu.js",
     "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "description": "中文 / 分级未确认 / 检查主机直连有响应；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.3"
   },
   {
@@ -454,7 +454,7 @@
     "key": "manwaba",
     "version": "1.1.3",
     "fileName": "manwaba.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/manwaba_fixed_v113.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manwaba_fixed_v113.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.6.0"
   },
@@ -517,8 +517,8 @@
     "key": "mkzhan",
     "version": "1.0.0",
     "fileName": "mkzhan.js",
-    "url": "https://raw.githubusercontent.com/diandianmi77/cimoc-sources/main/mkzhan.js",
-    "description": "国内平台 / 中文 / 分级未确认；来源 diandianmi77/cimoc-sources；阅读未验收",
+    "url": "https://cdn.jsdmirror.com/gh/diandianmi77/cimoc-sources@main/mkzhan.js",
+    "description": "国内平台 / 中文 / 分级未确认 / 检查主机直连有响应；来源 diandianmi77/cimoc-sources；阅读未验收",
     "minAppVersion": "1.4.0"
   },
   {
@@ -670,7 +670,7 @@
     "key": "wmanhua",
     "version": "1.0.3",
     "fileName": "wmanhua.js",
-    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/wmanhua.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/wmanhua.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.4.0"
   },
