@@ -2181,7 +2181,7 @@
   {
     "repository": "handahao666-boop/venera_comic_source",
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comicabc.js",
-    "download_url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/comicabc.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/comicabc.js",
     "sha256": "dd1acef0061d04bd134e21bdcb37d250407a362358e0feb27b917ca116bd3597",
     "metadata": {
       "className": "ComicabcSource",
@@ -4011,6 +4011,22 @@
       "version": "1.1.1",
       "minAppVersion": "1.6.0",
       "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/translated/nnhanman.js",
+      "homes": []
+    },
+    "redistributable": false
+  },
+  {
+    "repository": "meaninglesslyy/venera-config",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/varied/neosekai.js",
+    "download_url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/varied/neosekai.js",
+    "sha256": "56c6b9817376bebe0a453b85b6883ac5234f69500464a49009d553ace3b35aa9",
+    "metadata": {
+      "className": "NeoSekai",
+      "name": "NeoSekai",
+      "key": "neosekai",
+      "version": "1.2.1",
+      "minAppVersion": "1.6.0",
+      "url": "https://cdn.jsdelivr.net/gh/meaninglesslyy/venera-config@main/varied/neosekai.js",
       "homes": []
     },
     "redistributable": false

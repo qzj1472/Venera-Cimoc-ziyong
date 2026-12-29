@@ -9,6 +9,15 @@
     "minAppVersion": "1.6.0"
   },
   {
+    "name": "漫画柜",
+    "key": "ManHuaGui",
+    "version": "1.2.1",
+    "fileName": "ManHuaGui.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuagui.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.4.0"
+  },
+  {
     "name": "爱漫岛",
     "key": "aiman",
     "version": "2.3.6",
@@ -54,15 +63,6 @@
     "minAppVersion": "1.4.0"
   },
   {
-    "name": "《崩坏3》IP站",
-    "key": "bh3",
-    "version": "1.0.2",
-    "fileName": "bh3.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/bh3.js",
-    "description": "国内平台 / 中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
-  },
-  {
     "name": "嗶哩漫畫",
     "key": "bilimanga",
     "version": "1.3.1",
@@ -97,6 +97,15 @@
     "url": "https://raw.githubusercontent.com/meaninglesslyy/venera-config/5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
     "minAppVersion": "1.6.0"
+  },
+  {
+    "name": "Comic Fury 中文",
+    "key": "comicfury",
+    "version": "1.0.0",
+    "fileName": "comicfury.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/comicfury.js",
+    "description": "中文 / 国际／其他语言 / 混合分级；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
   },
   {
     "name": "comick",
@@ -441,6 +450,15 @@
     "minAppVersion": "1.0.0"
   },
   {
+    "name": "漫画屋",
+    "key": "manhuawu",
+    "version": "1.0.1",
+    "fileName": "manhuawu.js",
+    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/manhuawu.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "漫蛙",
     "key": "manwa",
     "version": "1.1.6",
@@ -504,6 +522,15 @@
     "minAppVersion": "1.4.6"
   },
   {
+    "name": "NeoSekai",
+    "key": "neosekai",
+    "version": "1.2.1",
+    "fileName": "neosekai.js",
+    "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@main/varied/neosekai.js",
+    "description": "分级未确认；来源 meaninglesslyy/venera-config；阅读未验收",
+    "minAppVersion": "1.6.0"
+  },
+  {
     "name": "nhentai",
     "key": "nhentai",
     "version": "1.1.2",
@@ -547,15 +574,6 @@
     "url": "https://cdn.jsdmirror.com/gh/venera-app/venera-configs@main/picacg.js",
     "description": "中文 / 成人；来源 venera-app/venera-configs；阅读未验收",
     "minAppVersion": "1.0.0"
-  },
-  {
-    "name": "熱辣漫畫",
-    "key": "relamanhua",
-    "version": "1.0.0",
-    "fileName": "relamanhua.js",
-    "url": "https://raw.githubusercontent.com/qzj1472/Venera-Cimoc-ziyong/main/venera/scripts/relamanhua.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
   },
   {
     "name": "热门漫画",
