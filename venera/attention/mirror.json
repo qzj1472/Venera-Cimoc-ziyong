@@ -63,6 +63,15 @@
     "minAppVersion": "1.4.0"
   },
   {
+    "name": "包子漫画",
+    "key": "baozi",
+    "version": "1.2.2",
+    "fileName": "baozi.js",
+    "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/baozi.js",
+    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
+    "minAppVersion": "1.0.0"
+  },
+  {
     "name": "嗶哩漫畫",
     "key": "bilimanga",
     "version": "1.3.1",
@@ -97,15 +106,6 @@
     "url": "https://cdn.jsdmirror.com/gh/meaninglesslyy/venera-config@5f4407e0b06ebc2d5a5f66b219ade6f07b20a290/real_person_photo_book/buondua.js",
     "description": "分级未确认 / 画廊／写真／插画；来源 laincat/vensrc；阅读未验收",
     "minAppVersion": "1.6.0"
-  },
-  {
-    "name": "Comic Fury 中文",
-    "key": "comicfury",
-    "version": "1.0.0",
-    "fileName": "comicfury.js",
-    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/comicfury.js",
-    "description": "中文 / 国际／其他语言 / 混合分级；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
   },
   {
     "name": "comick",
@@ -448,15 +448,6 @@
     "url": "https://cdn.jsdmirror.com/gh/handahao666-boop/venera_comic_source@main/manhuauo_fixed_v2.js",
     "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
     "minAppVersion": "1.0.0"
-  },
-  {
-    "name": "漫画屋",
-    "key": "manhuawu",
-    "version": "1.0.1",
-    "fileName": "manhuawu.js",
-    "url": "https://cdn.jsdmirror.com/gh/qzj1472/Venera-Cimoc-ziyong@main/venera/scripts/manhuawu.js",
-    "description": "中文 / 分级未确认；来源 handahao666-boop/venera_comic_source；阅读未验收",
-    "minAppVersion": "1.6.3"
   },
   {
     "name": "漫蛙",
