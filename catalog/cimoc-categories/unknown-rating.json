@@ -881,14 +881,14 @@
     "key": "QIXIMH",
     "role": "source-or-parser-config",
     "home_url": "http://qiximh4.com/",
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": true,
@@ -1160,14 +1160,14 @@
     "key": "DMZJSEARCH",
     "role": "url-or-server-or-alias",
     "home_url": "http://s.acg.dmzj.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "not-found",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -1250,7 +1250,7 @@
     "key": "DMZJFIXSERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://api.dmzj.com/",
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -1469,7 +1469,7 @@
     "key": "IKANMAN",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.manhuagui.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -1479,7 +1479,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "漫画柜中文阅读",
     "has_selectors": false,
@@ -1490,7 +1490,7 @@
     "key": "IKANMANTW",
     "role": "url-or-server-or-alias",
     "home_url": "https://tw.manhuagui.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [
       "zh-Hant"
@@ -1500,7 +1500,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "漫画柜繁体分区，不据域名前缀推定运营地区",
     "has_selectors": false,
@@ -1511,14 +1511,14 @@
     "key": "IKANMANSERVER",
     "role": "url-or-server-or-alias",
     "home_url": "https://i.hamreus.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,
@@ -1935,7 +1935,7 @@
     "key": "SIXMH",
     "role": "url-or-server-or-alias",
     "home_url": "http://www.jsj66.com/",
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
@@ -2116,14 +2116,14 @@
     "key": "YKMH_SERVER",
     "role": "url-or-server-or-alias",
     "home_url": "http://js.haotuyk.top/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "content_rating": "unknown",
     "languages": [],
     "region": "unknown",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "未确认站点地区及语言，保留未知",
     "has_selectors": false,

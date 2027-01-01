@@ -512,12 +512,12 @@
     "local_record_id": "e0c3b809af0174e9b525b7a5",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -1650,12 +1650,12 @@
     "local_record_id": "ba0a911348ba0edad3b7c1e3",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -3824,12 +3824,12 @@
     "local_record_id": "0f8db26836e8fccb8640651f",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -5734,12 +5734,12 @@
     "local_record_id": "79c3f31e34e5cd98f0228ebc",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -7586,12 +7586,12 @@
     "local_record_id": "5493899d12d1a14e72ca0ecc",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -14042,13 +14042,13 @@
     "local_record_id": "ef7958b8d73747f7716ba1cd",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -97195,13 +97195,13 @@
     "local_record_id": "1ee24194923be68a90748c97",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "mixed",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -99692,12 +99692,12 @@
     "local_record_id": "51a76fe039970afe6eafa0d8",
     "normalized_home_url": "http://qiximh4.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -100112,12 +100112,12 @@
     "local_record_id": "32ebbe699331a4faa0816fb3",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "not-found",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -100252,7 +100252,7 @@
     "local_record_id": "c1c181aa719ac0bc53f24d5c",
     "normalized_home_url": "http://api.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -100616,12 +100616,12 @@
     "local_record_id": "be79eea0af8df8c93064a67f",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -100644,12 +100644,12 @@
     "local_record_id": "118fabe3d04838f952d0d5ca",
     "normalized_home_url": "https://tw.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -100672,12 +100672,12 @@
     "local_record_id": "5a7ba5931e665d6c31a20a96",
     "normalized_home_url": "https://i.hamreus.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -101400,7 +101400,7 @@
     "local_record_id": "69d6036e7597ec233d296d5d",
     "normalized_home_url": "http://www.jsj66.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -101652,12 +101652,12 @@
     "local_record_id": "3d4e77c8de9e186aa28b0a15",
     "normalized_home_url": "http://js.haotuyk.top/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -104032,12 +104032,12 @@
     "local_record_id": "417f7d95745f82598019a823",
     "normalized_home_url": "http://qiximh4.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -104452,12 +104452,12 @@
     "local_record_id": "8306dc791699260103764198",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "not-found",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -104592,7 +104592,7 @@
     "local_record_id": "75b1f1344126a8c80695f357",
     "normalized_home_url": "http://api.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -104956,12 +104956,12 @@
     "local_record_id": "561e4cb0455ad989c69a1c13",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -104984,12 +104984,12 @@
     "local_record_id": "22fdd6dc10f06acb755fc872",
     "normalized_home_url": "https://tw.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -105012,12 +105012,12 @@
     "local_record_id": "f325a511a6ad7d6c0e6f3b37",
     "normalized_home_url": "https://i.hamreus.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -105740,7 +105740,7 @@
     "local_record_id": "4347ad7c17b57a32249e4f7f",
     "normalized_home_url": "http://www.jsj66.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -105992,12 +105992,12 @@
     "local_record_id": "bed05d5f2b01841e507b2da0",
     "normalized_home_url": "http://js.haotuyk.top/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108372,12 +108372,12 @@
     "local_record_id": "d6fbae7312f9043a787c3530",
     "normalized_home_url": "http://qiximh4.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108792,12 +108792,12 @@
     "local_record_id": "de7c46b2760141e1ee249a16",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "not-found",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -108932,7 +108932,7 @@
     "local_record_id": "f7a7bfd6bdf7ae53c586ac13",
     "normalized_home_url": "http://api.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -109296,12 +109296,12 @@
     "local_record_id": "6248ba0805053b9587541a16",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -109324,12 +109324,12 @@
     "local_record_id": "711d32ff01e5937e64a8f945",
     "normalized_home_url": "https://tw.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -109352,12 +109352,12 @@
     "local_record_id": "ff13a655fa1d3adf3c0b1c35",
     "normalized_home_url": "https://i.hamreus.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -110080,7 +110080,7 @@
     "local_record_id": "9218c6934ef22aea79376442",
     "normalized_home_url": "http://www.jsj66.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -110332,12 +110332,12 @@
     "local_record_id": "0770beb73860d40268006b28",
     "normalized_home_url": "http://js.haotuyk.top/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -112740,12 +112740,12 @@
     "local_record_id": "e0c3012ccc03fae589468dc6",
     "normalized_home_url": "http://qiximh4.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -113160,12 +113160,12 @@
     "local_record_id": "961bdaf8836f3d25a1082ae9",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "not-found",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -113300,7 +113300,7 @@
     "local_record_id": "39bc3367262aa074c726721c",
     "normalized_home_url": "http://api.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -113664,12 +113664,12 @@
     "local_record_id": "5cf7d799057189f7c5a60bfe",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -113692,12 +113692,12 @@
     "local_record_id": "3e7aca29c89a5995f3324f3f",
     "normalized_home_url": "https://tw.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -113720,12 +113720,12 @@
     "local_record_id": "910c6e259b1903f2c570970a",
     "normalized_home_url": "https://i.hamreus.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -114448,7 +114448,7 @@
     "local_record_id": "b6cd4ae4ec29acb4084c3bf2",
     "normalized_home_url": "http://www.jsj66.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -114700,12 +114700,12 @@
     "local_record_id": "7fdc9bdb302f19bf3c71980b",
     "normalized_home_url": "http://js.haotuyk.top/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152083,12 +152083,12 @@
     "local_record_id": "24908ff3652d5d0b9b0a0baf",
     "normalized_home_url": "http://qiximh4.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "needs-login",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "verification"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152638,12 +152638,12 @@
     "local_record_id": "5a3646d7c68322b2aaaa3772",
     "normalized_home_url": "http://s.acg.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "not-found",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -152823,7 +152823,7 @@
     "local_record_id": "f458542dc6ca1a338d7b4904",
     "normalized_home_url": "http://api.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -153304,12 +153304,12 @@
     "local_record_id": "6fc46736f7bda258fc34a4ab",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -153341,12 +153341,12 @@
     "local_record_id": "214723f87a3cac8583032ded",
     "normalized_home_url": "https://tw.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -153378,12 +153378,12 @@
     "local_record_id": "2aa642ce2aadb4e9929a00d1",
     "normalized_home_url": "https://i.hamreus.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -154340,7 +154340,7 @@
     "local_record_id": "bc9f807854e0518c159fb6da",
     "normalized_home_url": "http://www.jsj66.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -154673,12 +154673,12 @@
     "local_record_id": "4088d3727f7b541bc32be948",
     "normalized_home_url": "http://js.haotuyk.top/",
     "duplicate_record_ids": [],
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "http-error",
     "reading_status": "unverified",
     "categories": [
       "all",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "conversion_status": "native-or-existing-implementation"
   },
@@ -205829,13 +205829,13 @@
     "local_record_id": "a1e4988bc85a4cba82a3cf46",
     "normalized_home_url": "https://tw.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -208481,13 +208481,13 @@
     "local_record_id": "46a091bf264c90f97c9b155a",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
@@ -209573,7 +209573,7 @@
     "local_record_id": "0fdeb419e818a0d18afc9c2d",
     "normalized_home_url": "http://api.dmzj.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "not-found",
+    "homepage_status": "network-error",
     "reading_status": "unverified",
     "categories": [
       "all",
@@ -212693,13 +212693,13 @@
     "local_record_id": "764d5b8cdf61f5bf2d353575",
     "normalized_home_url": "https://www.manhuagui.com/",
     "duplicate_record_ids": [],
-    "homepage_status": "network-error",
+    "homepage_status": "direct-http-reachable",
     "reading_status": "unverified",
     "categories": [
       "all",
       "chinese",
       "unknown-rating",
-      "attention"
+      "direct"
     ],
     "conversion_status": "reference-only; not-compatible-with-target-clients"
   },
