@@ -1,12 +1,12 @@
 {
   "scope": "published Venera and original Cimoc home URLs; HTTP only, no parser or regional verification",
-  "checked_at": "2027-01-01T09:51:21.654602+00:00",
+  "checked_at": "2027-01-02T09:14:46.096634+00:00",
   "checked": 167,
-  "reachable": 103,
+  "reachable": 100,
   "results": [
     {
       "url": "http://ac.qq.com/",
-      "checked_at": "2027-01-01T09:50:39.000762+00:00",
+      "checked_at": "2027-01-02T09:12:58.749547+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -24,23 +24,24 @@
     },
     {
       "url": "http://api.dmzj.com/",
-      "checked_at": "2027-01-01T09:50:39.008829+00:00",
+      "checked_at": "2027-01-02T09:12:58.750539+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "network-error",
-      "http_status": null,
+      "status": "not-found",
+      "http_status": 404,
       "route": "direct",
-      "final_url": "http://api.dmzj.com/",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "final_url": "https://webblock.volcengine.com/",
+      "error": "HTTP Error 404: Not Found",
       "attempts": [
         {
           "route": "direct",
-          "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+          "http_status": 404,
+          "error": "HTTP Error 404: Not Found"
         }
       ]
     },
     {
       "url": "http://boyjj.cc/",
-      "checked_at": "2027-01-01T09:50:39.011140+00:00",
+      "checked_at": "2027-01-02T09:12:58.762986+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -58,7 +59,7 @@
     },
     {
       "url": "http://dumanwu1.com/",
-      "checked_at": "2027-01-01T09:50:39.011971+00:00",
+      "checked_at": "2027-01-02T09:12:58.761977+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -76,7 +77,7 @@
     },
     {
       "url": "http://images.dmzj.com/",
-      "checked_at": "2027-01-01T09:50:39.006503+00:00",
+      "checked_at": "2027-01-02T09:12:58.762523+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -92,7 +93,7 @@
     },
     {
       "url": "http://imagesold.502215.com/",
-      "checked_at": "2027-01-01T09:50:39.000083+00:00",
+      "checked_at": "2027-01-02T09:12:58.756461+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -110,24 +111,25 @@
     },
     {
       "url": "http://js.haotuyk.top/",
-      "checked_at": "2027-01-01T09:50:39.008511+00:00",
+      "checked_at": "2027-01-02T09:12:58.765562+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "http-error",
-      "http_status": 403,
-      "route": "direct",
+      "status": "direct-http-reachable",
+      "http_status": 200,
       "final_url": "https://js.haotuyk.top/",
-      "error": "HTTP Error 403: Forbidden",
+      "route": "direct",
+      "title": "恭喜，站点创建成功！",
+      "error": "",
       "attempts": [
         {
           "route": "direct",
-          "http_status": 403,
-          "error": "HTTP Error 403: Forbidden"
+          "status": "direct-http-reachable",
+          "http_status": 200
         }
       ]
     },
     {
       "url": "http://m.517mh.net/",
-      "checked_at": "2027-01-01T09:50:39.015905+00:00",
+      "checked_at": "2027-01-02T09:12:58.764385+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -143,7 +145,7 @@
     },
     {
       "url": "http://m.ccmh16.com/",
-      "checked_at": "2027-01-01T09:50:39.016268+00:00",
+      "checked_at": "2027-01-02T09:12:58.769096+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -159,7 +161,7 @@
     },
     {
       "url": "http://m.chuiyao.com/",
-      "checked_at": "2027-01-01T09:50:39.013818+00:00",
+      "checked_at": "2027-01-02T09:12:58.770879+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -177,7 +179,7 @@
     },
     {
       "url": "http://m.dmzj.com/",
-      "checked_at": "2027-01-01T09:50:39.042719+00:00",
+      "checked_at": "2027-01-02T09:12:58.800285+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "not-found",
       "http_status": 404,
@@ -194,7 +196,7 @@
     },
     {
       "url": "http://m.pufei.cc/",
-      "checked_at": "2027-01-01T09:50:39.057281+00:00",
+      "checked_at": "2027-01-02T09:12:58.814352+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -212,7 +214,7 @@
     },
     {
       "url": "http://m.remenmanhua.com/",
-      "checked_at": "2027-01-01T09:50:39.088472+00:00",
+      "checked_at": "2027-01-02T09:12:58.831670+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "not-found",
       "http_status": 404,
@@ -229,7 +231,7 @@
     },
     {
       "url": "http://m.rumanhua2.com/",
-      "checked_at": "2027-01-01T09:50:39.097167+00:00",
+      "checked_at": "2027-01-02T09:12:58.833617+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -247,7 +249,7 @@
     },
     {
       "url": "http://m.tuku.cc/",
-      "checked_at": "2027-01-01T09:50:39.100900+00:00",
+      "checked_at": "2027-01-02T09:12:58.834543+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -263,7 +265,7 @@
     },
     {
       "url": "http://m.wuqimh.net/",
-      "checked_at": "2027-01-01T09:50:39.159901+00:00",
+      "checked_at": "2027-01-02T09:12:58.889808+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "needs-login",
       "http_status": 401,
@@ -280,7 +282,7 @@
     },
     {
       "url": "http://m.ymgjmh.com/",
-      "checked_at": "2027-01-01T09:50:39.422006+00:00",
+      "checked_at": "2027-01-02T09:12:59.148066+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -298,23 +300,24 @@
     },
     {
       "url": "http://qiximh4.com/",
-      "checked_at": "2027-01-01T09:50:39.434760+00:00",
+      "checked_at": "2027-01-02T09:12:59.157509+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "network-error",
-      "http_status": null,
+      "status": "needs-login",
+      "http_status": 401,
       "route": "direct",
-      "final_url": "http://qiximh4.com/",
-      "error": "<urlopen error [Errno 111] Connection refused>",
+      "final_url": "http://ww547.qiximh4.com/?tkn=19vnMT3S",
+      "error": "HTTP Error 401: Unauthorized",
       "attempts": [
         {
           "route": "direct",
-          "error": "<urlopen error [Errno 111] Connection refused>"
+          "http_status": 401,
+          "error": "HTTP Error 401: Unauthorized"
         }
       ]
     },
     {
       "url": "http://res.img.shengda0769.com/",
-      "checked_at": "2027-01-01T09:50:39.566938+00:00",
+      "checked_at": "2027-01-02T09:12:59.332686+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -330,7 +333,7 @@
     },
     {
       "url": "http://s.acg.dmzj.com/",
-      "checked_at": "2027-01-01T09:50:39.573554+00:00",
+      "checked_at": "2027-01-02T09:12:59.356220+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "not-found",
       "http_status": 404,
@@ -347,7 +350,7 @@
     },
     {
       "url": "http://so.u17.com/",
-      "checked_at": "2027-01-01T09:50:39.611482+00:00",
+      "checked_at": "2027-01-02T09:12:59.396704+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -363,7 +366,7 @@
     },
     {
       "url": "http://v3api.dmzj.com/",
-      "checked_at": "2027-01-01T09:50:39.706043+00:00",
+      "checked_at": "2027-01-02T09:12:59.428879+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "not-found",
       "http_status": 404,
@@ -380,13 +383,13 @@
     },
     {
       "url": "http://www.4399manhua.com/",
-      "checked_at": "2027-01-01T09:50:39.706320+00:00",
+      "checked_at": "2027-01-02T09:12:59.531758+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
       "final_url": "http://www.4399manhua.com/",
       "route": "direct",
-      "title": "",
+      "title": "4399漫画网 - 国内领先的漫画在线--",
       "error": "",
       "attempts": [
         {
@@ -398,7 +401,7 @@
     },
     {
       "url": "http://www.chuixue.net/",
-      "checked_at": "2027-01-01T09:50:39.739337+00:00",
+      "checked_at": "2027-01-02T09:12:59.547952+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -414,7 +417,7 @@
     },
     {
       "url": "http://www.gmanhua.com/",
-      "checked_at": "2027-01-01T09:50:39.758457+00:00",
+      "checked_at": "2027-01-02T09:12:59.870721+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -432,7 +435,7 @@
     },
     {
       "url": "http://www.jsj66.com/",
-      "checked_at": "2027-01-01T09:50:40.174350+00:00",
+      "checked_at": "2027-01-02T09:13:00.204546+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 500,
@@ -449,7 +452,7 @@
     },
     {
       "url": "http://www.kumwu2.com/",
-      "checked_at": "2027-01-01T09:50:40.545135+00:00",
+      "checked_at": "2027-01-02T09:13:01.459236+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -467,7 +470,7 @@
     },
     {
       "url": "http://www.mangabz.com/",
-      "checked_at": "2027-01-01T09:50:40.825814+00:00",
+      "checked_at": "2027-01-02T09:13:01.708564+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -485,7 +488,7 @@
     },
     {
       "url": "http://www.manhuapi.cc/",
-      "checked_at": "2027-01-01T09:50:40.986305+00:00",
+      "checked_at": "2027-01-02T09:13:01.765170+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -503,7 +506,7 @@
     },
     {
       "url": "http://www.migudm.cn/",
-      "checked_at": "2027-01-01T09:50:41.488034+00:00",
+      "checked_at": "2027-01-02T09:13:01.767868+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -519,7 +522,7 @@
     },
     {
       "url": "http://www.mxqf.com/",
-      "checked_at": "2027-01-01T09:50:41.838777+00:00",
+      "checked_at": "2027-01-02T09:13:01.808547+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -537,7 +540,7 @@
     },
     {
       "url": "http://www.sumanku.com/",
-      "checked_at": "2027-01-01T09:50:41.907365+00:00",
+      "checked_at": "2027-01-02T09:13:01.860925+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -555,7 +558,7 @@
     },
     {
       "url": "http://www.u17.com/",
-      "checked_at": "2027-01-01T09:50:41.908354+00:00",
+      "checked_at": "2027-01-02T09:13:02.441196+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -573,7 +576,7 @@
     },
     {
       "url": "http://www.vomicmh.com/",
-      "checked_at": "2027-01-01T09:50:41.951546+00:00",
+      "checked_at": "2027-01-02T09:13:03.594213+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -591,7 +594,7 @@
     },
     {
       "url": "http://www.ziyuanxue.cn/Cimoc/hmx/api/queryHmxComic",
-      "checked_at": "2027-01-01T09:50:43.290450+00:00",
+      "checked_at": "2027-01-02T09:13:03.817398+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -609,7 +612,7 @@
     },
     {
       "url": "https://2cycomic.com/",
-      "checked_at": "2027-01-01T09:50:43.352678+00:00",
+      "checked_at": "2027-01-02T09:13:04.698880+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -626,7 +629,7 @@
     },
     {
       "url": "https://api.kkmh.com/",
-      "checked_at": "2027-01-01T09:50:43.878323+00:00",
+      "checked_at": "2027-01-02T09:13:06.353692+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "not-found",
       "http_status": 404,
@@ -643,7 +646,7 @@
     },
     {
       "url": "https://bbboy.cc/",
-      "checked_at": "2027-01-01T09:50:44.903182+00:00",
+      "checked_at": "2027-01-02T09:13:07.326787+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -661,7 +664,7 @@
     },
     {
       "url": "https://bud.iqiyi.com/",
-      "checked_at": "2027-01-01T09:50:44.985180+00:00",
+      "checked_at": "2027-01-02T09:13:07.990561+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "not-found",
       "http_status": 404,
@@ -678,7 +681,7 @@
     },
     {
       "url": "https://chuixue2.xiluweb.com/",
-      "checked_at": "2027-01-01T09:50:45.584116+00:00",
+      "checked_at": "2027-01-02T09:13:08.674073+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -694,7 +697,7 @@
     },
     {
       "url": "https://cn.baozimhcn.com/",
-      "checked_at": "2027-01-01T09:50:45.836329+00:00",
+      "checked_at": "2027-01-02T09:13:08.920733+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -711,7 +714,7 @@
     },
     {
       "url": "https://cn.godamanga.art/",
-      "checked_at": "2027-01-01T09:50:45.992864+00:00",
+      "checked_at": "2027-01-02T09:13:08.983129+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -729,7 +732,7 @@
     },
     {
       "url": "https://cn.webmota.com/",
-      "checked_at": "2027-01-01T09:50:46.123990+00:00",
+      "checked_at": "2027-01-02T09:13:09.064887+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -745,7 +748,7 @@
     },
     {
       "url": "https://cn.zhuzhumh.com/",
-      "checked_at": "2027-01-01T09:50:46.195932+00:00",
+      "checked_at": "2027-01-02T09:13:09.405542+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -761,7 +764,7 @@
     },
     {
       "url": "https://comic-walker.com/",
-      "checked_at": "2027-01-01T09:50:46.304967+00:00",
+      "checked_at": "2027-01-02T09:13:09.486695+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -779,25 +782,23 @@
     },
     {
       "url": "https://comic.bh3.com/",
-      "checked_at": "2027-01-01T09:50:46.399986+00:00",
+      "checked_at": "2027-01-02T09:13:09.776857+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "direct-http-reachable",
-      "http_status": 200,
-      "final_url": "https://comic.bh3.com/",
+      "status": "network-error",
+      "http_status": null,
       "route": "direct",
-      "title": "《崩坏3》IP站",
-      "error": "",
+      "final_url": "https://comic.bh3.com/",
+      "error": "<urlopen error timed out>",
       "attempts": [
         {
           "route": "direct",
-          "status": "direct-http-reachable",
-          "http_status": 200
+          "error": "<urlopen error timed out>"
         }
       ]
     },
     {
       "url": "https://comic.hypergryph.com/",
-      "checked_at": "2027-01-01T09:50:46.808493+00:00",
+      "checked_at": "2027-01-02T09:13:11.431906+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -815,7 +816,7 @@
     },
     {
       "url": "https://comic.mkzhan.com/",
-      "checked_at": "2027-01-01T09:50:47.660704+00:00",
+      "checked_at": "2027-01-02T09:13:11.606547+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -833,7 +834,7 @@
     },
     {
       "url": "https://comic.naver.com/",
-      "checked_at": "2027-01-01T09:50:48.290049+00:00",
+      "checked_at": "2027-01-02T09:13:11.696878+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -851,7 +852,7 @@
     },
     {
       "url": "https://comicfury.com/",
-      "checked_at": "2027-01-01T09:50:49.508281+00:00",
+      "checked_at": "2027-01-02T09:13:12.743731+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -869,7 +870,7 @@
     },
     {
       "url": "https://cxc.today/",
-      "checked_at": "2027-01-01T09:50:49.677672+00:00",
+      "checked_at": "2027-01-02T09:13:12.990125+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -887,7 +888,7 @@
     },
     {
       "url": "https://d9zfb53b.lstool.xyz/",
-      "checked_at": "2027-01-01T09:50:49.927855+00:00",
+      "checked_at": "2027-01-02T09:13:13.381771+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -905,7 +906,7 @@
     },
     {
       "url": "https://e-hentai.org/",
-      "checked_at": "2027-01-01T09:50:49.932868+00:00",
+      "checked_at": "2027-01-02T09:13:13.595541+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -923,7 +924,7 @@
     },
     {
       "url": "https://gfmh.app/",
-      "checked_at": "2027-01-01T09:50:50.153077+00:00",
+      "checked_at": "2027-01-02T09:13:13.606064+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -939,7 +940,7 @@
     },
     {
       "url": "https://global.toomics.com/",
-      "checked_at": "2027-01-01T09:50:50.246849+00:00",
+      "checked_at": "2027-01-02T09:13:13.657518+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -957,7 +958,7 @@
     },
     {
       "url": "https://globalcomix.com/",
-      "checked_at": "2027-01-01T09:50:50.376537+00:00",
+      "checked_at": "2027-01-02T09:13:13.736884+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -975,7 +976,7 @@
     },
     {
       "url": "https://godamh.com/",
-      "checked_at": "2027-01-01T09:50:50.484512+00:00",
+      "checked_at": "2027-01-02T09:13:13.817467+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -993,7 +994,7 @@
     },
     {
       "url": "https://h-comic.com/",
-      "checked_at": "2027-01-01T09:50:50.590584+00:00",
+      "checked_at": "2027-01-02T09:13:13.872754+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1011,7 +1012,7 @@
     },
     {
       "url": "https://hitomi.la/",
-      "checked_at": "2027-01-01T09:50:51.360148+00:00",
+      "checked_at": "2027-01-02T09:13:13.894462+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1029,25 +1030,23 @@
     },
     {
       "url": "https://i.hamreus.com/",
-      "checked_at": "2027-01-01T09:50:51.751529+00:00",
+      "checked_at": "2027-01-02T09:13:13.902192+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "direct-http-reachable",
-      "http_status": 200,
-      "final_url": "https://i.hamreus.com/",
+      "status": "network-error",
+      "http_status": null,
       "route": "direct",
-      "title": "Welcome to nginx!",
-      "error": "",
+      "final_url": "https://i.hamreus.com/",
+      "error": "<urlopen error timed out>",
       "attempts": [
         {
           "route": "direct",
-          "status": "direct-http-reachable",
-          "http_status": 200
+          "error": "<urlopen error timed out>"
         }
       ]
     },
     {
       "url": "https://ikmmh.com/",
-      "checked_at": "2027-01-01T09:50:51.764928+00:00",
+      "checked_at": "2027-01-02T09:13:14.511808+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -1064,7 +1063,7 @@
     },
     {
       "url": "https://images.dmzj.com/",
-      "checked_at": "2027-01-01T09:50:51.781938+00:00",
+      "checked_at": "2027-01-02T09:13:14.762813+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1080,7 +1079,7 @@
     },
     {
       "url": "https://komiic.com/",
-      "checked_at": "2027-01-01T09:50:51.824547+00:00",
+      "checked_at": "2027-01-02T09:13:15.017394+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1098,7 +1097,7 @@
     },
     {
       "url": "https://m.100fanwo.com/",
-      "checked_at": "2027-01-01T09:50:51.887677+00:00",
+      "checked_at": "2027-01-02T09:13:15.021411+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1114,7 +1113,7 @@
     },
     {
       "url": "https://m.2024manga.com/",
-      "checked_at": "2027-01-01T09:50:52.004601+00:00",
+      "checked_at": "2027-01-02T09:13:15.254355+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1132,7 +1131,7 @@
     },
     {
       "url": "https://m.7stary.com/",
-      "checked_at": "2027-01-01T09:50:52.154124+00:00",
+      "checked_at": "2027-01-02T09:13:15.317677+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1150,7 +1149,7 @@
     },
     {
       "url": "https://m.ac.qq.com/",
-      "checked_at": "2027-01-01T09:50:52.563034+00:00",
+      "checked_at": "2027-01-02T09:13:15.843131+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1168,7 +1167,7 @@
     },
     {
       "url": "https://m.baozimh.one/",
-      "checked_at": "2027-01-01T09:50:52.563331+00:00",
+      "checked_at": "2027-01-02T09:13:16.157889+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1186,7 +1185,7 @@
     },
     {
       "url": "https://m.bnman.net/",
-      "checked_at": "2027-01-01T09:50:52.652926+00:00",
+      "checked_at": "2027-01-02T09:13:16.208406+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1202,7 +1201,7 @@
     },
     {
       "url": "https://m.dm5.com/",
-      "checked_at": "2027-01-01T09:50:52.766868+00:00",
+      "checked_at": "2027-01-02T09:13:16.476972+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1220,7 +1219,7 @@
     },
     {
       "url": "https://m.dmzj.com/",
-      "checked_at": "2027-01-01T09:50:52.935998+00:00",
+      "checked_at": "2027-01-02T09:13:16.508308+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1236,7 +1235,7 @@
     },
     {
       "url": "https://m.g-mh.org/",
-      "checked_at": "2027-01-01T09:50:53.113061+00:00",
+      "checked_at": "2027-01-02T09:13:17.333528+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1254,7 +1253,7 @@
     },
     {
       "url": "https://m.gufengmanhua.com/",
-      "checked_at": "2027-01-01T09:50:53.255618+00:00",
+      "checked_at": "2027-01-02T09:13:17.440959+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1270,7 +1269,7 @@
     },
     {
       "url": "https://m.gufengmh.com/",
-      "checked_at": "2027-01-01T09:50:53.329077+00:00",
+      "checked_at": "2027-01-02T09:13:17.495729+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1286,7 +1285,7 @@
     },
     {
       "url": "https://m.gufengmh9.com/",
-      "checked_at": "2027-01-01T09:50:53.412713+00:00",
+      "checked_at": "2027-01-02T09:13:17.566680+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1302,7 +1301,7 @@
     },
     {
       "url": "https://m.happymh.com/",
-      "checked_at": "2027-01-01T09:50:53.456573+00:00",
+      "checked_at": "2027-01-02T09:13:17.587630+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1318,7 +1317,7 @@
     },
     {
       "url": "https://m.kanman.com/",
-      "checked_at": "2027-01-01T09:50:53.517248+00:00",
+      "checked_at": "2027-01-02T09:13:17.625778+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1336,7 +1335,7 @@
     },
     {
       "url": "https://m.mhkami.com/",
-      "checked_at": "2027-01-01T09:50:53.554702+00:00",
+      "checked_at": "2027-01-02T09:13:17.637507+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -1353,7 +1352,7 @@
     },
     {
       "url": "https://m.sisimanhua.com/",
-      "checked_at": "2027-01-01T09:50:53.929175+00:00",
+      "checked_at": "2027-01-02T09:13:17.639507+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1371,7 +1370,7 @@
     },
     {
       "url": "https://m.webtoons.com/",
-      "checked_at": "2027-01-01T09:50:53.935518+00:00",
+      "checked_at": "2027-01-02T09:13:17.990835+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1389,7 +1388,7 @@
     },
     {
       "url": "https://m.wmh1234.com/",
-      "checked_at": "2027-01-01T09:50:55.058371+00:00",
+      "checked_at": "2027-01-02T09:13:18.893787+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1407,7 +1406,7 @@
     },
     {
       "url": "https://m.yimmh.com/",
-      "checked_at": "2027-01-01T09:50:55.125059+00:00",
+      "checked_at": "2027-01-02T09:13:19.320374+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1423,24 +1422,24 @@
     },
     {
       "url": "https://m.ykmh.net/",
-      "checked_at": "2027-01-01T09:50:55.211127+00:00",
+      "checked_at": "2027-01-02T09:13:19.321025+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
-      "http_status": 403,
+      "http_status": 520,
       "route": "direct",
       "final_url": "https://m.ykmh.net/",
-      "error": "HTTP Error 403: Forbidden",
+      "error": "HTTP Error 520: <none>",
       "attempts": [
         {
           "route": "direct",
-          "http_status": 403,
-          "error": "HTTP Error 403: Forbidden"
+          "http_status": 520,
+          "error": "HTTP Error 520: <none>"
         }
       ]
     },
     {
       "url": "https://m.zaimanhua.com/",
-      "checked_at": "2027-01-01T09:50:55.281744+00:00",
+      "checked_at": "2027-01-02T09:13:19.376091+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1458,7 +1457,7 @@
     },
     {
       "url": "https://mangadex.org/",
-      "checked_at": "2027-01-01T09:50:55.305779+00:00",
+      "checked_at": "2027-01-02T09:13:19.550271+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1476,7 +1475,7 @@
     },
     {
       "url": "https://manhua.sfacg.com/",
-      "checked_at": "2027-01-01T09:50:55.675994+00:00",
+      "checked_at": "2027-01-02T09:13:19.785783+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1494,7 +1493,7 @@
     },
     {
       "url": "https://mhpic5.kingwar.cn/",
-      "checked_at": "2027-01-01T09:50:55.730160+00:00",
+      "checked_at": "2027-01-02T09:13:19.871728+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1510,7 +1509,7 @@
     },
     {
       "url": "https://mhpic6.kingwar.cn/",
-      "checked_at": "2027-01-01T09:50:56.034098+00:00",
+      "checked_at": "2027-01-02T09:13:20.052616+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1526,7 +1525,7 @@
     },
     {
       "url": "https://mikagogo.com/",
-      "checked_at": "2027-01-01T09:50:56.046312+00:00",
+      "checked_at": "2027-01-02T09:13:21.118121+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1544,7 +1543,7 @@
     },
     {
       "url": "https://mojoin.com/",
-      "checked_at": "2027-01-01T09:50:56.542191+00:00",
+      "checked_at": "2027-01-02T09:13:21.257410+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1562,7 +1561,7 @@
     },
     {
       "url": "https://mycomic.com/",
-      "checked_at": "2027-01-01T09:50:56.925908+00:00",
+      "checked_at": "2027-01-02T09:13:21.589639+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1580,7 +1579,7 @@
     },
     {
       "url": "https://namicomi.com/",
-      "checked_at": "2027-01-01T09:50:57.015288+00:00",
+      "checked_at": "2027-01-02T09:13:21.664372+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1598,7 +1597,7 @@
     },
     {
       "url": "https://nhentai.net/",
-      "checked_at": "2027-01-01T09:50:57.053003+00:00",
+      "checked_at": "2027-01-02T09:13:21.708872+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -1615,7 +1614,7 @@
     },
     {
       "url": "https://noymanga.com/",
-      "checked_at": "2027-01-01T09:50:57.129994+00:00",
+      "checked_at": "2027-01-02T09:13:21.769851+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1633,7 +1632,7 @@
     },
     {
       "url": "https://picaapi.picacomic.com/",
-      "checked_at": "2027-01-01T09:50:57.301490+00:00",
+      "checked_at": "2027-01-02T09:13:22.035731+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 400,
@@ -1650,7 +1649,7 @@
     },
     {
       "url": "https://raw.githubusercontent.com/haleydu-test/cimocUpdate/main/sourceBaseUrl.json",
-      "checked_at": "2027-01-01T09:50:57.635136+00:00",
+      "checked_at": "2027-01-02T09:13:22.356338+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1668,7 +1667,7 @@
     },
     {
       "url": "https://rawkuma.com/",
-      "checked_at": "2027-01-01T09:50:57.662330+00:00",
+      "checked_at": "2027-01-02T09:13:22.373124+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1686,7 +1685,7 @@
     },
     {
       "url": "https://res.xiaoqinre.com/",
-      "checked_at": "2027-01-01T09:50:57.751108+00:00",
+      "checked_at": "2027-01-02T09:13:22.471276+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1702,7 +1701,7 @@
     },
     {
       "url": "https://shonenjumpplus.com/",
-      "checked_at": "2027-01-01T09:50:58.153526+00:00",
+      "checked_at": "2027-01-02T09:13:22.635833+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1720,7 +1719,7 @@
     },
     {
       "url": "https://so.77mh.nl/",
-      "checked_at": "2027-01-01T09:50:58.202740+00:00",
+      "checked_at": "2027-01-02T09:13:22.824979+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1736,25 +1735,23 @@
     },
     {
       "url": "https://tw.manhuagui.com/",
-      "checked_at": "2027-01-01T09:50:58.260165+00:00",
+      "checked_at": "2027-01-02T09:13:23.032767+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "direct-http-reachable",
-      "http_status": 200,
-      "final_url": "https://tw.manhuagui.com/",
+      "status": "network-error",
+      "http_status": null,
       "route": "direct",
-      "title": "在線看漫畫_颯漫樂畫_妃夕妍雪 - 看漫畫繁體版",
-      "error": "",
+      "final_url": "https://tw.manhuagui.com/",
+      "error": "<urlopen error timed out>",
       "attempts": [
         {
           "route": "direct",
-          "status": "direct-http-reachable",
-          "http_status": 200
+          "error": "<urlopen error timed out>"
         }
       ]
     },
     {
       "url": "https://umh5.com/",
-      "checked_at": "2027-01-01T09:50:58.572697+00:00",
+      "checked_at": "2027-01-02T09:13:23.208202+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1772,7 +1769,7 @@
     },
     {
       "url": "https://v3api.idmzj.com/",
-      "checked_at": "2027-01-01T09:50:58.724606+00:00",
+      "checked_at": "2027-01-02T09:13:23.556554+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1788,7 +1785,7 @@
     },
     {
       "url": "https://www.1kkk.com/",
-      "checked_at": "2027-01-01T09:50:58.828023+00:00",
+      "checked_at": "2027-01-02T09:13:25.115941+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1806,7 +1803,7 @@
     },
     {
       "url": "https://www.2026copy.com/",
-      "checked_at": "2027-01-01T09:50:59.005575+00:00",
+      "checked_at": "2027-01-02T09:13:25.213802+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1824,7 +1821,7 @@
     },
     {
       "url": "https://www.2animx.com/",
-      "checked_at": "2027-01-01T09:50:59.761086+00:00",
+      "checked_at": "2027-01-02T09:13:25.810637+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -1841,7 +1838,7 @@
     },
     {
       "url": "https://www.311s.com/",
-      "checked_at": "2027-01-01T09:50:59.836232+00:00",
+      "checked_at": "2027-01-02T09:13:25.882069+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1859,7 +1856,7 @@
     },
     {
       "url": "https://www.36mh.org/",
-      "checked_at": "2027-01-01T09:51:00.136883+00:00",
+      "checked_at": "2027-01-02T09:13:25.968006+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1875,7 +1872,7 @@
     },
     {
       "url": "https://www.8comic.com/",
-      "checked_at": "2027-01-01T09:51:00.175526+00:00",
+      "checked_at": "2027-01-02T09:13:26.043092+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1893,7 +1890,7 @@
     },
     {
       "url": "https://www.90mh.org/",
-      "checked_at": "2027-01-01T09:51:00.233119+00:00",
+      "checked_at": "2027-01-02T09:13:26.204937+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1909,7 +1906,7 @@
     },
     {
       "url": "https://www.bilimanga.net/",
-      "checked_at": "2027-01-01T09:51:00.356247+00:00",
+      "checked_at": "2027-01-02T09:13:26.361302+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1927,7 +1924,7 @@
     },
     {
       "url": "https://www.biqu8.xyz/",
-      "checked_at": "2027-01-01T09:51:00.418043+00:00",
+      "checked_at": "2027-01-02T09:13:26.467677+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 400,
@@ -1944,7 +1941,7 @@
     },
     {
       "url": "https://www.bukamh.com/",
-      "checked_at": "2027-01-01T09:51:00.456239+00:00",
+      "checked_at": "2027-01-02T09:13:26.844437+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -1960,7 +1957,7 @@
     },
     {
       "url": "https://www.bukamh.org/",
-      "checked_at": "2027-01-01T09:51:00.494836+00:00",
+      "checked_at": "2027-01-02T09:13:27.226930+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1978,7 +1975,7 @@
     },
     {
       "url": "https://www.cartoonmad.com/",
-      "checked_at": "2027-01-01T09:51:00.653159+00:00",
+      "checked_at": "2027-01-02T09:13:27.366401+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -1996,7 +1993,7 @@
     },
     {
       "url": "https://www.cimoc.top/cimoc/sourc/master/raw/sourceBaseUrl.json",
-      "checked_at": "2027-01-01T09:51:00.722943+00:00",
+      "checked_at": "2027-01-02T09:13:27.430546+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2014,7 +2011,7 @@
     },
     {
       "url": "https://www.colamanga.com/",
-      "checked_at": "2027-01-01T09:51:00.755816+00:00",
+      "checked_at": "2027-01-02T09:13:27.436410+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 521,
@@ -2031,7 +2028,7 @@
     },
     {
       "url": "https://www.copy20.com/",
-      "checked_at": "2027-01-01T09:51:00.987463+00:00",
+      "checked_at": "2027-01-02T09:13:27.659109+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2049,7 +2046,7 @@
     },
     {
       "url": "https://www.copy20.com/api/kb/web/searchbg/comics",
-      "checked_at": "2027-01-01T09:51:01.008541+00:00",
+      "checked_at": "2027-01-02T09:13:28.372705+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "not-found",
       "http_status": 404,
@@ -2066,7 +2063,7 @@
     },
     {
       "url": "https://www.creative-comic.tw/",
-      "checked_at": "2027-01-01T09:51:01.659264+00:00",
+      "checked_at": "2027-01-02T09:13:29.080886+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2084,7 +2081,7 @@
     },
     {
       "url": "https://www.dashumanhua.com/",
-      "checked_at": "2027-01-01T09:51:01.812115+00:00",
+      "checked_at": "2027-01-02T09:13:29.090699+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2102,7 +2099,7 @@
     },
     {
       "url": "https://www.dongman.la/",
-      "checked_at": "2027-01-01T09:51:01.954592+00:00",
+      "checked_at": "2027-01-02T09:13:29.892198+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2120,7 +2117,7 @@
     },
     {
       "url": "https://www.dongmanmanhua.cn/",
-      "checked_at": "2027-01-01T09:51:02.568581+00:00",
+      "checked_at": "2027-01-02T09:13:30.066927+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2138,7 +2135,7 @@
     },
     {
       "url": "https://www.dumanwu.org/",
-      "checked_at": "2027-01-01T09:51:02.687819+00:00",
+      "checked_at": "2027-01-02T09:13:30.119063+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -2154,7 +2151,7 @@
     },
     {
       "url": "https://www.favcomic.com/",
-      "checked_at": "2027-01-01T09:51:02.783510+00:00",
+      "checked_at": "2027-01-02T09:13:30.202247+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2172,7 +2169,7 @@
     },
     {
       "url": "https://www.feixuemh.com/",
-      "checked_at": "2027-01-01T09:51:02.800446+00:00",
+      "checked_at": "2027-01-02T09:13:30.246305+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -2188,7 +2185,7 @@
     },
     {
       "url": "https://www.haoduoman.com/",
-      "checked_at": "2027-01-01T09:51:02.889529+00:00",
+      "checked_at": "2027-01-02T09:13:30.284541+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2206,7 +2203,7 @@
     },
     {
       "url": "https://www.haokantxt.com/",
-      "checked_at": "2027-01-01T09:51:02.917704+00:00",
+      "checked_at": "2027-01-02T09:13:30.573546+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2224,7 +2221,7 @@
     },
     {
       "url": "https://www.ikmmh.com/",
-      "checked_at": "2027-01-01T09:51:03.876756+00:00",
+      "checked_at": "2027-01-02T09:13:31.125476+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "http-error",
       "http_status": 403,
@@ -2241,7 +2238,7 @@
     },
     {
       "url": "https://www.imitui.com/",
-      "checked_at": "2027-01-01T09:51:03.993722+00:00",
+      "checked_at": "2027-01-02T09:13:31.359705+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -2257,7 +2254,7 @@
     },
     {
       "url": "https://www.kanman.com/",
-      "checked_at": "2027-01-01T09:51:03.994286+00:00",
+      "checked_at": "2027-01-02T09:13:31.359982+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2275,7 +2272,7 @@
     },
     {
       "url": "https://www.kawazhuyy.com/",
-      "checked_at": "2027-01-01T09:51:04.146545+00:00",
+      "checked_at": "2027-01-02T09:13:31.496746+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2293,7 +2290,7 @@
     },
     {
       "url": "https://www.kuaikanmanhua.com/",
-      "checked_at": "2027-01-01T09:51:04.286565+00:00",
+      "checked_at": "2027-01-02T09:13:31.585271+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2311,7 +2308,7 @@
     },
     {
       "url": "https://www.laimanhua88.com/",
-      "checked_at": "2027-01-01T09:51:05.395276+00:00",
+      "checked_at": "2027-01-02T09:13:32.667235+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2329,7 +2326,7 @@
     },
     {
       "url": "https://www.liumanhua.com/",
-      "checked_at": "2027-01-01T09:51:05.591531+00:00",
+      "checked_at": "2027-01-02T09:13:33.270534+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -2345,7 +2342,7 @@
     },
     {
       "url": "https://www.lofter.com/",
-      "checked_at": "2027-01-01T09:51:05.693294+00:00",
+      "checked_at": "2027-01-02T09:13:33.275371+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2363,7 +2360,7 @@
     },
     {
       "url": "https://www.manben.com/",
-      "checked_at": "2027-01-01T09:51:05.754109+00:00",
+      "checked_at": "2027-01-02T09:13:33.321430+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2381,7 +2378,7 @@
     },
     {
       "url": "https://www.mangabz.com/",
-      "checked_at": "2027-01-01T09:51:05.989906+00:00",
+      "checked_at": "2027-01-02T09:13:33.876934+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2399,7 +2396,7 @@
     },
     {
       "url": "https://www.mangacopy.com/",
-      "checked_at": "2027-01-01T09:51:06.041481+00:00",
+      "checked_at": "2027-01-02T09:13:34.169519+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2417,7 +2414,7 @@
     },
     {
       "url": "https://www.manhua666.cc/",
-      "checked_at": "2027-01-01T09:51:06.055719+00:00",
+      "checked_at": "2027-01-02T09:13:34.443857+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2435,42 +2432,39 @@
     },
     {
       "url": "https://www.manhuagui.com/",
-      "checked_at": "2027-01-01T09:51:06.066870+00:00",
+      "checked_at": "2027-01-02T09:13:34.546787+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "direct-http-reachable",
-      "http_status": 200,
-      "final_url": "https://www.manhuagui.com/",
+      "status": "network-error",
+      "http_status": null,
       "route": "direct",
-      "title": "在线看漫画_飒漫乐画_妃夕妍雪 - 看漫画",
-      "error": "",
+      "final_url": "https://www.manhuagui.com/",
+      "error": "<urlopen error timed out>",
       "attempts": [
         {
           "route": "direct",
-          "status": "direct-http-reachable",
-          "http_status": 200
+          "error": "<urlopen error timed out>"
         }
       ]
     },
     {
       "url": "https://www.manhuauo.com/",
-      "checked_at": "2027-01-01T09:51:06.244123+00:00",
+      "checked_at": "2027-01-02T09:13:35.080218+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "http-error",
-      "http_status": 403,
+      "status": "network-error",
+      "http_status": null,
       "route": "direct",
       "final_url": "https://www.manhuauo.com/",
-      "error": "HTTP Error 403: Forbidden",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>",
       "attempts": [
         {
           "route": "direct",
-          "http_status": 403,
-          "error": "HTTP Error 403: Forbidden"
+          "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>"
         }
       ]
     },
     {
       "url": "https://www.manhuayu88.com/",
-      "checked_at": "2027-01-01T09:51:06.665321+00:00",
+      "checked_at": "2027-01-02T09:13:35.110087+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2488,25 +2482,23 @@
     },
     {
       "url": "https://www.manmanapp.com/",
-      "checked_at": "2027-01-01T09:51:06.691199+00:00",
+      "checked_at": "2027-01-02T09:13:35.265615+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "direct-http-reachable",
-      "http_status": 200,
-      "final_url": "https://www.manmanapp.com/",
+      "status": "network-error",
+      "http_status": null,
       "route": "direct",
-      "title": "漫漫漫画",
-      "error": "",
+      "final_url": "https://www.manmanapp.com/",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>",
       "attempts": [
         {
           "route": "direct",
-          "status": "direct-http-reachable",
-          "http_status": 200
+          "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
         }
       ]
     },
     {
       "url": "https://www.manwang.net/",
-      "checked_at": "2027-01-01T09:51:06.726529+00:00",
+      "checked_at": "2027-01-02T09:13:35.776613+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -2522,7 +2514,7 @@
     },
     {
       "url": "https://www.maofly.com/",
-      "checked_at": "2027-01-01T09:51:06.794280+00:00",
+      "checked_at": "2027-01-02T09:13:35.800770+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -2538,7 +2530,7 @@
     },
     {
       "url": "https://www.mh160mh.com/",
-      "checked_at": "2027-01-01T09:51:06.880428+00:00",
+      "checked_at": "2027-01-02T09:13:35.888522+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2556,7 +2548,7 @@
     },
     {
       "url": "https://www.mhua5.com/",
-      "checked_at": "2027-01-01T09:51:06.990687+00:00",
+      "checked_at": "2027-01-02T09:13:36.065411+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2574,7 +2566,7 @@
     },
     {
       "url": "https://www.mkzhan.com/",
-      "checked_at": "2027-01-01T09:51:07.158780+00:00",
+      "checked_at": "2027-01-02T09:13:36.115542+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2592,7 +2584,7 @@
     },
     {
       "url": "https://www.pixiv.net/",
-      "checked_at": "2027-01-01T09:51:07.216556+00:00",
+      "checked_at": "2027-01-02T09:13:36.405275+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2610,24 +2602,25 @@
     },
     {
       "url": "https://www.qimanwu.org/",
-      "checked_at": "2027-01-01T09:51:07.221163+00:00",
+      "checked_at": "2027-01-02T09:13:37.031896+00:00",
       "geography": "execution-host; country-not-independently-verified",
-      "status": "http-error",
-      "http_status": 403,
-      "route": "direct",
+      "status": "direct-http-reachable",
+      "http_status": 200,
       "final_url": "https://www.qimanwu.org/",
-      "error": "HTTP Error 403: Forbidden",
+      "route": "direct",
+      "title": "澄珺小说_小说专区_全本免费",
+      "error": "",
       "attempts": [
         {
           "route": "direct",
-          "http_status": 403,
-          "error": "HTTP Error 403: Forbidden"
+          "status": "direct-http-reachable",
+          "http_status": 200
         }
       ]
     },
     {
       "url": "https://www.qimiaomh.com/",
-      "checked_at": "2027-01-01T09:51:07.294597+00:00",
+      "checked_at": "2027-01-02T09:13:37.321958+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -2643,7 +2636,7 @@
     },
     {
       "url": "https://www.sunday-webry.com/",
-      "checked_at": "2027-01-01T09:51:07.381048+00:00",
+      "checked_at": "2027-01-02T09:13:37.407528+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2661,7 +2654,7 @@
     },
     {
       "url": "https://www.ttkmh.com/",
-      "checked_at": "2027-01-01T09:51:07.701666+00:00",
+      "checked_at": "2027-01-02T09:13:37.566291+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -2677,7 +2670,7 @@
     },
     {
       "url": "https://www.tuho123.com/",
-      "checked_at": "2027-01-01T09:51:07.744000+00:00",
+      "checked_at": "2027-01-02T09:13:38.308681+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2695,7 +2688,7 @@
     },
     {
       "url": "https://www.tuku.cc/",
-      "checked_at": "2027-01-01T09:51:07.866108+00:00",
+      "checked_at": "2027-01-02T09:13:38.421075+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2713,7 +2706,7 @@
     },
     {
       "url": "https://www.udm123.com/",
-      "checked_at": "2027-01-01T09:51:07.874146+00:00",
+      "checked_at": "2027-01-02T09:13:39.024244+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2731,7 +2724,7 @@
     },
     {
       "url": "https://www.webtoons.com/zh-hant/",
-      "checked_at": "2027-01-01T09:51:08.114840+00:00",
+      "checked_at": "2027-01-02T09:13:39.259778+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2749,7 +2742,7 @@
     },
     {
       "url": "https://www.wmh1234.com/",
-      "checked_at": "2027-01-01T09:51:08.383511+00:00",
+      "checked_at": "2027-01-02T09:13:39.480964+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2767,7 +2760,7 @@
     },
     {
       "url": "https://www.wnacg.com/",
-      "checked_at": "2027-01-01T09:51:08.570841+00:00",
+      "checked_at": "2027-01-02T09:13:39.550123+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2785,7 +2778,7 @@
     },
     {
       "url": "https://www.xmanhua.com/",
-      "checked_at": "2027-01-01T09:51:08.668282+00:00",
+      "checked_at": "2027-01-02T09:13:39.919123+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2803,7 +2796,7 @@
     },
     {
       "url": "https://www.yymanhua.com/",
-      "checked_at": "2027-01-01T09:51:08.804698+00:00",
+      "checked_at": "2027-01-02T09:13:39.929019+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2821,7 +2814,7 @@
     },
     {
       "url": "https://www.zazhimi.net/",
-      "checked_at": "2027-01-01T09:51:09.020145+00:00",
+      "checked_at": "2027-01-02T09:13:40.425855+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2839,7 +2832,7 @@
     },
     {
       "url": "https://www.zerobywdlss.com/",
-      "checked_at": "2027-01-01T09:51:09.295680+00:00",
+      "checked_at": "2027-01-02T09:13:40.513905+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,
@@ -2855,7 +2848,7 @@
     },
     {
       "url": "https://xkcd.tw/",
-      "checked_at": "2027-01-01T09:51:09.319280+00:00",
+      "checked_at": "2027-01-02T09:13:40.637120+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2873,7 +2866,7 @@
     },
     {
       "url": "https://xmanhua.com/",
-      "checked_at": "2027-01-01T09:51:09.345389+00:00",
+      "checked_at": "2027-01-02T09:13:40.641433+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "direct-http-reachable",
       "http_status": 200,
@@ -2891,7 +2884,7 @@
     },
     {
       "url": "https://yande.re/",
-      "checked_at": "2027-01-01T09:51:09.375095+00:00",
+      "checked_at": "2027-01-02T09:13:40.912694+00:00",
       "geography": "execution-host; country-not-independently-verified",
       "status": "network-error",
       "http_status": null,

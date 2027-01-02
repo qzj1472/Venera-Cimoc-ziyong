@@ -3,7 +3,7 @@
     "key": "MANMANMANHUA",
     "role": "source-or-parser-config",
     "home_url": "https://www.manmanapp.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -14,7 +14,7 @@
       "china",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "漫漫漫画官方中文平台",
     "has_selectors": false,

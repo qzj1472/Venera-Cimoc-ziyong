@@ -24,7 +24,7 @@
     "key": "MANMANMANHUA",
     "role": "source-or-parser-config",
     "home_url": "https://www.manmanapp.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -35,7 +35,7 @@
       "china",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "漫漫漫画官方中文平台",
     "has_selectors": false,
@@ -173,7 +173,7 @@
     "key": "IKANMAN",
     "role": "url-or-server-or-alias",
     "home_url": "https://www.manhuagui.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh"
@@ -183,7 +183,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "漫画柜中文阅读",
     "has_selectors": false,
@@ -194,7 +194,7 @@
     "key": "IKANMANTW",
     "role": "url-or-server-or-alias",
     "home_url": "https://tw.manhuagui.com/",
-    "homepage_status": "direct-http-reachable",
+    "homepage_status": "network-error",
     "content_rating": "unknown",
     "languages": [
       "zh-Hant"
@@ -204,7 +204,7 @@
       "all",
       "chinese",
       "unknown-rating",
-      "direct"
+      "attention"
     ],
     "classification_evidence": "漫画柜繁体分区，不据域名前缀推定运营地区",
     "has_selectors": false,
